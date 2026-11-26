@@ -5,13 +5,6 @@
       "checked": "2026-11-26T05:06:54+00:00",
       "error": "https://api.reliefweb.int/v2/reports: HTTP Error 403: Forbidden"
     },
-    "gdelt": {
-      "status": "error",
-      "updated": "2026-11-15T02:41:50+00:00",
-      "count": 37,
-      "error": "https://api.gdeltproject.org/api/v2/doc/doc: HTTP Error 429: Too Many Requests",
-      "checked": "2026-11-20T03:59:31+00:00"
-    },
     "unhcr": {
       "status": "ok",
       "updated": "2026-11-26T05:06:54+00:00",
