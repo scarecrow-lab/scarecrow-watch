@@ -61,6 +61,25 @@ W, H, M = 1080, 1350, 72
 def font(name, size):
     return ImageFont.truetype(os.path.join(FONTDIR, name), size)
 
+_KICKER = None
+def kicker_font(size=26, weight=800):
+    """Montserrat ExtraBold (brand font, OFL) from assets/fonts; falls back to DejaVu Bold."""
+    global _KICKER
+    if _KICKER is None:
+        local = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "fonts", "Montserrat.ttf")
+        try:
+            _KICKER = open(local, "rb").read() if os.path.exists(local) else gh_raw("assets/fonts/Montserrat.ttf")
+        except Exception:
+            _KICKER = b""
+    if not _KICKER:
+        return font("DejaVuSans-Bold.ttf", size)
+    f = ImageFont.truetype(io.BytesIO(_KICKER), size)
+    try:
+        f.set_variation_by_axes([weight])
+    except Exception:
+        pass
+    return f
+
 def gh_raw(path):
     out = subprocess.run(
         ["gh", "api", "-H", "Accept: application/vnd.github.raw",
@@ -102,6 +121,20 @@ def tint(logo, color):
     solid.putalpha(logo.split()[3])
     return solid
 
+def watermark(img, logo, opacity=0.035, height=980):
+    """Faint, half-visible Scarecrow mark behind the whole card (applied last, very low alpha)."""
+    mk = logo.resize((round(logo.width * height / logo.height), height), Image.LANCZOS)
+    a = mk.split()[3].point(lambda v: round(v * opacity))
+    mk.putalpha(a)
+    base = img.convert("RGBA")
+    # centred on the right edge, so only the left half of the mark shows
+    base.alpha_composite(mk, (W - mk.width // 2, (H - mk.height) // 2 + 60))
+    return base.convert("RGB")
+
+def chip_fg(sev):
+    """White label on the red SEVERE chip; dark label on lighter chips for contrast."""
+    return (255, 255, 255) if sev == "SEVERE" else CHIP
+
 def rchip(d, xy, text, fnt, bg, fg, pad=(14, 7), r=8):
     x, y = xy
     w = d.textlength(text, font=fnt)
@@ -123,20 +156,27 @@ def wrap(d, text, fnt, maxw):
     if cur: lines.append(cur)
     return lines
 
+def tracked(d, xy, text, fnt, fill, tracking):
+    """Draw text with custom letter spacing (negative = tighter), one glyph at a time."""
+    x, y = xy
+    for i, ch in enumerate(text):
+        d.text((x, y), ch, font=fnt, fill=fill)
+        x += d.textlength(ch, font=fnt) + tracking
+
 def header(img, d, logo_mark, kicker):
     mh = 86
     mk = logo_mark.resize((round(logo_mark.width * mh / logo_mark.height), mh), Image.LANCZOS)
     img.paste(mk, (M, 74), mk)
     wx = M + mk.width + 22
     d.text((wx, 78), "SCARECROW WATCH", font=font("DejaVuSans-Bold.ttf", 30), fill=INK)
-    d.text((wx, 118), kicker, font=font("DejaVuSans-Bold.ttf", 19), fill=GOLD)
+    tracked(d, (wx, 120), kicker, kicker_font(26, 800), GOLD, 1.5)
 
 # ---------------------------------------------------------------- ranking
 def build_ranking(assess, logo_mark, daterange):
     img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img, "RGBA")
     header(img, d, logo_mark, "WEEKLY RISK SNAPSHOT")
-    d.text((M, 196), "ASEAN Atrocity Risk", font=font("DejaVuSerif-Bold.ttf", 52), fill=INK)
+    tracked(d, (M, 196), "ASEAN Atrocity Risk", font("DejaVuSerif-Bold.ttf", 52), INK, -1.5)
     d.text((M, 266), f"AIPG PREVENT framework  ·  {daterange}",
            font=font("DejaVuSans.ttf", 25), fill=DIM)
     d.line((M, 316, W - M, 316), fill=GOLD, width=2)
@@ -157,7 +197,7 @@ def build_ranking(assess, logo_mark, daterange):
         sstr = f"{comp:.1f}"; sw = d.textlength(sstr, font=f_score)
         d.text((W - M - sw, cy + 2), sstr, font=f_score, fill=col)
         cw = d.textlength(sev, font=f_chip) + 28
-        rchip(d, (W - M - sw - 24 - cw, cy + 16), sev, f_chip, col, CHIP)
+        rchip(d, (W - M - sw - 24 - cw, cy + 16), sev, f_chip, col, chip_fg(sev))
 
     fy = y0 + len(rows) * rh + 14
     d.line((M, fy, W - M, fy), fill=LINE, width=1)
@@ -190,7 +230,7 @@ def build_spotlight(assess, focus, logo_mark, daterange):
     sw = d.textlength(sstr, font=f_score)
     d.text((W - M - sw, 190), sstr, font=f_score, fill=col)
     cw = d.textlength(sev, font=font("DejaVuSans-Bold.ttf", 18)) + 30
-    rchip(d, (W - M - sw - 26 - cw, 206), sev, font("DejaVuSans-Bold.ttf", 18), col, CHIP, pad=(15, 8))
+    rchip(d, (W - M - sw - 26 - cw, 206), sev, font("DejaVuSans-Bold.ttf", 18), col, chip_fg(sev), pad=(15, 8))
 
     # note (max 3 lines)
     note = c.get("note", "")
@@ -270,6 +310,8 @@ def main():
     ap.add_argument("--theme", choices=["dark", "light"], default="dark")
     ap.add_argument("--out", default="bulletin_card.png")
     ap.add_argument("--daterange")
+    ap.add_argument("--watermark-opacity", type=float, default=0.035)
+    ap.add_argument("--no-watermark", action="store_true")
     a = ap.parse_args()
     apply_theme(a.theme)
     assess = load_assess(a.assess)
@@ -277,6 +319,8 @@ def main():
     dr = a.daterange or default_range()
     img = (build_spotlight(assess, a.focus or "", mark, dr) if a.type == "spotlight"
            else build_ranking(assess, mark, dr))
+    if not a.no_watermark:
+        img = watermark(img, tint(load_logo(a.logo), INK), a.watermark_opacity)
     img.save(a.out, "PNG")
     print("wrote", a.out, img.size)
 
