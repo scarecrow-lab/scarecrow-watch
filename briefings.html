@@ -150,7 +150,7 @@ function render(){
   items.forEach(function(b){
     var url = safeUrl(b.url);
     var card = url ? el("a","card") : el("div","card");
-    if (url){ card.href = url; card.target = "_blank"; card.rel = "noopener noreferrer"; }
+    if (url){ card.href = url; if (/^https?:\/\//i.test(url)){ card.target = "_blank"; card.rel = "noopener noreferrer"; } }
 
     var meta = el("div","meta");
     var type = b.type || "Briefing";
