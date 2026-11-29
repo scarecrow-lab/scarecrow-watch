@@ -46,7 +46,7 @@ header{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; a
 .brand em{ font-style:normal; font-weight:700; color:var(--gold); margin-left:.3em; }
 h1{ font-family:var(--serif); font-size:clamp(26px,4vw,34px); margin:0 0 6px; line-height:1.15; }
 .lede{ color:var(--ink-dim); margin:0; max-width:60ch; font-size:14.5px; }
-.controls{ display:flex; gap:8px; align-items:center; }
+.controls{ display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
 .navlink,.btn{ background:var(--panel-2); color:var(--ink-dim); border:1px solid var(--line); border-radius:999px; padding:7px 14px; font:500 12px var(--mono); cursor:pointer; text-decoration:none; transition:border-color .15s, color .15s; white-space:nowrap; }
 .navlink:hover,.btn:hover{ border-color:var(--gold); color:var(--gold); }
 .navlink.here{ border-color:var(--gold); color:var(--gold); }
@@ -93,6 +93,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,[tabindex]:focus-visib
     <nav class="controls" aria-label="Sections">
       <a class="navlink" href="index.html">← Dashboard</a>
       <a class="navlink here" href="briefings.html" aria-current="page">Briefings</a>
+      <a class="navlink" href="weekly.html">Weekly</a>
       <a class="navlink" href="about.html">About</a>
       <button class="btn" id="theme" type="button">Theme</button>
     </nav>
