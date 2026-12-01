@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T04:15:56+00:00",
+  "generated": "2026-12-01T11:52:42+00:00",
   "source": "World Bank WDI, V-Dem via OWID, UCDP",
   "indicators": {
     "infant_mortality": {
@@ -489,53 +489,52 @@
         "26.0.3",
         "26.0.2",
         "26.0.1",
-        "25.0.12",
-        "25.0.11"
+        "25.0.12"
       ],
       "countries": {
         "Myanmar": {
-          "value": 1691,
-          "year": "12 months to 2026-11"
+          "value": 1690,
+          "year": "12 months to 2026-12"
         },
         "Thailand": {
           "value": 137,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Cambodia": {
           "value": 12,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Laos": {
           "value": 0,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Vietnam": {
           "value": 0,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Malaysia": {
           "value": 0,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Singapore": {
           "value": 0,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Brunei": {
           "value": 0,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Philippines": {
           "value": 0,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Indonesia": {
           "value": 0,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Timor-Leste": {
           "value": 0,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         }
       }
     },
@@ -552,53 +551,52 @@
         "26.0.3",
         "26.0.2",
         "26.0.1",
-        "25.0.12",
-        "25.0.11"
+        "25.0.12"
       ],
       "countries": {
         "Myanmar": {
           "value": 7,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Thailand": {
           "value": 364,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Cambodia": {
           "value": 82,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Laos": {
           "value": 51,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Vietnam": {
           "value": 0,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Malaysia": {
           "value": 48,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Singapore": {
           "value": 0,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Brunei": {
           "value": 0,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Philippines": {
           "value": 0,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Indonesia": {
           "value": 0,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         },
         "Timor-Leste": {
           "value": 0,
-          "year": "12 months to 2026-11"
+          "year": "12 months to 2026-12"
         }
       }
     }

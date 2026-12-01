@@ -51,6 +51,21 @@
         },
         "views_fat": 1255,
         "views_trend": "rising"
+      },
+      "2026-12": {
+        "avg": 4.62,
+        "factors": {
+          "conflict": 5,
+          "violations": 5,
+          "state": 4,
+          "motive": 5,
+          "capacity": 4,
+          "mitigating": 5,
+          "enabling": 5,
+          "trigger": 4
+        },
+        "views_fat": 1255,
+        "views_trend": "rising"
       }
     },
     "Philippines": {
@@ -103,6 +118,21 @@
           "trigger": 3
         },
         "views_fat": 626,
+        "views_trend": "rising"
+      },
+      "2026-12": {
+        "avg": 2.88,
+        "factors": {
+          "conflict": 3,
+          "violations": 3,
+          "state": 3,
+          "motive": 2,
+          "capacity": 3,
+          "mitigating": 4,
+          "enabling": 2,
+          "trigger": 3
+        },
+        "views_fat": 664,
         "views_trend": "rising"
       }
     },
@@ -157,6 +187,21 @@
         },
         "views_fat": 334,
         "views_trend": "rising"
+      },
+      "2026-12": {
+        "avg": 2.88,
+        "factors": {
+          "conflict": 4,
+          "violations": 3,
+          "state": 2,
+          "motive": 3,
+          "capacity": 3,
+          "mitigating": 2,
+          "enabling": 2,
+          "trigger": 4
+        },
+        "views_fat": 389,
+        "views_trend": "rising"
       }
     },
     "Cambodia": {
@@ -197,6 +242,21 @@
         "views_fat": 93
       },
       "2026-11": {
+        "avg": 3.12,
+        "factors": {
+          "conflict": 4,
+          "violations": 3,
+          "state": 3,
+          "motive": 3,
+          "capacity": 2,
+          "mitigating": 5,
+          "enabling": 2,
+          "trigger": 3
+        },
+        "views_fat": 3,
+        "views_trend": "flat"
+      },
+      "2026-12": {
         "avg": 3.12,
         "factors": {
           "conflict": 4,
@@ -263,6 +323,21 @@
         },
         "views_fat": 441,
         "views_trend": "rising"
+      },
+      "2026-12": {
+        "avg": 2.25,
+        "factors": {
+          "conflict": 3,
+          "violations": 3,
+          "state": 2,
+          "motive": 2,
+          "capacity": 2,
+          "mitigating": 2,
+          "enabling": 2,
+          "trigger": 2
+        },
+        "views_fat": 437,
+        "views_trend": "flat"
       }
     },
     "Laos": {
@@ -303,6 +378,21 @@
         "views_fat": 0
       },
       "2026-11": {
+        "avg": 2.0,
+        "factors": {
+          "conflict": 1,
+          "violations": 2,
+          "state": 3,
+          "motive": 1,
+          "capacity": 2,
+          "mitigating": 5,
+          "enabling": 1,
+          "trigger": 1
+        },
+        "views_fat": 0,
+        "views_trend": "flat"
+      },
+      "2026-12": {
         "avg": 2.0,
         "factors": {
           "conflict": 1,
@@ -369,6 +459,21 @@
         },
         "views_fat": 0,
         "views_trend": "flat"
+      },
+      "2026-12": {
+        "avg": 2.12,
+        "factors": {
+          "conflict": 2,
+          "violations": 2,
+          "state": 2,
+          "motive": 2,
+          "capacity": 2,
+          "mitigating": 4,
+          "enabling": 1,
+          "trigger": 2
+        },
+        "views_fat": 0,
+        "views_trend": "flat"
       }
     },
     "Malaysia": {
@@ -409,6 +514,21 @@
         "views_fat": 0
       },
       "2026-11": {
+        "avg": 1.12,
+        "factors": {
+          "conflict": 1,
+          "violations": 1,
+          "state": 1,
+          "motive": 1,
+          "capacity": 1,
+          "mitigating": 2,
+          "enabling": 1,
+          "trigger": 1
+        },
+        "views_fat": 0,
+        "views_trend": "flat"
+      },
+      "2026-12": {
         "avg": 1.12,
         "factors": {
           "conflict": 1,
@@ -475,6 +595,21 @@
         },
         "views_fat": 0,
         "views_trend": "flat"
+      },
+      "2026-12": {
+        "avg": 1.25,
+        "factors": {
+          "conflict": 1,
+          "violations": 1,
+          "state": 1,
+          "motive": 1,
+          "capacity": 1,
+          "mitigating": 3,
+          "enabling": 1,
+          "trigger": 1
+        },
+        "views_fat": 0,
+        "views_trend": "flat"
       }
     },
     "Brunei": {
@@ -515,6 +650,21 @@
         "views_fat": 0
       },
       "2026-11": {
+        "avg": 1.38,
+        "factors": {
+          "conflict": 1,
+          "violations": 1,
+          "state": 1,
+          "motive": 1,
+          "capacity": 1,
+          "mitigating": 4,
+          "enabling": 1,
+          "trigger": 1
+        },
+        "views_fat": 0,
+        "views_trend": "flat"
+      },
+      "2026-12": {
         "avg": 1.38,
         "factors": {
           "conflict": 1,
@@ -581,6 +731,21 @@
         },
         "views_fat": 0,
         "views_trend": "flat"
+      },
+      "2026-12": {
+        "avg": 1.62,
+        "factors": {
+          "conflict": 2,
+          "violations": 2,
+          "state": 3,
+          "motive": 1,
+          "capacity": 1,
+          "mitigating": 1,
+          "enabling": 1,
+          "trigger": 2
+        },
+        "views_fat": 0,
+        "views_trend": "flat"
       }
     }
   },
@@ -593,7 +758,8 @@
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
   ],
-  "generated": "2026-11-30T04:15:56+00:00"
+  "generated": "2026-12-01T11:52:42+00:00"
 }
