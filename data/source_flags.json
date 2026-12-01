@@ -10,12 +10,14 @@
     "Vientiane Times",
     "Lao News Agency",
     "Pasaxon",
+    "ຂ່າວສານປະເທດລາວ",
     "Nhan Dan",
     "Nhandan",
     "Vietnam News Agency",
     "Quan Doi Nhan Dan",
     "People's Army Newspaper",
     "Voice of Vietnam",
+    "Vietnam.vn",
     "Agence Kampuchea Presse",
     "Fresh News",
     "Borneo Bulletin",
@@ -23,7 +25,12 @@
     "Antara",
     "Bernama",
     "Philippine News Agency",
-    "National News Bureau of Thailand"
+    "National News Bureau of Thailand",
+    "Xinhua",
+    "China Daily",
+    "Anadolu Ajansı"
   ],
-  "deny": []
+  "deny": [
+    "streamlinefeed.co.ke"
+  ]
 }
