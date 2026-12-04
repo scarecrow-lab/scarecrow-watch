@@ -51,6 +51,21 @@ COUNTRIES = {  # UHRI name -> site name
     "Timor-Leste": "Timor-Leste", "Viet Nam": "Vietnam",
 }
 RECENT_FROM = "2022"
+# UHRI search page per country (UHRI uses its own country IDs). Missing ones get no link.
+UHRI_SEARCH = "https://uhri.ohchr.org/en/search-human-rights-recommendations?countries="
+UHRI_COUNTRY_IDS = {
+    "Brunei": "f4557f1b-a2d5-4bcd-ac4d-6b1dcb666f35",
+    "Cambodia": "7f45c100-6868-4517-9043-f4946bb619c1",
+    "Indonesia": "e5c74fe9-c74d-4e2b-b818-cec179d5754b",
+    "Laos": "52a619f0-b04e-40fd-881f-e60868d87fac",
+    "Malaysia": "80787930-2ce1-4bc9-8142-988eafe52c6d",
+    "Myanmar": "3251dccf-0213-458d-bf38-016991aa8b57",
+    "Philippines": "24da9f5d-3c6f-481f-91dd-2ff50dcba981",
+    "Singapore": "4abfc7d4-ea02-499c-a23e-073a9eec4263",
+    "Thailand": "7febc4fa-9266-4b8e-8df7-9d49bf19de95",
+    "Timor-Leste": "3921c4b7-03df-4ac0-a660-8f01a7997353",
+    "Vietnam": "ee95376a-f26a-49d7-be1f-3ee3e5900151",
+}
 # Broad tags that alone do not make an item worth featuring in "latest"
 WEAK_ALONE = {"Rule of law & impunity", "Right to life", "Migrants", "Freedom of association"}
 
@@ -76,6 +91,7 @@ def item(r, th, gp):
         "date": (r.get("PublicationDate") or "")[:10],
         "body": (r.get("Body") or "").lstrip("- ").strip(),
         "symbol": r.get("Symbol") or "",
+        "doc": r.get("DocumentId") or "",
         "text": cut(clean(r.get("Text"))),
         "position": ", ".join(lst(r.get("UprPositions"))),
         "by": ", ".join(lst(r.get("UprRecommendingCountry"))),
@@ -120,6 +136,7 @@ def build():
                         and lst(x[0].get("UprPositions")) == ["Noted"]], key=by_date, reverse=True)
         out[site] = {
             "total": len(rs),
+            "uhri_url": (UHRI_SEARCH + UHRI_COUNTRY_IDS[site]) if site in UHRI_COUNTRY_IDS else None,
             "relevant": len(rel),
             "relevant_recent": sum(1 for r, _, _ in rel if (r.get("PublicationDate") or "")[:4] >= RECENT_FROM),
             "recent_from": RECENT_FROM,

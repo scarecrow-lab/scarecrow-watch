@@ -188,6 +188,7 @@ function items(title, list){
     m.textContent = x.date + " · " + x.body + (x.by ? " · recommended by " + x.by : "") + " · ";
     var a=el("a",null,x.symbol); a.href="https://docs.un.org/en/"+x.symbol; a.target="_blank"; a.rel="noopener noreferrer"; m.appendChild(a);
     if(x.position==="Noted"){ m.appendChild(el("span","pos noted","NOTED")); }
+    if(/^[0-9a-f-]{36}$/i.test(x.doc||"")){ m.appendChild(document.createTextNode(" · ")); var u=el("a",null,"UHRI ↗"); u.href="https://uhri.ohchr.org/en/document/"+x.doc; u.target="_blank"; u.rel="noopener noreferrer"; m.appendChild(u); }
     it.appendChild(m); it.appendChild(el("p",null,x.text));
     var tg=el("div","tags"); x.tags.forEach(function(t){ tg.appendChild(el("span",null,t)); }); it.appendChild(tg);
     box.appendChild(it);
@@ -201,7 +202,9 @@ function render(){
   var card=el("div","ucard");
   if(MAP){ var mb=el("div","mapbg"); mb.innerHTML=MAP; var hit=mb.querySelector('[data-name="'+cur.replace(/"/g,'')+'"]'); if(hit) hit.classList.add("on"); card.classList.add("hasmap"); card.appendChild(mb); }
   var h2=el("h2"); h2.appendChild(flag(cur)); h2.appendChild(document.createTextNode(cur)); card.appendChild(h2);
-  card.appendChild(el("p","sub", c.relevant + " of " + c.total + " UN recommendations and observations touch atrocity-relevant themes or groups"));
+  var sub=el("p","sub", c.relevant + " of " + c.total + " UN recommendations and observations touch atrocity-relevant themes or groups.");
+  if(c.uhri_url && /^https:\/\/uhri\.ohchr\.org\//.test(c.uhri_url)){ sub.appendChild(document.createTextNode(" ")); var ua=el("a",null,"See all "+c.total+" on UHRI ↗"); ua.href=c.uhri_url; ua.target="_blank"; ua.rel="noopener noreferrer"; sub.appendChild(ua); }
+  card.appendChild(sub);
   if(c.latest_date && c.latest_date < "2024-01-01"){ card.appendChild(el("p","warn","The index has no entries for "+cur+" after "+c.latest_date+". More recent UN findings (for example from fact-finding bodies) are not in this source yet.")); }
   var st=el("div","stats");
   function stat(v,l){ var s=el("div","stat"); s.appendChild(el("b",null,v)); s.appendChild(el("span",null,l)); return s; }
