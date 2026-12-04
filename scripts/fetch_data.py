@@ -15,7 +15,7 @@ Pulls public data for the 11 ASEAN states and writes JSON files the dashboard re
 Lab assessments (data/assessments.json) are edited by hand and never touched here.
 Standard library only. If a source fails, its previous data is kept and the error is logged in meta.json.
 """
-import csv, email.utils, html, io, json, math, os, random, re, sys, time, urllib.error, urllib.parse, urllib.request
+import collections, csv, email.utils, html, io, json, math, os, random, re, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
@@ -344,19 +344,23 @@ def ucdp():
     hdr = {"x-ucdp-access-token": token, "Accept": "application/json"}
     countries = ",".join(str(c) for c in list(GW.values()) + GW_EXTRA)
     since = (NOW - timedelta(days=365)).strftime("%Y-%m-%d")
-    events, versions = {}, []
+    events, versions, incomplete = {}, [], []
     yy = NOW.year % 100
     # Monthly GED Candidate releases are versioned YY.0.N; try this year's and last year's.
     for y in (yy, yy - 1):
         for n in range(12, 0, -1):
             ver = f"{y}.0.{n}"
             url = f"https://ucdpapi.pcr.uu.se/api/gedevents/{ver}?" + urllib.parse.urlencode({"pagesize": 1000, "Country": countries, "StartDate": since})
-            got = 0
+            got, pages, broke = 0, 0, None
             while url:
                 try:
-                    res = json.loads(http_text(url, hdr, tries=1))
-                except Exception:
+                    # first page of a version that does not exist yet fails fast; later pages get retries
+                    res = json.loads(http_text(url, hdr, tries=1 if pages == 0 else 3))
+                except Exception as ex:
+                    if pages:
+                        broke = str(ex)[:160]
                     break
+                pages += 1
                 for e in res.get("Result", []) or []:
                     if e.get("id") is not None:
                         events[e["id"]] = e
@@ -365,6 +369,10 @@ def ucdp():
                 time.sleep(0.5)
             if got:
                 versions.append(ver)
+                total = res.get("TotalCount") if isinstance(res, dict) else None
+                log("ucdp", ver, f"events={got} pages={pages} total={total}" + (f" INCOMPLETE: {broke}" if broke else ""))
+                if broke:
+                    incomplete.append(ver)
     if not versions:
         raise RuntimeError("no UCDP candidate data returned (check the token or version names)")
     bp = read("prevent.json", {}).get("border_points", {})
@@ -385,6 +393,11 @@ def ucdp():
         for name, pts in bp.items():
             if name != own and any(km(pt, tuple(p)) <= 200 for p in pts):
                 near[name] += d
+    per = collections.Counter(GW_TO_NAME.get(int(e.get("country_id") or 0), "other") for e in events.values()
+                              if str(e.get("date_start", ""))[:10] >= since)
+    log("ucdp", "events in window by country:", dict(per), "deaths:", deaths)
+    if incomplete:
+        log("ucdp", "WARNING incomplete versions:", incomplete)
     stamp = f"12 months to {NOW.strftime('%Y-%m')}"
     return {
         "armed_conflict": {"source": "UCDP GED Candidate", "versions": versions,
