@@ -45,10 +45,10 @@ GROUPS = {
     "Disappeared persons": "Disappeared persons",
 }
 COUNTRIES = {  # UHRI name -> site name
-    "Brunei Darussalam": "Brunei Darussalam", "Cambodia": "Cambodia", "Indonesia": "Indonesia",
+    "Brunei Darussalam": "Brunei", "Cambodia": "Cambodia", "Indonesia": "Indonesia",
     "Lao People's Democratic Republic": "Laos", "Malaysia": "Malaysia", "Myanmar": "Myanmar",
     "Philippines": "Philippines", "Singapore": "Singapore", "Thailand": "Thailand",
-    "Timor-Leste": "Timor-Leste", "Viet Nam": "Viet Nam",
+    "Timor-Leste": "Timor-Leste", "Viet Nam": "Vietnam",
 }
 RECENT_FROM = "2022"
 # Broad tags that alone do not make an item worth featuring in "latest"

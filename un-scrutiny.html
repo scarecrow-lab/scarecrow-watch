@@ -121,6 +121,9 @@ h3{ font:600 11.5px var(--mono); letter-spacing:.07em; text-transform:uppercase;
 .pos.noted{ background:rgba(196,106,58,.16); color:#c46a3a; }
 .ufoot{ color:var(--ink-faint); font-size:12px; margin-top:18px; }
 .chips{ display:flex; flex-wrap:wrap; gap:7px; margin-bottom:18px; }
+.chip .flag{ width:20px; height:15px; border-radius:2px; vertical-align:-2px; margin-right:7px; box-shadow:0 0 0 1px rgba(0,0,0,.08); }
+.ucard h2 .flag{ width:34px; height:25px; border-radius:3px; vertical-align:-3px; margin-right:11px; box-shadow:0 0 0 1px rgba(0,0,0,.08); }
+.flagcode{ font:600 10px var(--mono); border:1px solid var(--line); border-radius:3px; padding:1px 4px; margin-right:6px; }
 .ucard.hasmap{ position:relative; overflow:hidden; }
 .ucard.hasmap > *:not(.mapbg){ position:relative; z-index:1; }
 .mapbg{ position:absolute; z-index:0; right:-10px; top:-6px; width:56%; max-width:600px; opacity:.24; pointer-events:none; }
@@ -164,6 +167,14 @@ h3{ font:600 11.5px var(--mono); letter-spacing:.07em; text-transform:uppercase;
 "use strict";
 var D, MAP = "", cur = decodeURIComponent(location.hash.slice(1)) || "Thailand";
 function el(t,c,x){ var e=document.createElement(t); if(c) e.className=c; if(x!=null) e.textContent=x; return e; }
+var ISO2 = {"Myanmar":"mm","Thailand":"th","Cambodia":"kh","Laos":"la","Vietnam":"vn","Malaysia":"my","Singapore":"sg","Brunei":"bn","Philippines":"ph","Indonesia":"id","Timor-Leste":"tl"};
+function flag(name){
+  var code = ISO2[name]; if(!code) return document.createTextNode("");
+  var img = document.createElement("img"); img.className = "flag"; img.alt = ""; img.width = 20; img.height = 15; img.decoding = "async";
+  img.src = "assets/flags/" + code + ".svg";
+  img.onerror = function(){ var t = el("span","flagcode",code.toUpperCase()); img.replaceWith(t); };
+  return img;
+}
 function bars(title, rows){
   var box=el("div"); box.appendChild(el("h3",null,title));
   var max=Math.max.apply(null, rows.map(function(r){return r[1];}).concat([1]));
@@ -186,10 +197,10 @@ function items(title, list){
 function render(){
   var c=D.countries[cur], p=document.getElementById("panel"); p.innerHTML="";
   var chips=document.getElementById("chips"); chips.innerHTML="";
-  Object.keys(D.countries).forEach(function(k){ var b=el("button","chip"+(k===cur?" on":""),k); b.type="button"; b.setAttribute("aria-pressed", k===cur); b.onclick=function(){ cur=k; history.replaceState(null,"","#"+encodeURIComponent(k)); render(); }; chips.appendChild(b); });
+  Object.keys(D.countries).forEach(function(k){ var b=el("button","chip"+(k===cur?" on":"")); b.appendChild(flag(k)); b.appendChild(document.createTextNode(k)); b.type="button"; b.setAttribute("aria-pressed", k===cur); b.onclick=function(){ cur=k; history.replaceState(null,"","#"+encodeURIComponent(k)); render(); }; chips.appendChild(b); });
   var card=el("div","ucard");
   if(MAP){ var mb=el("div","mapbg"); mb.innerHTML=MAP; var hit=mb.querySelector('[data-name="'+cur.replace(/"/g,'')+'"]'); if(hit) hit.classList.add("on"); card.classList.add("hasmap"); card.appendChild(mb); }
-  card.appendChild(el("h2",null,cur));
+  var h2=el("h2"); h2.appendChild(flag(cur)); h2.appendChild(document.createTextNode(cur)); card.appendChild(h2);
   card.appendChild(el("p","sub", c.relevant + " of " + c.total + " UN recommendations and observations touch atrocity-relevant themes or groups"));
   if(c.latest_date && c.latest_date < "2024-01-01"){ card.appendChild(el("p","warn","The index has no entries for "+cur+" after "+c.latest_date+". More recent UN findings (for example from fact-finding bodies) are not in this source yet.")); }
   var st=el("div","stats");

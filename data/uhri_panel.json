@@ -31,7 +31,7 @@
   "Disappeared persons"
  ],
  "countries": {
-  "Brunei Darussalam": {
+  "Brunei": {
    "total": 858,
    "relevant": 218,
    "relevant_recent": 82,
@@ -1515,7 +1515,7 @@
     }
    ]
   },
-  "Viet Nam": {
+  "Vietnam": {
    "total": 1701,
    "relevant": 701,
    "relevant_recent": 256,
