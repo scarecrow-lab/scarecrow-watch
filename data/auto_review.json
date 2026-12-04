@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T17:25:44+00:00",
+  "generated": "2026-12-04T17:44:47+00:00",
   "pending": [
     {
       "country": "Thailand",
@@ -19,16 +19,6 @@
       "value": 0.571,
       "year": 2025,
       "source": "V-Dem via Our World in Data",
-      "status": "pending"
-    },
-    {
-      "country": "Myanmar",
-      "indicator": "neighbor_violence",
-      "published": 2,
-      "proposed": 4,
-      "value": 135,
-      "year": "12 months to 2026-12",
-      "source": "UCDP GED Candidate",
       "status": "pending"
     },
     {
