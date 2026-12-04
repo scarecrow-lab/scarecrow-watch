@@ -342,37 +342,50 @@ def ucdp():
     if not token:
         raise RuntimeError("UCDP_TOKEN is not set (request a free token from UCDP)")
     hdr = {"x-ucdp-access-token": token, "Accept": "application/json"}
-    countries = ",".join(str(c) for c in list(GW.values()) + GW_EXTRA)
     since = (NOW - timedelta(days=365)).strftime("%Y-%m-%d")
     events, versions, incomplete = {}, [], []
     yy = NOW.year % 100
-    # Monthly GED Candidate releases are versioned YY.0.N; try this year's and last year's.
+    # The API's Country filter only honours the first few codes of a list, so each
+    # country is asked for on its own (found Dec 2026: only Myanmar, Thailand and
+    # Cambodia came back when all 15 codes were sent together).
+    codes = list(GW.values()) + GW_EXTRA
+
+    def fetch(ver, code):
+        url = f"https://ucdpapi.pcr.uu.se/api/gedevents/{ver}?" + urllib.parse.urlencode({"pagesize": 1000, "Country": code, "StartDate": since})
+        got, pages, total = 0, 0, None
+        while url:
+            res = json.loads(http_text(url, hdr, tries=3))
+            pages += 1
+            total = res.get("TotalCount", total)
+            for e in res.get("Result", []) or []:
+                if e.get("id") is not None:
+                    events[e["id"]] = e
+                    got += 1
+            url = res.get("NextPageUrl") or None
+            time.sleep(0.3)
+        return got, pages, total
+
+    # Monthly GED Candidate releases are versioned YY.0.N; find which exist (this year's and last year's).
     for y in (yy, yy - 1):
         for n in range(12, 0, -1):
             ver = f"{y}.0.{n}"
-            url = f"https://ucdpapi.pcr.uu.se/api/gedevents/{ver}?" + urllib.parse.urlencode({"pagesize": 1000, "Country": countries, "StartDate": since})
-            got, pages, broke = 0, 0, None
-            while url:
+            try:
+                http_text(f"https://ucdpapi.pcr.uu.se/api/gedevents/{ver}?pagesize=1", hdr, tries=1)
+            except Exception:
+                continue
+            vgot, bad = 0, []
+            for code in codes:
                 try:
-                    # first page of a version that does not exist yet fails fast; later pages get retries
-                    res = json.loads(http_text(url, hdr, tries=1 if pages == 0 else 3))
+                    got, pages, total = fetch(ver, code)
+                    vgot += got
+                    if total is not None and got < int(total):
+                        bad.append(f"{code}: {got}/{total}")
                 except Exception as ex:
-                    if pages:
-                        broke = str(ex)[:160]
-                    break
-                pages += 1
-                for e in res.get("Result", []) or []:
-                    if e.get("id") is not None:
-                        events[e["id"]] = e
-                        got += 1
-                url = res.get("NextPageUrl") or None
-                time.sleep(0.5)
-            if got:
-                versions.append(ver)
-                total = res.get("TotalCount") if isinstance(res, dict) else None
-                log("ucdp", ver, f"events={got} pages={pages} total={total}" + (f" INCOMPLETE: {broke}" if broke else ""))
-                if broke:
-                    incomplete.append(ver)
+                    bad.append(f"{code}: {str(ex)[:80]}")
+            versions.append(ver)
+            log("ucdp", ver, f"events={vgot}" + (f" INCOMPLETE {bad}" if bad else ""))
+            if bad:
+                incomplete.append(ver)
     if not versions:
         raise RuntimeError("no UCDP candidate data returned (check the token or version names)")
     bp = read("prevent.json", {}).get("border_points", {})
