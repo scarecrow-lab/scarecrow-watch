@@ -1,0 +1,13 @@
+{
+ "approved": [
+  {
+   "country": "Myanmar",
+   "indicator": "neighbor_violence",
+   "score": 4,
+   "approved_by": "Watchara Intrasombat (Lab), via chat",
+   "date": "2026-12-05",
+   "note": "UCDP fix now counts violence in India, Bangladesh and China within ~200 km of Myanmar's border (7 -> 135 deaths, 12 months)."
+  }
+ ],
+ "rejected": []
+}
