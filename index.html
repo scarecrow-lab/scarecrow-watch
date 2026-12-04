@@ -423,6 +423,7 @@ footer p{ margin:0 0 10px; }
           <a class="navmenu-item" href="alerts.html" role="menuitem"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg><span data-i="navAlerts">Alerts</span></a>
           <a class="navmenu-item" href="briefings.html" role="menuitem"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2V5z"></path><path d="M8 8h6"></path><path d="M8 12h6"></path><path d="M8 16h4"></path></svg><span data-i="navBriefings">Briefings</span></a>
           <a class="navmenu-item" href="weekly.html" role="menuitem"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"></rect><path d="M3 9h18"></path><path d="M8 2v4"></path><path d="M16 2v4"></path></svg><span data-i="navWeekly">Weekly</span></a>
+          <a class="navmenu-item" href="un-scrutiny.html" role="menuitem"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"></path><path d="M5 7h14"></path><path d="M5 7l-3 7a4 4 0 0 0 6 0z"></path><path d="M19 7l-3 7a4 4 0 0 0 6 0z"></path></svg><span data-i="navUn">UN scrutiny</span></a>
           <a class="navmenu-item" href="satellite.html" role="menuitem"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"></path></svg><span data-i="navSatellite">Satellite check</span></a>
           <a class="navmenu-item" href="find-missing.html" role="menuitem"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.35-4.35"></path></svg><span data-i="navFindMissing">Find the Missing</span></a>
           <a class="navmenu-item" href="remembrance.html" role="menuitem"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"></path></svg><span data-i="navRemembrance">Remembrance</span></a>
@@ -477,7 +478,7 @@ footer p{ margin:0 0 10px; }
   </footer>
 </div>
 
-<script src="assets/i18n.js?v=20261009b"></script>
+<script src="assets/i18n.js?v=20261204"></script>
 <script>
 "use strict";
 const SOURCE_NAMES = {reliefweb:"ReliefWeb", googlenews:"Google News", unhcr:"UNHCR", worldbank:"World Bank", vdem:"V-Dem", ucdp:"UCDP", wikidata:"Wikidata", partners:"Curated sources"};
@@ -509,8 +510,8 @@ async function getJSON(path){
 
 async function load(){
   try{
-    const [a, s, d, m, cx, site, pv, ind, apub, arev, fba, vw, hist, flags] = await Promise.all(["data/assessments.json","data/signals.json","data/displacement.json","data/meta.json","data/context.json","data/site.json","data/prevent.json","data/indicators.json","data/auto_published.json","data/auto_review.json","data/factbook_auto.json","data/views.json","data/history.json","data/source_flags.json"].map(p => getJSON(p).catch(e => (p.includes("assessments") ? Promise.reject(e) : null))));
-    D = {a, s: s || {items:[]}, d: d || {countries:{}}, m: m || {sources:{}}, cx: cx || {}, site: site || {}, pv, ind: (ind && ind.indicators) || {}, apub: (apub && apub.countries) || {}, arev: (arev && arev.pending) || [], fba: (fba && fba.countries) || {}, vw: (vw && vw.countries) || {}, vwInfo: vw || {}, hist: (hist && hist.countries) || {}, histMonths: (hist && hist.months) || [], flags: flags || {}};
+    const [a, s, d, m, cx, site, pv, ind, apub, arev, fba, vw, hist, flags, un] = await Promise.all(["data/assessments.json","data/signals.json","data/displacement.json","data/meta.json","data/context.json","data/site.json","data/prevent.json","data/indicators.json","data/auto_published.json","data/auto_review.json","data/factbook_auto.json","data/views.json","data/history.json","data/source_flags.json","data/uhri_panel.json"].map(p => getJSON(p).catch(e => (p.includes("assessments") ? Promise.reject(e) : null))));
+    D = {a, s: s || {items:[]}, d: d || {countries:{}}, m: m || {sources:{}}, cx: cx || {}, site: site || {}, pv, ind: (ind && ind.indicators) || {}, apub: (apub && apub.countries) || {}, arev: (arev && arev.pending) || [], fba: (fba && fba.countries) || {}, vw: (vw && vw.countries) || {}, vwInfo: vw || {}, hist: (hist && hist.countries) || {}, histMonths: (hist && hist.months) || [], flags: flags || {}, un: (un && un.countries) || {}};
     applySourceFlags();
     D.a.countries.sort((x,y) => avg(y.scores) - avg(x.scores));
     const fromHash = decodeURIComponent((location.hash.match(/country=([^&]+)/) || [])[1] || "");
@@ -890,6 +891,20 @@ function histChip(name){
   return chip;
 }
 function sparkTitle(txt){ return Object.assign(el("div", "note", txt), { style: "margin:14px 0 2px" }); }
+function renderUnScrutiny(body, c){
+  const u = (D.un || {})[c.name]; if (!u || !u.relevant) return;
+  const tot = (u.upr_supported || 0) + (u.upr_noted || 0);
+  const top = (u.themes || []).slice(0, 3).map(x => x[0]).join(", ");
+  const box = el("div","reading unbox");
+  const h = el("b", null, t("unTitle") + " "); box.append(h);
+  let txt = t("unLine").replace("{n}", u.relevant).replace("{r}", u.relevant_recent).replace("{y}", u.recent_from);
+  if (top) txt += " " + t("unTop").replace("{t}", top) + ".";
+  if (tot) txt += " " + t("unNoted").replace("{p}", Math.round(u.upr_noted / tot * 100));
+  if (u.latest_date && u.latest_date < "2024-01-01") txt += " " + t("unGap").replace("{d}", u.latest_date);
+  box.append(document.createTextNode(txt + " "));
+  const a = el("a", null, t("unOpen")); a.href = "un-scrutiny.html#" + encodeURIComponent(c.name); box.append(a);
+  body.append(box);
+}
 function renderWhatChanged(body, c){
   const all = histSeries(c.name);
   const avgS = all.filter(x => x.avg != null);
@@ -1162,6 +1177,7 @@ function renderDetail(){
     const rd = el("div","reading"); rd.append(el("b",null,t("readingThisLabel") + " "), document.createTextNode(t("readingThisText"))); body.append(rd);
     renderConfidence(body, c);
     renderWhatChanged(body, c);
+    renderUnScrutiny(body, c);
     const ev = Object.entries(c.evidence || {});
     if (ev.length){
       body.append(el("h3",null,t("evidence")));

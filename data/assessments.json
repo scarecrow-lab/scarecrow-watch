@@ -146,23 +146,23 @@
           ]
         },
         "violations": {
-          "text": "Myanmar is the respondent in an ongoing ICJ genocide case (The Gambia v. Myanmar) over the 2017 Rohingya crackdown; merits hearings closed on 29 January 2026 and the court is deliberating. The Gambia says a judgment is expected in October 2026; as of 1 October the court had not announced a date. The ICC is separately investigating alleged crimes against humanity.",
+          "text": "On 19 November 2026 the International Court of Justice found that Myanmar committed genocide against the Rohingya group in northern Rakhine State during the 2017 military operations (The Gambia v. Myanmar). It is the first time the Court has found a state responsible for committing genocide. Myanmar's government called the ruling \"unfair\". The ICC is separately investigating alleged crimes against humanity.",
           "sources": [
+            {
+              "label": "ICJ press release, 19 Nov 2026",
+              "url": "https://www.refworld.org/sites/default/files/2026-11/178-20261119-pre-01-00-en.pdf"
+            },
+            {
+              "label": "ICJ case page",
+              "url": "https://www.icj-cij.org/case/178"
+            },
+            {
+              "label": "The Irrawaddy, Nov 2026",
+              "url": "https://www.irrawaddy.com/news/burma/14-countries-acknowledge-icj-ruling-on-rohingya-genocide.html"
+            },
             {
               "label": "UN IIMM case page",
               "url": "https://iimm.un.org/en/icj-gambia-v-myanmar"
-            },
-            {
-              "label": "The Business Standard, Sep 2026",
-              "url": "https://www.tbsnews.net/bangladesh/court/icj-may-deliver-rohingya-genocide-verdict-next-month-1548711"
-            },
-            {
-              "label": "HRW, Jan 2026",
-              "url": "https://www.hrw.org/news/2026/01/08/myanmar-critical-hearings-in-rohingya-genocide-case"
-            },
-            {
-              "label": "Dhaka Tribune, Aug 2026",
-              "url": "https://www.dhakatribune.com/bangladesh/418516/rohingya-genocide-case-icj-verdict-expected-in"
             }
           ]
         },

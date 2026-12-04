@@ -217,6 +217,9 @@ def main():
         with open(os.path.join(DATA, "uhri_summary.json"), "w", encoding="utf-8") as f:
             json.dump(summary, f, ensure_ascii=False, indent=1)
             f.write("\n")
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import build_uhri_panel
+        build_uhri_panel.build()
         update_meta("ok", count=len(asean))
         log("done")
     except Exception as e:

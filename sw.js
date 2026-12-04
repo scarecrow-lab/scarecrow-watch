@@ -1,5 +1,5 @@
 /* Scarecrow Watch service worker — offline app shell + fresh data */
-const VERSION = '2026-11-29-47';
+const VERSION = '2026-12-04-48';
 const SHELL = 'sw-shell-' + VERSION;
 const RUNTIME = 'sw-runtime-' + VERSION;
 
@@ -10,6 +10,8 @@ const SHELL_ASSETS = [
   './prevent.html',
   './briefings.html',
   './weekly.html',
+  './un-scrutiny.html',
+  './assets/asean-map.svg',
   './alerts.html',
   './corrections.html',
   './privacy.html',

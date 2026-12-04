@@ -1,0 +1,1671 @@
+{
+ "generated": "2026-12-04T09:16:44+00:00",
+ "source": "OHCHR Universal Human Rights Index (uhri.ohchr.org)",
+ "note": "What UN human rights mechanisms (UPR, treaty bodies, special procedures) have raised on themes and groups relevant to atrocity risk. Counts of recommendations, not a risk score.",
+ "themes_used": [
+  "Atrocity crimes & IHL",
+  "Extrajudicial executions",
+  "Enforced disappearances",
+  "Torture & ill-treatment",
+  "Arbitrary detention",
+  "Rule of law & impunity",
+  "Transitional justice",
+  "Racial discrimination",
+  "Freedom of religion",
+  "Freedom of expression",
+  "Peaceful assembly",
+  "Freedom of association",
+  "State of emergency",
+  "Counter-terrorism",
+  "Right to life"
+ ],
+ "groups_used": [
+  "Minorities",
+  "Refugees & asylum seekers",
+  "Internally displaced persons",
+  "Stateless persons",
+  "Migrants",
+  "Indigenous peoples",
+  "Persons affected by armed conflict",
+  "Human rights defenders",
+  "Disappeared persons"
+ ],
+ "countries": {
+  "Brunei Darussalam": {
+   "total": 858,
+   "relevant": 218,
+   "relevant_recent": 82,
+   "recent_from": "2022",
+   "upr_supported": 37,
+   "upr_noted": 153,
+   "latest_date": "2024-12-10",
+   "themes": [
+    [
+     "Torture & ill-treatment",
+     57
+    ],
+    [
+     "Freedom of expression",
+     41
+    ],
+    [
+     "Freedom of religion",
+     29
+    ],
+    [
+     "Racial discrimination",
+     11
+    ],
+    [
+     "Freedom of association",
+     11
+    ],
+    [
+     "Peaceful assembly",
+     10
+    ]
+   ],
+   "groups": [
+    [
+     "Minorities",
+     46
+    ],
+    [
+     "Migrants",
+     30
+    ],
+    [
+     "Stateless persons",
+     25
+    ],
+    [
+     "Refugees & asylum seekers",
+     8
+    ],
+    [
+     "Disappeared persons",
+     6
+    ],
+    [
+     "Persons affected by armed conflict",
+     5
+    ]
+   ],
+   "latest": [
+    {
+     "date": "2024-12-10",
+     "body": "UPR",
+     "symbol": "A/HRC/58/12",
+     "text": "Consider ratifying the Convention on the Prevention and Punishment of the Crime of Genocide (Armenia);",
+     "position": "Noted",
+     "by": "Armenia",
+     "tags": [
+      "Minorities",
+      "Persons affected by armed conflict"
+     ]
+    },
+    {
+     "date": "2019-06-25",
+     "body": "UPR",
+     "symbol": "A/HRC/42/11",
+     "text": "Consider acceding to the Convention on the Prevention and Punishment of the Crime of Genocide (Armenia);",
+     "position": "Noted",
+     "by": "Armenia",
+     "tags": [
+      "Atrocity crimes & IHL"
+     ]
+    },
+    {
+     "date": "2016-02-23",
+     "body": "CRC",
+     "symbol": "CRC/C/BRN/CO/2-3",
+     "text": "The Committee urges the State party to adopt a comprehensive strategy, including awareness-raising, for the elimination of gender stereotypes and of de jure and de facto discrimination against all groups of children in marginalized and disadvantaged situations, as well as girls, and ensure the implementation of all…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Stateless persons"
+     ]
+    },
+    {
+     "date": "2014-07-06",
+     "body": "UPR",
+     "symbol": "A/HRC/27/11",
+     "text": "Consider lifting reservations to articles 14, 20 and 21 of CRC and articles 9 and 29 of CEDAW ( Burkina Faso ) ;",
+     "position": "Noted",
+     "by": "Uruguay",
+     "tags": [
+      "Refugees & asylum seekers"
+     ]
+    }
+   ],
+   "noted": [
+    {
+     "date": "2024-12-10",
+     "body": "UPR",
+     "symbol": "A/HRC/58/12",
+     "text": "Consider ratifying the Convention on the Prevention and Punishment of the Crime of Genocide (Armenia);",
+     "position": "Noted",
+     "by": "Armenia",
+     "tags": [
+      "Minorities",
+      "Persons affected by armed conflict"
+     ]
+    },
+    {
+     "date": "2024-12-10",
+     "body": "UPR",
+     "symbol": "A/HRC/58/12",
+     "text": "Take steps to ratify and implement the International Convention on the Elimination of All Forms of Racial Discrimination and the International Covenant on Economic, Social and Cultural Rights (United Kingdom of Great Britain and Northern Ireland);",
+     "position": "Noted",
+     "by": "United Kingdom of Great Britain and Northern Ireland",
+     "tags": [
+      "Refugees & asylum seekers",
+      "Migrants"
+     ]
+    },
+    {
+     "date": "2019-06-25",
+     "body": "UPR",
+     "symbol": "A/HRC/42/11",
+     "text": "Consider acceding to the Convention on the Prevention and Punishment of the Crime of Genocide (Armenia);",
+     "position": "Noted",
+     "by": "Armenia",
+     "tags": [
+      "Atrocity crimes & IHL"
+     ]
+    }
+   ]
+  },
+  "Cambodia": {
+   "total": 1534,
+   "relevant": 620,
+   "relevant_recent": 220,
+   "recent_from": "2022",
+   "upr_supported": 186,
+   "upr_noted": 53,
+   "latest_date": "2024-06-03",
+   "themes": [
+    [
+     "Freedom of expression",
+     112
+    ],
+    [
+     "Torture & ill-treatment",
+     103
+    ],
+    [
+     "Racial discrimination",
+     81
+    ],
+    [
+     "Rule of law & impunity",
+     66
+    ],
+    [
+     "Freedom of association",
+     62
+    ],
+    [
+     "Enforced disappearances",
+     61
+    ]
+   ],
+   "groups": [
+    [
+     "Minorities",
+     158
+    ],
+    [
+     "Human rights defenders",
+     127
+    ],
+    [
+     "Indigenous peoples",
+     91
+    ],
+    [
+     "Disappeared persons",
+     56
+    ],
+    [
+     "Migrants",
+     52
+    ],
+    [
+     "Refugees & asylum seekers",
+     19
+    ]
+   ],
+   "latest": [
+    {
+     "date": "2024-06-03",
+     "body": "UPR",
+     "symbol": "A/HRC/57/17",
+     "text": "Create a specific anti-discrimination law for the protection of ethnic minorities (Croatia);",
+     "position": "Noted",
+     "by": "Croatia",
+     "tags": [
+      "Rule of law & impunity",
+      "Minorities"
+     ]
+    },
+    {
+     "date": "2024-03-25",
+     "body": "CED",
+     "symbol": "CED/C/KHM/CO/1",
+     "text": "The Committee requests the State party to design and implement a specific mechanism for handling requests for urgent action transmitted by the Committee under article 30 of the Convention and for implementing the Committee ’ s recommendations and requests for interim and protection measures in that context .",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Enforced disappearances",
+      "Disappeared persons"
+     ]
+    },
+    {
+     "date": "2023-03-14",
+     "body": "CESCR",
+     "symbol": "E/C.12/KHM/CO/2",
+     "text": "The Committee urges the State party: (a) To take effective and timely measures to effectively prevent acts of violence against human rights defenders working on economic, social and cultural rights, as well as other persons active in civil society organizations working on such rights. Moreover, it should take measures…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Freedom of association",
+      "Freedom of expression",
+      "Human rights defenders"
+     ]
+    },
+    {
+     "date": "2022-08-18",
+     "body": "Special Rapporteur on human rights in Cambodia",
+     "symbol": "A/HRC/51/66",
+     "text": "The Special Rapporteur recommends that the Government: (a) Implement the full range of human rights and the suggested adjustments under the 20 benchmarks he has listed, bearing in mind the country ’ s obligations under the human rights treaties and the commitments under the universal periodic review; (b) Rectify…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "State of emergency",
+      "Freedom of expression",
+      "Human rights defenders"
+     ]
+    }
+   ],
+   "noted": [
+    {
+     "date": "2024-06-03",
+     "body": "UPR",
+     "symbol": "A/HRC/57/17",
+     "text": "Adopt a comprehensive anti-discrimination law to ensure full and effective protection against all forms of discrimination in all spheres (Estonia);",
+     "position": "Noted",
+     "by": "Estonia",
+     "tags": [
+      "Rule of law & impunity"
+     ]
+    },
+    {
+     "date": "2024-06-03",
+     "body": "UPR",
+     "symbol": "A/HRC/57/17",
+     "text": "Create a specific anti-discrimination law for the protection of ethnic minorities (Croatia);",
+     "position": "Noted",
+     "by": "Croatia",
+     "tags": [
+      "Rule of law & impunity",
+      "Minorities"
+     ]
+    },
+    {
+     "date": "2019-04-05",
+     "body": "UPR",
+     "symbol": "A/HRC/41/17",
+     "text": "Effectively establish a working group on land conflicts under the aegis of the Ministry of Land Management, Urban Planning and Construction, with the participation of civil society and the European Union (France);",
+     "position": "Noted",
+     "by": "France",
+     "tags": [
+      "Indigenous peoples",
+      "Minorities"
+     ]
+    }
+   ]
+  },
+  "Indonesia": {
+   "total": 1614,
+   "relevant": 717,
+   "relevant_recent": 265,
+   "recent_from": "2022",
+   "upr_supported": 191,
+   "upr_noted": 51,
+   "latest_date": "2026-01-09",
+   "themes": [
+    [
+     "Torture & ill-treatment",
+     179
+    ],
+    [
+     "Freedom of religion",
+     78
+    ],
+    [
+     "Rule of law & impunity",
+     61
+    ],
+    [
+     "Freedom of expression",
+     61
+    ],
+    [
+     "Enforced disappearances",
+     36
+    ],
+    [
+     "Peaceful assembly",
+     24
+    ]
+   ],
+   "groups": [
+    [
+     "Migrants",
+     180
+    ],
+    [
+     "Minorities",
+     142
+    ],
+    [
+     "Indigenous peoples",
+     72
+    ],
+    [
+     "Human rights defenders",
+     59
+    ],
+    [
+     "Persons affected by armed conflict",
+     42
+    ],
+    [
+     "Disappeared persons",
+     35
+    ]
+   ],
+   "latest": [
+    {
+     "date": "2026-01-09",
+     "body": "CMW",
+     "symbol": "CMW/C/IDN/CO/2",
+     "text": "The Committee reiterates the recommendation that the State Party ratify or accede to, as soon as possible, the International Convention for the Protection of All Persons from Enforced Disappearance; the ILO Migrant Workers (Supplementary Provisions) Convention, 1975 (No. 143), the ILO Migration for Employment…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Enforced disappearances",
+      "Disappeared persons",
+      "Migrants"
+     ]
+    },
+    {
+     "date": "2025-06-12",
+     "body": "CRC",
+     "symbol": "CRC/C/IDN/CO/5-6",
+     "text": "The Committee recommends that the State Party ensure the realization of children ’ s rights in accordance with the Convention, and the Optional Protocol on the involvement of children in armed conflict and the Optional Protocol on the sale of children, child prostitution and child pornography, throughout the process…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Persons affected by armed conflict"
+     ]
+    },
+    {
+     "date": "2024-04-03",
+     "body": "CCPR",
+     "symbol": "CCPR/C/IDN/CO/2",
+     "text": "The State party should: (a) Adopt measures to ensure that all rights enshrined in the Covenant are given full effect in its domestic legal order at the provincial, regional and national levels, including by reinforcing access to effective remedies; (b) Ensure that domestic laws, including those based on Sharia law,…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Minorities"
+     ]
+    },
+    {
+     "date": "2024-03-08",
+     "body": "CESCR",
+     "symbol": "E/C.12/IDN/CO/2",
+     "text": "The Committee recommends that the State party: (a) Take measures to ensure that human rights defenders, in particular those advocating for the rights of Indigenous Peoples and on environmental and land-related issues, are able to carry out their work in a safe and enabling environment; (b) Amend or repeal the…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Rule of law & impunity",
+      "Freedom of expression",
+      "Human rights defenders",
+      "Indigenous peoples"
+     ]
+    }
+   ],
+   "noted": [
+    {
+     "date": "2022-12-07",
+     "body": "UPR",
+     "symbol": "A/HRC/52/8",
+     "text": "Accede to the 1954 Convention relating to the Status of Stateless Persons and 1961 Convention on the Reduction of Statelessness, and take all necessary measures to implement them (Luxembourg);",
+     "position": "Noted",
+     "by": "Luxembourg",
+     "tags": [
+      "Stateless persons"
+     ]
+    },
+    {
+     "date": "2022-12-07",
+     "body": "UPR",
+     "symbol": "A/HRC/52/8",
+     "text": "Consider ratifying and acceding to human rights-related agreements such as the 1951 Convention relating to the Status of Refugees and its 1967 Protocol (Sudan);",
+     "position": "Noted",
+     "by": "Sudan",
+     "tags": [
+      "Refugees & asylum seekers"
+     ]
+    },
+    {
+     "date": "2017-07-14",
+     "body": "UPR",
+     "symbol": "A/HRC/36/7",
+     "text": "Ratify the Rome Statute of the International Criminal Court (Latvia) (Madagascar) (Portugal) (Timor-Leste);",
+     "position": "Noted",
+     "by": "Madagascar, Latvia, Timor-Leste, Portugal",
+     "tags": [
+      "Rule of law & impunity",
+      "Atrocity crimes & IHL",
+      "Persons affected by armed conflict"
+     ]
+    }
+   ]
+  },
+  "Laos": {
+   "total": 1485,
+   "relevant": 514,
+   "relevant_recent": 128,
+   "recent_from": "2022",
+   "upr_supported": 105,
+   "upr_noted": 89,
+   "latest_date": "2025-10-03",
+   "themes": [
+    [
+     "Freedom of expression",
+     83
+    ],
+    [
+     "Enforced disappearances",
+     66
+    ],
+    [
+     "Racial discrimination",
+     55
+    ],
+    [
+     "Rule of law & impunity",
+     54
+    ],
+    [
+     "Freedom of association",
+     39
+    ],
+    [
+     "Freedom of religion",
+     34
+    ]
+   ],
+   "groups": [
+    [
+     "Minorities",
+     191
+    ],
+    [
+     "Human rights defenders",
+     64
+    ],
+    [
+     "Disappeared persons",
+     55
+    ],
+    [
+     "Migrants",
+     50
+    ],
+    [
+     "Persons affected by armed conflict",
+     30
+    ],
+    [
+     "Indigenous peoples",
+     27
+    ]
+   ],
+   "latest": [
+    {
+     "date": "2025-10-03",
+     "body": "CESCR",
+     "symbol": "E/C.12/LAO/CO/1",
+     "text": "Recalling its statement on human rights defenders and economic, social and cultural rights, the Committee recommends that the State Party: (a) Strengthen the protection of human rights defenders, journalists and activists working on economic, social and cultural rights and of their family members; (b) In order to…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Rule of law & impunity",
+      "Freedom of expression",
+      "Human rights defenders"
+     ]
+    },
+    {
+     "date": "2025-06-11",
+     "body": "UPR",
+     "symbol": "A/HRC/60/7",
+     "text": "Ratify the International Convention for the Protection of All Persons from Enforced Disappearance (Chile) (France) (Germany) (Malta) (Ukraine) (Uruguay);",
+     "position": "Supported",
+     "by": "France, Germany, Uruguay, Ukraine, Malta, Chile",
+     "tags": [
+      "Enforced disappearances"
+     ]
+    },
+    {
+     "date": "2024-10-30",
+     "body": "CEDAW",
+     "symbol": "CEDAW/C/LAO/CO/10",
+     "text": "The Committee recommends that the State party establish a systematic and comprehensive data collection framework that is disaggregated by sex, age, disability, ethnicity, location and socioeconomic status and utilize such data for evidence-based policymaking, ensuring that policies and programmes aimed at advancing…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Minorities"
+     ]
+    },
+    {
+     "date": "2022-09-30",
+     "body": "CRPD",
+     "symbol": "CRPD/C/LAO/CO/1",
+     "text": "The Committee encourages the State party to ratify the Optional Protocol to the Convention . In addition, recalling its general comment No. 7 (2018) on the participation of persons with disabilities, including children with disabilities, through their representative organizations, in the implementation and monitoring…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Human rights defenders"
+     ]
+    }
+   ],
+   "noted": [
+    {
+     "date": "2025-06-11",
+     "body": "UPR",
+     "symbol": "A/HRC/60/7",
+     "text": "Ratify the Optional Protocol to the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment ( Denmark ) ( Togo );",
+     "position": "Noted",
+     "by": "Denmark, Togo",
+     "tags": [
+      "Torture & ill-treatment"
+     ]
+    },
+    {
+     "date": "2025-06-11",
+     "body": "UPR",
+     "symbol": "A/HRC/60/7",
+     "text": "Adopt a comprehensive anti-discrimination law that covers all prohibited grounds of discrimination, including ethnic origin and sexual orientation (Chile);",
+     "position": "Noted",
+     "by": "Chile",
+     "tags": [
+      "Racial discrimination",
+      "Minorities"
+     ]
+    },
+    {
+     "date": "2020-03-18",
+     "body": "UPR",
+     "symbol": "A/HRC/44/6",
+     "text": "Ratify the International Convention for the Protection of All Persons from Enforced Disappearance (Chile) (Montenegro); Ratify the International Convention for the Protection of All Persons from Enforced Disappearance without reservations (Ukraine); Consider ratifying the International Convention for the Protection of…",
+     "position": "Noted",
+     "by": "Uruguay, Montenegro, Ukraine, Chile, Iraq",
+     "tags": [
+      "Enforced disappearances",
+      "Disappeared persons"
+     ]
+    }
+   ]
+  },
+  "Malaysia": {
+   "total": 1638,
+   "relevant": 702,
+   "relevant_recent": 167,
+   "recent_from": "2022",
+   "upr_supported": 88,
+   "upr_noted": 205,
+   "latest_date": "2026-02-12",
+   "themes": [
+    [
+     "Freedom of religion",
+     103
+    ],
+    [
+     "Freedom of expression",
+     78
+    ],
+    [
+     "Torture & ill-treatment",
+     68
+    ],
+    [
+     "Arbitrary detention",
+     61
+    ],
+    [
+     "Rule of law & impunity",
+     48
+    ],
+    [
+     "Racial discrimination",
+     42
+    ]
+   ],
+   "groups": [
+    [
+     "Indigenous peoples",
+     181
+    ],
+    [
+     "Migrants",
+     172
+    ],
+    [
+     "Minorities",
+     168
+    ],
+    [
+     "Refugees & asylum seekers",
+     109
+    ],
+    [
+     "Stateless persons",
+     45
+    ],
+    [
+     "Human rights defenders",
+     41
+    ]
+   ],
+   "latest": [
+    {
+     "date": "2026-02-12",
+     "body": "CRC",
+     "symbol": "CRC/C/MYS/CO/2-4",
+     "text": "The Committee recommends that the State Party ensure the realization of children ’ s rights in accordance with the Convention, the Optional Protocol on the involvement of children in armed conflict and the Optional Protocol on the sale of children, child prostitution and child pornography, throughout the process of…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Persons affected by armed conflict"
+     ]
+    },
+    {
+     "date": "2025-06-12",
+     "body": "IE Older persons",
+     "symbol": "A/HRC/60/24/ADD.1",
+     "text": "Recommendations 86. The Independent Expert makes the recommendations below to the Government as the primary duty bearer and to other stakeholders, in line with their respective mandates, including civil society organizations and the National Human Rights Institution of Malaysia. 87. In relation to legal, policy and…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Refugees & asylum seekers",
+      "Indigenous peoples"
+     ]
+    },
+    {
+     "date": "2024-06-06",
+     "body": "CEDAW",
+     "symbol": "CEDAW/C/MYS/CO/6",
+     "text": "The Committee recommends that the State party: (a) Accelerate the adoption of the Anti-discrimination Against Women Bill and ensure that it includes a comprehensive definition of discrimination against women covering direct and indirect discrimination in the public and private spheres, as well as intersecting forms of…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Indigenous peoples",
+      "Minorities"
+     ]
+    },
+    {
+     "date": "2024-03-01",
+     "body": "UPR",
+     "symbol": "A/HRC/56/11",
+     "text": "Align its national legislation with the prohibition of torture and cruel, inhuman or degrading treatment or punishment, and ratify the Convention against Torture (Switzerland);",
+     "position": "Noted",
+     "by": "Switzerland",
+     "tags": [
+      "Torture & ill-treatment"
+     ]
+    }
+   ],
+   "noted": [
+    {
+     "date": "2024-03-01",
+     "body": "UPR",
+     "symbol": "A/HRC/56/11",
+     "text": "Align its national legislation with the prohibition of torture and cruel, inhuman or degrading treatment or punishment, and ratify the Convention against Torture (Switzerland);",
+     "position": "Noted",
+     "by": "Switzerland",
+     "tags": [
+      "Torture & ill-treatment"
+     ]
+    },
+    {
+     "date": "2024-03-01",
+     "body": "UPR",
+     "symbol": "A/HRC/56/11",
+     "text": "Accede to the 1954 Convention relating to the Status of Stateless Persons (Malawi);",
+     "position": "Noted",
+     "by": "Malawi",
+     "tags": [
+      "Stateless persons"
+     ]
+    },
+    {
+     "date": "2019-01-07",
+     "body": "UPR",
+     "symbol": "A/HRC/40/11",
+     "text": "Ratify without reservations the core international human rights instruments as well as the 1951 Convention relating to the Status of Refugees (France);",
+     "position": "Noted",
+     "by": "France",
+     "tags": [
+      "Refugees & asylum seekers",
+      "Migrants"
+     ]
+    }
+   ]
+  },
+  "Myanmar": {
+   "total": 872,
+   "relevant": 423,
+   "relevant_recent": 4,
+   "recent_from": "2022",
+   "upr_supported": 113,
+   "upr_noted": 129,
+   "latest_date": "2022-06-13",
+   "themes": [
+    [
+     "Racial discrimination",
+     80
+    ],
+    [
+     "Freedom of religion",
+     71
+    ],
+    [
+     "Freedom of expression",
+     52
+    ],
+    [
+     "Torture & ill-treatment",
+     51
+    ],
+    [
+     "Arbitrary detention",
+     38
+    ],
+    [
+     "Atrocity crimes & IHL",
+     30
+    ]
+   ],
+   "groups": [
+    [
+     "Minorities",
+     240
+    ],
+    [
+     "Persons affected by armed conflict",
+     68
+    ],
+    [
+     "Internally displaced persons",
+     41
+    ],
+    [
+     "Refugees & asylum seekers",
+     28
+    ],
+    [
+     "Human rights defenders",
+     18
+    ],
+    [
+     "Stateless persons",
+     10
+    ]
+   ],
+   "latest": [
+    {
+     "date": "2022-06-13",
+     "body": "SR on the situation of human rights in Myanmar",
+     "symbol": "A/HRC/49/76",
+     "text": "The Special Rapporteur recommends that the military junta immediately: (a) Stand down, and relinquish power so that a legitimate, democratically elected parliament can convene and a government can be formed; (b) Give clear and unequivocal orders to security forces to end their attacks on the people of Myanmar and…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Arbitrary detention",
+      "Freedom of association",
+      "Peaceful assembly",
+      "Human rights defenders",
+      "Internally displaced persons"
+     ]
+    },
+    {
+     "date": "2021-09-29",
+     "body": "SR on the situation of human rights in Myanmar",
+     "symbol": "A/HRC/46/56",
+     "text": "The Special Rapporteur recommends that the military junta: (a) Stop the use of excessive and lethal force against the people of Myanmar; (b) Respect the right of peaceful assembly and association of the people of Myanmar; (c) Relinquish the power that it assumed though an illegal coup; (d) Release, unconditionally,…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Arbitrary detention",
+      "Rule of law & impunity",
+      "Freedom of association",
+      "Human rights defenders",
+      "Minorities"
+     ]
+    },
+    {
+     "date": "2020-04-29",
+     "body": "SR on the situation of human rights in Myanmar",
+     "symbol": "A/HRC/43/59",
+     "text": "Regarding the democratic space, the Special Rapporteur recommends that the Government: (a) Widen space for free and open public debate among everyone in the community in advance of the elections, ensure that all persons entitled to vote are able to exercise that right, in particular in states affected by conflict,…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Arbitrary detention",
+      "Freedom of association",
+      "Racial discrimination"
+     ]
+    },
+    {
+     "date": "2019-10-22",
+     "body": "CRPD",
+     "symbol": "CRPD/C/MMR/CO/1",
+     "text": "The Committee recommends that the State party establish formal mechanisms to ensure the effective and meaningful participation of and consultation with persons with disabilities, through their representative organizations, including their participation in the implementation of the Convention, in line with general…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Minorities"
+     ]
+    }
+   ],
+   "noted": [
+    {
+     "date": "2015-12-22",
+     "body": "UPR",
+     "symbol": "A/HRC/31/13",
+     "text": "Take further steps towards the promotion of the human rights situation in Myanmar, especially for ethnic, religious and linguistic minorities and vulnerable groups (Bahrain);",
+     "position": "Noted",
+     "by": "Bahrain",
+     "tags": [
+      "Minorities"
+     ]
+    },
+    {
+     "date": "2015-12-22",
+     "body": "UPR",
+     "symbol": "A/HRC/31/13",
+     "text": "Take the necessary steps to eliminate discrimination faced by ethnic minorities and ensure that they enjoy their right to culture and their religious freedom is protected (Mexico);",
+     "position": "Noted",
+     "by": "Mexico",
+     "tags": [
+      "Freedom of religion",
+      "Minorities"
+     ]
+    },
+    {
+     "date": "2011-03-23",
+     "body": "UPR",
+     "symbol": "A/HRC/17/9",
+     "text": "Modify the Citizenship Law of 1982 to ensure all minorities equal rights as citizens and remove all restrictions imposed on the Muslim minority in Rakhine State (Switzerland);",
+     "position": "Noted",
+     "by": "Switzerland",
+     "tags": [
+      "Minorities"
+     ]
+    }
+   ]
+  },
+  "Philippines": {
+   "total": 1732,
+   "relevant": 910,
+   "relevant_recent": 343,
+   "recent_from": "2022",
+   "upr_supported": 113,
+   "upr_noted": 153,
+   "latest_date": "2025-05-01",
+   "themes": [
+    [
+     "Torture & ill-treatment",
+     145
+    ],
+    [
+     "Rule of law & impunity",
+     131
+    ],
+    [
+     "Extrajudicial executions",
+     109
+    ],
+    [
+     "Right to life",
+     86
+    ],
+    [
+     "Enforced disappearances",
+     79
+    ],
+    [
+     "Freedom of expression",
+     71
+    ]
+   ],
+   "groups": [
+    [
+     "Migrants",
+     199
+    ],
+    [
+     "Indigenous peoples",
+     168
+    ],
+    [
+     "Minorities",
+     139
+    ],
+    [
+     "Human rights defenders",
+     96
+    ],
+    [
+     "Disappeared persons",
+     81
+    ],
+    [
+     "Persons affected by armed conflict",
+     72
+    ]
+   ],
+   "latest": [
+    {
+     "date": "2025-05-01",
+     "body": "SR Freedom of expression",
+     "symbol": "A/HRC/59/50/ADD.1",
+     "text": "The Special Rapporteur recommends that the Government : (a) Ratify relevant international human rights treaties, including the International Convention for the Protection of All Persons from Enforced Disappearance, and restore its past ratification of the Rome Statute of the International Criminal Court; (b) Extend a…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Rule of law & impunity",
+      "Enforced disappearances",
+      "Atrocity crimes & IHL",
+      "Disappeared persons"
+     ]
+    },
+    {
+     "date": "2025-03-04",
+     "body": "CESCR",
+     "symbol": "E/C.12/PHL/CO/7",
+     "text": "Recalling its statement on human rights defenders and economic, social and cultural rights, the Committee recommends that the State Party: (a) Expedite the adoption of the human rights defenders protection bill, which includes specific provisions that the Government is responsible for protecting human rights…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Rule of law & impunity",
+      "Freedom of association",
+      "Counter-terrorism",
+      "Human rights defenders"
+     ]
+    },
+    {
+     "date": "2024-06-24",
+     "body": "SR Climate Change",
+     "symbol": "A/HRC/56/46/ADD.2",
+     "text": "Recommendations 64. The Special Rapporteur believes that the Government should implement the following recommendations to address some of his concerns: (a) The Government should rapidly develop a strategic plan of implementation for all the climate change policies that it has developed. It needs to identify gaps in…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Rule of law & impunity",
+      "Indigenous peoples",
+      "Internally displaced persons"
+     ]
+    },
+    {
+     "date": "2023-12-26",
+     "body": "SR Sale of children",
+     "symbol": "A/HRC/55/55/ADD.1",
+     "text": "(a) Incorporate sale of children into the Criminal Code as a crime distinct from trafficking in children, in line with articles 2 and 3 of the Optional Protocol to the Convention on the Rights of the Child on the sale of children, child prostitution and child pornography; (b) Ensure consistency in all national…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Enforced disappearances",
+      "Disappeared persons"
+     ]
+    }
+   ],
+   "noted": [
+    {
+     "date": "2022-12-12",
+     "body": "UPR",
+     "symbol": "A/HRC/52/13",
+     "text": "Ratify the Optional Protocols to the Convention on the Rights of the Child and the International Convention for the Protection of All Persons from Enforced Disappearance (Brazil);",
+     "position": "Noted",
+     "by": "Brazil",
+     "tags": [
+      "Enforced disappearances",
+      "Disappeared persons"
+     ]
+    },
+    {
+     "date": "2022-12-12",
+     "body": "UPR",
+     "symbol": "A/HRC/52/13",
+     "text": "Ratify the International Convention for the Protection of All Persons from Enforced Disappearance (Chile) (Denmark) (France) (Italy) (Japan) (Morocco) (Niger);",
+     "position": "Noted",
+     "by": "France, Niger, Morocco, Denmark, Japan, Chile, Italy",
+     "tags": [
+      "Enforced disappearances",
+      "Disappeared persons"
+     ]
+    },
+    {
+     "date": "2017-07-18",
+     "body": "UPR",
+     "symbol": "A/HRC/36/12",
+     "text": "Ratify and implement without delay the International Convention for the Protection of All Persons from Enforced Disappearance (France);",
+     "position": "Noted",
+     "by": "France",
+     "tags": [
+      "Enforced disappearances",
+      "Disappeared persons"
+     ]
+    }
+   ]
+  },
+  "Singapore": {
+   "total": 1203,
+   "relevant": 385,
+   "relevant_recent": 85,
+   "recent_from": "2022",
+   "upr_supported": 102,
+   "upr_noted": 107,
+   "latest_date": "2026-01-12",
+   "themes": [
+    [
+     "Racial discrimination",
+     84
+    ],
+    [
+     "Torture & ill-treatment",
+     66
+    ],
+    [
+     "Freedom of expression",
+     56
+    ],
+    [
+     "Peaceful assembly",
+     30
+    ],
+    [
+     "Freedom of religion",
+     28
+    ],
+    [
+     "Freedom of association",
+     23
+    ]
+   ],
+   "groups": [
+    [
+     "Minorities",
+     134
+    ],
+    [
+     "Migrants",
+     121
+    ],
+    [
+     "Human rights defenders",
+     33
+    ],
+    [
+     "Refugees & asylum seekers",
+     22
+    ],
+    [
+     "Stateless persons",
+     11
+    ],
+    [
+     "Disappeared persons",
+     7
+    ]
+   ],
+   "latest": [
+    {
+     "date": "2026-01-12",
+     "body": "SR Environment",
+     "symbol": "A/HRC/61/47/ADD.1",
+     "text": "(j) Regulating procedural environmental rights, including access to information, public participation and access to justice and remedy, aligned with international principles, implementing the ASEAN Declaration on the Right to a Safe, Clean, Healthy and Sustainable Environment as a minimum standard, and establishing…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Rule of law & impunity",
+      "Freedom of expression"
+     ]
+    },
+    {
+     "date": "2024-06-06",
+     "body": "CEDAW",
+     "symbol": "CEDAW/C/SGP/CO/6",
+     "text": "The Committee urges the State party to uphold its commitment to women’s human rights, including the right to life, the right of access to justice and the rights to freedom of expression and assembly. It calls upon the State party to strengthen the application of the Convention in legal proceedings in the State party…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Right to life",
+      "Peaceful assembly",
+      "Freedom of expression",
+      "Human rights defenders",
+      "Migrants"
+     ]
+    },
+    {
+     "date": "2022-10-05",
+     "body": "CRPD",
+     "symbol": "CRPD/C/SGP/CO/1",
+     "text": "The Committee recalls its joint statement, with the Committee on the Rights of the Child, on the rights of children with disabilities (2022), and recommends that the State party: (a) Adopt a comprehensive strategy to ensure that children with disabilities, including autistic children, children with intellectual…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Torture & ill-treatment"
+     ]
+    },
+    {
+     "date": "2022-02-02",
+     "body": "CERD",
+     "symbol": "CERD/C/SGP/CO/1",
+     "text": "Recalling the guidelines for reporting under the Convention, the Committee recommends that, in its next periodic report, the State party provide comprehensive data on the ethnic composition of the population, disaggregated by ethnic or national origin, including on non-citizens, such as migrants, refugees and…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Refugees & asylum seekers",
+      "Migrants"
+     ]
+    }
+   ],
+   "noted": [
+    {
+     "date": "2021-07-22",
+     "body": "UPR",
+     "symbol": "A/HRC/48/16",
+     "text": "Ratify other core international human rights treaties, namely, the International Covenant on Civil and Political Rights, the International Covenant on Economic, Social and Cultural Rights, the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment and the Optional Protocol to the…",
+     "position": "Noted",
+     "by": "Slovenia",
+     "tags": [
+      "Torture & ill-treatment"
+     ]
+    },
+    {
+     "date": "2021-07-22",
+     "body": "UPR",
+     "symbol": "A/HRC/48/16",
+     "text": "Ratify the core international human rights treaties, including the International Covenant on Civil and Political Rights, the International Covenant on Economic, Social and Cultural Rights, the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment and the International Convention for…",
+     "position": "Noted",
+     "by": "Czechia",
+     "tags": [
+      "Enforced disappearances",
+      "Torture & ill-treatment"
+     ]
+    },
+    {
+     "date": "2016-04-15",
+     "body": "UPR",
+     "symbol": "A/HRC/32/17",
+     "text": "Ratify all core human rights treaties to which it is not yet a party, including the International Convention on the Elimination of All Forms of Racial Discrimination; the International Covenant on Civil and Political Rights; the International Covenant on Economic, Social and Cultural Rights; and the Convention against…",
+     "position": "Noted",
+     "by": "Latvia",
+     "tags": [
+      "Racial discrimination",
+      "Torture & ill-treatment",
+      "Minorities"
+     ]
+    }
+   ]
+  },
+  "Thailand": {
+   "total": 1398,
+   "relevant": 625,
+   "relevant_recent": 128,
+   "recent_from": "2022",
+   "upr_supported": 168,
+   "upr_noted": 89,
+   "latest_date": "2025-07-10",
+   "themes": [
+    [
+     "Torture & ill-treatment",
+     145
+    ],
+    [
+     "Freedom of expression",
+     101
+    ],
+    [
+     "Enforced disappearances",
+     72
+    ],
+    [
+     "Racial discrimination",
+     66
+    ],
+    [
+     "Rule of law & impunity",
+     51
+    ],
+    [
+     "Peaceful assembly",
+     43
+    ]
+   ],
+   "groups": [
+    [
+     "Minorities",
+     148
+    ],
+    [
+     "Migrants",
+     140
+    ],
+    [
+     "Refugees & asylum seekers",
+     88
+    ],
+    [
+     "Indigenous peoples",
+     76
+    ],
+    [
+     "Disappeared persons",
+     69
+    ],
+    [
+     "Human rights defenders",
+     53
+    ]
+   ],
+   "latest": [
+    {
+     "date": "2025-07-10",
+     "body": "CEDAW",
+     "symbol": "CEDAW/C/THA/CO/8",
+     "text": "In line with the Committee’s previous concluding observations ( CEDAW/C/THA/CO/6-7 , para. 23), the Committee recommends that the State Party: (a) Ensure that women and girls in the Southern Border Provinces are free from undue restrictions on their human rights, including arbitrary arrest, interrogations and…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Arbitrary detention"
+     ]
+    },
+    {
+     "date": "2025-05-19",
+     "body": "WG Women & girls",
+     "symbol": "A/HRC/59/45/ADD.2",
+     "text": "With regard to the legal framework, the Working Group recommends that the Government: (a) Ratify the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families and the Optional Protocol to the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Rule of law & impunity",
+      "Torture & ill-treatment",
+      "Refugees & asylum seekers",
+      "Migrants"
+     ]
+    },
+    {
+     "date": "2024-11-26",
+     "body": "CAT",
+     "symbol": "CAT/C/THA/CO/2",
+     "text": "The State party should ensure that its domestic legislation is in full conformity with the Convention by ensuring that the list of purposes for torture contained in the Prevention and Suppression of Torture and Enforced Disappearance Act is established as illustrative, rather than exhaustive. The State party should…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Enforced disappearances",
+      "Torture & ill-treatment",
+      "Disappeared persons"
+     ]
+    },
+    {
+     "date": "2022-02-10",
+     "body": "CERD",
+     "symbol": "CERD/C/THA/CO/4-8",
+     "text": "Recalling its reporting guidelines and its general recommendation No. 8 (1990) concerning the interpretation and application of article 1 (1) and (4) of the Convention, the Committee recommends that the State party collect and provide updated statistic s on the demographic composition of its population based on…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Refugees & asylum seekers",
+      "Indigenous peoples"
+     ]
+    }
+   ],
+   "noted": [
+    {
+     "date": "2021-12-21",
+     "body": "UPR",
+     "symbol": "A/HRC/49/17",
+     "text": "Proceed with the ratification of the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families (Togo);",
+     "position": "Noted",
+     "by": "Togo",
+     "tags": [
+      "Migrants"
+     ]
+    },
+    {
+     "date": "2021-12-21",
+     "body": "UPR",
+     "symbol": "A/HRC/49/17",
+     "text": "Ratify the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families (Côte d’Ivoire);",
+     "position": "Noted",
+     "by": "",
+     "tags": [
+      "Migrants"
+     ]
+    },
+    {
+     "date": "2016-07-15",
+     "body": "UPR",
+     "symbol": "A/HRC/33/16",
+     "text": "Ratify the International Convention on the Protection of the Rights of All Migrant Workers and Members of their Families (Guatemala); Sign and ratify the International Convention on the Protection of the Rights of All Migrant Workers and Members of their Families (Turkey); Ratify and accede to the International…",
+     "position": "Noted",
+     "by": "Türkiye, Guatemala, Sierra Leone",
+     "tags": [
+      "Migrants"
+     ]
+    }
+   ]
+  },
+  "Timor-Leste": {
+   "total": 1037,
+   "relevant": 309,
+   "relevant_recent": 60,
+   "recent_from": "2022",
+   "upr_supported": 62,
+   "upr_noted": 4,
+   "latest_date": "2026-10-16",
+   "themes": [
+    [
+     "Torture & ill-treatment",
+     73
+    ],
+    [
+     "Enforced disappearances",
+     44
+    ],
+    [
+     "Rule of law & impunity",
+     41
+    ],
+    [
+     "Freedom of expression",
+     18
+    ],
+    [
+     "Atrocity crimes & IHL",
+     11
+    ],
+    [
+     "Right to life",
+     9
+    ]
+   ],
+   "groups": [
+    [
+     "Migrants",
+     71
+    ],
+    [
+     "Disappeared persons",
+     45
+    ],
+    [
+     "Persons affected by armed conflict",
+     40
+    ],
+    [
+     "Indigenous peoples",
+     26
+    ],
+    [
+     "Human rights defenders",
+     15
+    ],
+    [
+     "Minorities",
+     11
+    ]
+   ],
+   "latest": [
+    {
+     "date": "2026-10-16",
+     "body": "CRC",
+     "symbol": "CRC/C/TLS/CO/4",
+     "text": "Access to justice and remedy 11. The Committee recommends that the State Party: (a) Ensure that all children have access to confidential, child-friendly and independent complaint mechanisms in schools, foster care systems, alternative care settings and detention for reporting all forms of violence, abuse,…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Transitional justice"
+     ]
+    },
+    {
+     "date": "2023-06-04",
+     "body": "CEDAW",
+     "symbol": "CEDAW/C/TLS/CO/4",
+     "text": "Recalling its general recommendation No. 33 (2015) on women’s access to justice, the Committee recalls the State party’s obligation to ensure that women’s rights are protected against violations by all components of plural justice systems. It recommends that the State party: (a) Accelerate the adoption of the draft…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Minorities"
+     ]
+    },
+    {
+     "date": "2022-04-04",
+     "body": "UPR",
+     "symbol": "A/HRC/50/12",
+     "text": "Bolster the framework of guarantees for protection through the ratification of pending international human rights, including the Convention on the Rights of Persons with Disabilities and the International Convention for the Protection of All Persons from Enforced Disappearance (Dominican Republic);",
+     "position": "Supported",
+     "by": "Dominican Republic",
+     "tags": [
+      "Enforced disappearances",
+      "Disappeared persons"
+     ]
+    },
+    {
+     "date": "2019-08-02",
+     "body": "SR Indigenous",
+     "symbol": "A/HRC/42/37",
+     "text": "State s should explicitly recognize, in constitutional or other legal provisions, the right of indigenous peoples to maintain and operate their own legal system s and institutions. The United Nations, its Member States, and other stakeholders should support indigenous peoples in their advocacy for the recognition of…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Indigenous peoples"
+     ]
+    }
+   ],
+   "noted": [
+    {
+     "date": "2022-04-04",
+     "body": "UPR",
+     "symbol": "A/HRC/50/12",
+     "text": "Ratify the 1954 Convention relating to the Status of Stateless Persons, the 1961 Convention on the Reduction of Statelessness, the Convention on Cluster Munitions and the Arms Trade Treaty (Panama);",
+     "position": "Noted",
+     "by": "Panama",
+     "tags": [
+      "Refugees & asylum seekers"
+     ]
+    },
+    {
+     "date": "2016-12-28",
+     "body": "UPR",
+     "symbol": "A/HRC/34/11",
+     "text": "Accede to the 1954 Convention relating to the Status of Stateless Persons and the 1961 Convention on the Reduction of Statelessness (Australia);",
+     "position": "Noted",
+     "by": "Australia",
+     "tags": [
+      "Stateless persons"
+     ]
+    },
+    {
+     "date": "2016-12-28",
+     "body": "UPR",
+     "symbol": "A/HRC/34/11",
+     "text": "Ratify the Convention on the Prevention and Punishment of the Crime of Genocide (Armenia);",
+     "position": "Noted",
+     "by": "Armenia",
+     "tags": [
+      "Atrocity crimes & IHL"
+     ]
+    }
+   ]
+  },
+  "Viet Nam": {
+   "total": 1701,
+   "relevant": 701,
+   "relevant_recent": 256,
+   "recent_from": "2022",
+   "upr_supported": 200,
+   "upr_noted": 79,
+   "latest_date": "2026-02-25",
+   "themes": [
+    [
+     "Freedom of expression",
+     145
+    ],
+    [
+     "Freedom of religion",
+     87
+    ],
+    [
+     "Torture & ill-treatment",
+     79
+    ],
+    [
+     "Racial discrimination",
+     62
+    ],
+    [
+     "Rule of law & impunity",
+     56
+    ],
+    [
+     "Freedom of association",
+     50
+    ]
+   ],
+   "groups": [
+    [
+     "Minorities",
+     297
+    ],
+    [
+     "Indigenous peoples",
+     90
+    ],
+    [
+     "Human rights defenders",
+     71
+    ],
+    [
+     "Migrants",
+     57
+    ],
+    [
+     "Disappeared persons",
+     29
+    ],
+    [
+     "Refugees & asylum seekers",
+     14
+    ]
+   ],
+   "latest": [
+    {
+     "date": "2026-02-25",
+     "body": "CEDAW",
+     "symbol": "CEDAW/C/VNM/CO/9",
+     "text": "Recalling its general recommendation No. 33, the Committee recommends that the State Party: (a) Guarantee the application of article 20 of the Constitution to adopt effective measures for the protection of women human rights defenders, women journalists and women activists, including their due process rights and their…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Freedom of association",
+      "Peaceful assembly",
+      "Freedom of expression",
+      "Human rights defenders"
+     ]
+    },
+    {
+     "date": "2025-07-21",
+     "body": "CCPR",
+     "symbol": "CCPR/C/VNM/CO/4",
+     "text": "In the light of the Committee ’ s general comment No. 29 (2001) on derogations from provisions of the Covenant during a state of emergency, the State Party should promptly amend legislation governing states of emergency in order to ensure its full compliance with all the requirements of article 4 of the Covenant. In…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "State of emergency"
+     ]
+    },
+    {
+     "date": "2025-04-28",
+     "body": "CRPD",
+     "symbol": "CRPD/C/VNM/CO/1",
+     "text": "Recalling its general comment No. 7 (2018) on the participation of persons with disabilities, including children with disabilities, through their representative organizations, in the implementation and monitoring of the Convention, the Committee recommends that the State party: (a) Conduct a comprehensive review of…",
+     "position": "",
+     "by": "",
+     "tags": [
+      "Indigenous peoples",
+      "Minorities"
+     ]
+    },
+    {
+     "date": "2024-06-05",
+     "body": "UPR",
+     "symbol": "A/HRC/57/7",
+     "text": "Continue to consider ratifying the main international human rights instruments to which it is not yet a party, including the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families, the International Convention for the Protection of All Persons from Enforced…",
+     "position": "Supported",
+     "by": "Uruguay",
+     "tags": [
+      "Enforced disappearances",
+      "Disappeared persons",
+      "Migrants"
+     ]
+    }
+   ],
+   "noted": [
+    {
+     "date": "2024-06-05",
+     "body": "UPR",
+     "symbol": "A/HRC/57/7",
+     "text": "Accede to the remaining treaties and protocols, especially the International Convention on the Protection of the Rights of Migrant Workers and Members of Their Families and the International Convention for the Protection of All Persons from Enforced Disappearance (Gambia);",
+     "position": "Noted",
+     "by": "Gambia",
+     "tags": [
+      "Enforced disappearances",
+      "Disappeared persons",
+      "Migrants"
+     ]
+    },
+    {
+     "date": "2024-06-05",
+     "body": "UPR",
+     "symbol": "A/HRC/57/7",
+     "text": "Ratify the International Convention for the Protection of all Persons from Enforced Disappearance (France) (Malta) (Mongolia) (Morocco);",
+     "position": "Noted",
+     "by": "France, Morocco, Mongolia, Malta",
+     "tags": [
+      "Enforced disappearances",
+      "Disappeared persons"
+     ]
+    },
+    {
+     "date": "2019-03-28",
+     "body": "UPR",
+     "symbol": "A/HRC/41/7",
+     "text": "Ratify the Optional Protocol to the Convention against Torture (Denmark); Ratify and implement the Optional Protocol to the Convention against Torture, including by establishing a national preventive mechanism in accordance with the Protocol (Hungary); Ratify the Optional Protocol to the Convention against Torture…",
+     "position": "Noted",
+     "by": "Denmark, Ukraine, Czechia, Hungary",
+     "tags": [
+      "Rule of law & impunity",
+      "Torture & ill-treatment"
+     ]
+    }
+   ]
+  }
+ }
+}
