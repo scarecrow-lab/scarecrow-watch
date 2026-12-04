@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T17:20:42+00:00",
+  "generated": "2026-12-04T17:25:44+00:00",
   "pending": [
     {
       "country": "Thailand",
@@ -22,21 +22,11 @@
       "status": "pending"
     },
     {
-      "country": "Philippines",
-      "indicator": "armed_conflict",
-      "published": 3,
-      "proposed": 1,
-      "value": 0,
-      "year": "12 months to 2026-12",
-      "source": "UCDP GED Candidate",
-      "status": "pending"
-    },
-    {
-      "country": "Indonesia",
-      "indicator": "armed_conflict",
-      "published": 3,
-      "proposed": 1,
-      "value": 0,
+      "country": "Myanmar",
+      "indicator": "neighbor_violence",
+      "published": 2,
+      "proposed": 4,
+      "value": 135,
       "year": "12 months to 2026-12",
       "source": "UCDP GED Candidate",
       "status": "pending"
