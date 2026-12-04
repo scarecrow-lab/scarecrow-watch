@@ -464,7 +464,7 @@ def review_auto(indicators):
                     pub[key] = {"score": prev, "value": None, "year": None, "source": "Lab score kept pending review", "at": stamp}
     write("auto_published.json", {"generated": stamp, "countries": published["countries"]})
     write("auto_review.json", {"generated": stamp, "pending": pending})
-    return len(pending)
+    return sum(1 for p in pending if p.get("status") == "pending")
 
 
 # ---------- Factbook: World Bank figures + Wikidata leaders ----------

@@ -1,13 +1,54 @@
 {
- "approved": [
-  {
-   "country": "Myanmar",
-   "indicator": "neighbor_violence",
-   "score": 4,
-   "approved_by": "Watchara Intrasombat (Lab), via chat",
-   "date": "2026-12-05",
-   "note": "UCDP fix now counts violence in India, Bangladesh and China within ~200 km of Myanmar's border (7 -> 135 deaths, 12 months)."
-  }
- ],
- "rejected": []
+  "approved": [
+    {
+      "country": "Myanmar",
+      "indicator": "neighbor_violence",
+      "score": 4,
+      "approved_by": "Watchara Intrasombat (Lab), via chat",
+      "date": "2026-12-05",
+      "note": "UCDP fix now counts violence in India, Bangladesh and China within ~200 km of Myanmar's border (7 -> 135 deaths, 12 months)."
+    }
+  ],
+  "rejected": [
+    {
+      "country": "Thailand",
+      "indicator": "exec_constraints",
+      "score": 1,
+      "rejected_by": "Watchara Intrasombat (Lab), via chat",
+      "date": "2026-12-05",
+      "note": "V-Dem 0.916 is the highest in ASEAN and out of line with Thailand's structure; keep Lab score pending a source check."
+    },
+    {
+      "country": "Laos",
+      "indicator": "judicial_independence",
+      "score": 3,
+      "rejected_by": "Watchara Intrasombat (Lab), via chat",
+      "date": "2026-12-05",
+      "note": "V-Dem 0.571 far above Vietnam (0.152) and Cambodia (0.072) for a comparable one-party state; keep Lab score."
+    },
+    {
+      "country": "Myanmar",
+      "indicator": "leader",
+      "names": "Head of state: Myint Swe; head of government: Min Aung Hlaing",
+      "rejected_by": "Watchara Intrasombat (Lab), via chat",
+      "date": "2026-12-05",
+      "note": "Wikidata outdated: Min Aung Hlaing sworn in as President 10 Apr 2026."
+    },
+    {
+      "country": "Thailand",
+      "indicator": "leader",
+      "names": "Head of state: Rama X of Thailand; head of government: Paetongtarn Shinawatra, Phumtham Wechayachai",
+      "rejected_by": "Watchara Intrasombat (Lab), via chat",
+      "date": "2026-12-05",
+      "note": "Wikidata outdated: Anutin re-elected PM after the 8 Feb 2026 election."
+    },
+    {
+      "country": "Vietnam",
+      "indicator": "leader",
+      "names": "Head of state: Tô Lâm; head of government: Phạm Minh Chính",
+      "rejected_by": "Watchara Intrasombat (Lab), via chat",
+      "date": "2026-12-05",
+      "note": "Wikidata outdated: Le Minh Hung became PM 7 Apr 2026."
+    }
+  ]
 }
