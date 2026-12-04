@@ -1,0 +1,37 @@
+name: Update UN recommendations (UHRI)
+
+on:
+  schedule:
+    - cron: "40 0 * * 0"   # Sundays 07:40 Bangkok time
+  workflow_dispatch: {}     # "Run workflow" button for a manual update
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data        # never runs at the same time as the daily data update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Fetch UHRI recommendations for ASEAN
+        run: python scripts/fetch_uhri.py
+      - name: Commit if anything changed
+        run: |
+          git config user.name "scarecrow-bot"
+          git config user.email "scarecrow-bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "UHRI update $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase
+            git push
+          fi
