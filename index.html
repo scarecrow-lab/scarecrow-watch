@@ -402,6 +402,8 @@ footer p{ margin:0 0 10px; }
 .skip-link{ position:absolute; left:-9999px; top:0; z-index:200; background:var(--gold); color:#13161d; padding:10px 16px; border-radius:0 0 8px 0; font:600 13px var(--sans,'IBM Plex Sans',sans-serif); text-decoration:none; }
 .skip-link:focus{ left:0; }
 @media (prefers-reduced-motion: reduce){ *{ animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; scroll-behavior:auto !important; } }
+.fc-explain{ border-left:3px solid var(--gold); padding-left:14px; }
+.fx-list{ margin:6px 0 8px; padding-left:18px; } .fx-list li{ margin:4px 0; font-size:14px; }
 </style>
 </head>
 <body>
@@ -478,7 +480,7 @@ footer p{ margin:0 0 10px; }
   </footer>
 </div>
 
-<script src="assets/i18n.js?v=20261204"></script>
+<script src="assets/i18n.js?v=20261205"></script>
 <script>
 "use strict";
 const SOURCE_NAMES = {reliefweb:"ReliefWeb", googlenews:"Google News", unhcr:"UNHCR", worldbank:"World Bank", vdem:"V-Dem", ucdp:"UCDP", wikidata:"Wikidata", partners:"Curated sources"};
@@ -989,6 +991,49 @@ function viewsChart(monthly){
   const last = rows[n - 1];
   return svgEl(`<svg class="vw-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Projected monthly fatalities, next 12 months">${grid}<polygon points="${area}" fill="var(--gold)" fill-opacity="0.12"/><polyline points="${line}" fill="none" stroke="var(--gold)" stroke-width="2"/><circle cx="${x(n - 1).toFixed(1)}" cy="${y(last.fatalities).toFixed(1)}" r="3" fill="var(--gold)"/>${xl}</svg>`);
 }
+function fcExplain(c, v){
+  // Plain-language reading of the forecast, built only from data the page already holds.
+  const box = el("div","vw-sec fc-explain"); box.append(el("h4",null,t("fxH")));
+  const get = (k) => { const x = (D.ind || {})[k] || {}; const cc = x.countries || x; const r = cc[c.name]; return r && r.value != null ? r : null; };
+  const own = get("armed_conflict"), nb = get("neighbor_violence");
+  const parts = [];
+  if (own){
+    if (own.value > 0) parts.push(t("fxOwn").replace("{n}", fmt(own.value)));
+    else if ((v.fatalities_sum_12m || 0) >= 50) parts.push(t("fxOwnGap").replace("{f}", fmt(v.fatalities_sum_12m)));
+    else parts.push(t("fxOwnNone"));
+  }
+  if (nb && nb.value > 0) parts.push(t("fxNb").replace("{n}", fmt(nb.value)));
+  // how the forecast itself has moved over recent model runs
+  const h = (D.hist || {})[c.name] || {}, months = (D.histMonths || []).slice().sort();
+  const runs = months.map(m => [m, h[m] && h[m].views_fat]).filter(x => x[1] != null);
+  if (runs.length >= 2){
+    const [m0, f0] = runs[Math.max(0, runs.length - 3)], [, f1] = runs[runs.length - 1];
+    if (f0 != null && f1 != null && f0 !== f1) parts.push(t(f1 > f0 ? "fxUp" : "fxDown").replace("{a}", fmt(f0)).replace("{b}", fmt(f1)).replace("{m}", m0));
+  }
+  const p = el("p", null, parts.length ? parts.join(" ") : t("fxNoData")); box.append(p);
+  // far-horizon spike
+  const mo = (v.monthly || []).map(x => x.fatalities).filter(x => x != null);
+  if (mo.length >= 6){
+    const last = mo[mo.length - 1], rest = mo.slice(0, -1).slice().sort((a,b)=>a-b), med = rest[Math.floor(rest.length/2)];
+    if (last === Math.max(...mo) && med > 0 && last > 1.6 * med) box.append(el("p","muted", t("fxEdge")));
+  }
+  // recent signals that look like armed conflict, newest first
+  const CONF = /\b(clash\w*|fighting|fought|insurgen\w*|militant\w*|separatist\w*|rebel\w*|armed group\w*|army|military|troops?|soldiers?|airstrikes?|air strikes?|shelling|bomb\w*|ceasefire|conflict|junta|landmines?|border dispute)\b/i;
+  const CRIME = /\b(mall|robbery|domestic|traffic|scam|fraud|drug\w*|football|concert)\b/i;
+  const NAMES = {Myanmar:"Myanmar|Burm\\w*|Rakhine|Arakan|Kachin|Shan|Karen|Karenni|Chin|Sagaing|Tatmadaw|junta", Thailand:"Thai\\w*|Narathiwat|Pattani|Yala|Songkhla", Cambodia:"Cambodia\\w*|Khmer", Laos:"Lao\\w*", Vietnam:"Viet\\s?nam\\w*", Malaysia:"Malaysia\\w*|Sabah|Sarawak", Singapore:"Singapore\\w*", Brunei:"Brunei\\w*", Philippines:"Philippin\\w*|Filipino|Mindanao|Sulu|BARMM|NPA", Indonesia:"Indonesia\\w*|Papua\\w*|Aceh", "Timor-Leste":"Timor\\w*"};
+  const HERE = new RegExp("\\b(" + (NAMES[c.name] || c.name) + ")\\b", "i");
+  const AWAY = /\b(Russia\w*|Ukrain\w*|Gaza|Israel\w*|Iran\w*|Hormuz|Sudan|Yemen)\b/i;
+  const sig = ((D.s || {}).items || []).filter(i => { const ti = i.title || ""; return i.country === c.name && CONF.test(ti) && HERE.test(ti) && !CRIME.test(ti) && !AWAY.test(ti); })
+    .sort((a,b) => String(b.date).localeCompare(String(a.date))).slice(0, 3);
+  if (sig.length){
+    box.append(el("p",null,t("fxSig")));
+    const ul = el("ul","fx-list");
+    sig.forEach(i => { const li = el("li"); li.append(document.createTextNode(String(i.date).slice(0,10) + " · ")); li.append(link(i.url, i.title)); if (i.source) li.append(el("span","muted"," · " + i.source)); ul.append(li); });
+    box.append(ul);
+  }
+  box.append(el("p","muted",t("fxNote")));
+  return box;
+}
 function renderForecast(body, c){
   const v = (D.vw || {})[c.name], info = D.vwInfo || {};
   body.append(el("p","note", t("fcLead")));
@@ -1003,6 +1048,7 @@ function renderForecast(body, c){
   body.append(stats);
   body.append(el("div","note", t("fcChartTitle")));
   const ch = viewsChart(v.monthly); if (ch) body.append(ch);
+  body.append(fcExplain(c, v));
   const mk = (h, p) => { const s = el("div","vw-sec"); s.append(el("h4",null,h), el("p",null,p)); return s; };
   body.append(mk(t("fcMovesH"), t("fcMoves")));
   body.append(mk(t("fcWhatH"), t("vwViolence")));
