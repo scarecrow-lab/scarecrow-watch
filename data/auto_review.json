@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T17:44:47+00:00",
+  "generated": "2026-12-04T18:02:45+00:00",
   "pending": [
     {
       "country": "Thailand",
@@ -9,7 +9,7 @@
       "value": 0.916,
       "year": 2025,
       "source": "V-Dem via Our World in Data",
-      "status": "pending"
+      "status": "rejected"
     },
     {
       "country": "Laos",
@@ -19,7 +19,7 @@
       "value": 0.571,
       "year": 2025,
       "source": "V-Dem via Our World in Data",
-      "status": "pending"
+      "status": "rejected"
     },
     {
       "kind": "leader",
@@ -28,16 +28,16 @@
       "published": "President Sr. Gen. Min Aung Hlaing (sworn in 10 Apr 2026, having stepped down as commander-in-chief to take the post following the disputed 2025–26 election)",
       "proposed": "Head of state: Myint Swe; head of government: Min Aung Hlaing",
       "source": "Wikidata",
-      "status": "pending"
+      "status": "rejected"
     },
     {
       "kind": "leader",
       "country": "Thailand",
       "indicator": "leader",
-      "published": "PM Anutin Charnvirakul (sworn in Sep 2025); King Maha Vajiralongkorn (Rama X) is head of state",
+      "published": "PM Anutin Charnvirakul (first sworn in Sep 2025; re-elected by parliament after the 8 Feb 2026 general election); King Maha Vajiralongkorn (Rama X) is head of state",
       "proposed": "Head of state: Rama X of Thailand; head of government: Paetongtarn Shinawatra, Phumtham Wechayachai",
       "source": "Wikidata",
-      "status": "pending"
+      "status": "rejected"
     },
     {
       "kind": "leader",
@@ -46,7 +46,7 @@
       "published": "General Secretary & President To Lam (re-elected Party leader Jan 2026, elected State President 7 Apr 2026 — first to hold both concurrently); PM Le Minh Hung",
       "proposed": "Head of state: Tô Lâm; head of government: Phạm Minh Chính",
       "source": "Wikidata",
-      "status": "pending"
+      "status": "rejected"
     }
   ]
 }
