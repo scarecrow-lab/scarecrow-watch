@@ -1,5 +1,60 @@
 [
   {
+    "id": "2026-12-05",
+    "date": "2026-12-05",
+    "week": "29 Nov – 5 Dec 2026",
+    "headline": "Two weeks after the genocide ruling, Myanmar's military is still bombing civilians",
+    "countries": [
+      "Myanmar",
+      "Malaysia",
+      "Indonesia",
+      "Philippines"
+    ],
+    "paragraphs": [
+      "Two weeks after the International Court of Justice found that Myanmar committed genocide against the Rohingya, the country's military is still bombing civilians. Reuters reported that airstrikes and shelling killed 49 people, children among them, in Rakhine and Kayah states at the weekend. That came days after a strike on a school compound in Magway Region killed at least 30. On Friday, hundreds of nationalist protesters led by Buddhist monks marched in Yangon and Mandalay to reject the ruling outright.",
+      "Malaysia confirmed it will send another 6,803 Myanmar nationals back this month. The first 1,500 are due to leave on Myanmar navy ships on 6 and 7 December. The Home Ministry says no refugees or asylum seekers are in the group. Human Rights Watch, which spoke to people deported earlier this year, says consent given in indefinite detention cannot be truly voluntary, and it wants all returns suspended. MSF has made a similar call: halt the returns until Malaysia can show each one is safe, voluntary and dignified.",
+      "In Indonesia, police said at least 62 people were killed and more than 11,000 evacuated as riots spread across Papua from Tuesday. The protests marked the anniversary of Papua's 1961 independence declaration and turned violent after rumours that Papuan students had been killed in Sulawesi. Police say the dead include residents as well as police and soldiers.",
+      "In The Hague, former UN special rapporteur Philip Alston testified on Friday as the second prosecution witness in Rodrigo Duterte's trial at the International Criminal Court. He told the court that a climate of fear stopped officials from investigating killings in Davao City while Duterte was mayor.",
+      "Next week we are watching the first ships leave Malaysia on 6 and 7 December, whether calm returns to Papua, and who takes the stand next in The Hague.",
+      "Behind the scenes, we widened our conflict data this week. Our feed from the Uppsala Conflict Data Program now covers all eleven ASEAN states, up from three. With the fuller picture, the armed-conflict indicator for Indonesia and the Philippines moved to 3 out of 5, a result of the wider coverage rather than this week's riots. Each country's Forecast tab also now explains its projection in plain language."
+    ],
+    "sources": [
+      {
+        "title": "Myanmar military strikes kill 49 in rebel-held areas, residents say (Reuters via The Kathmandu Post)",
+        "url": "https://kathmandupost.com/world/2026/11/29/myanmar-military-strikes-kill-49-in-rebel-held-areas-residents-say"
+      },
+      {
+        "title": "Myanmar military airstrike on village school kills at least 30 (Kuwait Times)",
+        "url": "https://kuwaittimes.com/article/54530/top-stories/myanmar-military-airstrike-on-village-school-kills-at-least-30/"
+      },
+      {
+        "title": "Myanmar nationalists protest against ICJ's Rohingya genocide ruling (Al Jazeera)",
+        "url": "https://aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling"
+      },
+      {
+        "title": "Malaysia: Thousands Face Deportation to Myanmar (Human Rights Watch)",
+        "url": "https://www.hrw.org/news/2026/12/03/malaysia-thousands-face-deportation-to-myanmar"
+      },
+      {
+        "title": "Malaysia must stop sending people back to danger in Myanmar (MSF)",
+        "url": "https://prezly.msf.org.uk/malaysia-must-stop-sending-people-back-to-danger-in-myanmar-says-msf"
+      },
+      {
+        "title": "Malaysia presses ahead with Myanmar migrant returns despite concerns (The Manila Times)",
+        "url": "https://www.manilatimes.net/2026/12/03/world/%20/malaysia-presses-ahead-with-myanmar-migrant-returns-despite-concerns/2483170"
+      },
+      {
+        "title": "At least 62 killed in Indonesia's Papua riots since Tuesday, police say (Reuters via GMA News)",
+        "url": "https://www.gmanetwork.com/news/topstories/world/1011714/at-least-62-killed-in-indonesia-s-papua-riots-since-tuesday-police-say/story/"
+      },
+      {
+        "title": "'Climate of fear' wrapped Davao killings, Alston says at Rody trial (Manila Standard)",
+        "url": "https://manilastandard.net/news/crime-courts/314826880/climate-of-fear-wrapped-davao-killings-alston-says-at-rody-trial.html"
+      }
+    ],
+    "linkedin": "https://lnkd.in/p/gANZhj6V"
+  },
+  {
     "id": "2026-11-28",
     "date": "2026-11-28",
     "week": "22–28 Nov 2026",
