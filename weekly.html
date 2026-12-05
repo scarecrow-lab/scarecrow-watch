@@ -73,6 +73,10 @@ h1{ font-family:var(--serif); font-size:clamp(26px,4vw,34px); margin:0 0 6px; li
 .card.wk{ cursor:default; }
 .card.wk > p{ color:var(--ink); font-size:14.5px; line-height:1.6; max-width:68ch; }
 .card.wk:hover{ transform:none; }
+.shots{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; max-width:520px; margin:2px 0 14px; }
+.shots a{ display:block; border-radius:8px; overflow:hidden; border:1px solid var(--line); transition:border-color .15s; }
+.shots a:hover{ border-color:var(--gold); }
+.shots img{ display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; }
 .badge.weekly{ border-color:#7a6fb0; color:#9d93d4; } :root[data-theme="light"] .badge.weekly{ color:#5d5296; }
 details.full{ margin-top:12px; }
 details.full summary{ cursor:pointer; font:600 12.5px var(--sans); color:var(--gold); list-style:none; }
@@ -163,6 +167,16 @@ function render(){
     card.appendChild(meta);
     card.appendChild(el("h2", null, b.headline || ("Scarecrow Watch Weekly | " + (b.week || ""))));
     if ((b.countries || []).length) card.appendChild(el("div","tags", b.countries.join(" · ")));
+    var imgs = (b.images || []).filter(function(x){ return x && typeof x.src === "string" && /^weekly\/[\w.-]+\.(jpg|jpeg|png|webp)$/i.test(x.src); });
+    if (imgs.length){
+      var sh = el("div","shots");
+      imgs.forEach(function(x, k){
+        var a = el("a"); a.href = x.src; a.setAttribute("aria-label", "Open image " + (k+1) + " of " + imgs.length + " at full size");
+        var im = el("img"); im.src = x.src; im.alt = x.alt || ""; im.loading = "lazy"; im.width = 1080; im.height = 1350;
+        a.appendChild(im); sh.appendChild(a);
+      });
+      card.appendChild(sh);
+    }
     var paras = b.paragraphs || [];
     if (paras.length) card.appendChild(el("p", null, paras[0]));
 
