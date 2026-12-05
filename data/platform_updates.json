@@ -1,0 +1,37 @@
+{
+  "note": "Lab-maintained log of what changed on scarecrowwatch.org. Herald reads this for the bulletin's platform paragraph. Newest first. Add an entry whenever a feature ships or a data change is worth telling readers about.",
+  "updates": [
+    {
+      "date": "2026-12-05",
+      "kind": "data",
+      "title": "Conflict event data now covers all eleven ASEAN states",
+      "summary": "The UCDP conflict-event feed had been returning events for only three countries. Each country is now requested on its own, so all eleven are covered. As a result the armed-conflict indicator for the Philippines and Indonesia moved to 3 (of 5), and, after Lab review, Myanmar's neighbour-violence indicator moved from 2 to 4, reflecting violence recorded in neighbouring states. These changes come from the wider data coverage, not from any single event this week.",
+      "url": "https://scarecrowwatch.org",
+      "announce": true
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "feature",
+      "title": "Forecast tab explains itself",
+      "summary": "Under the VIEWS forecast chart, each country's Forecast tab now carries a short automatic note in plain language: what recent conflict data shows, whether violence next door is rising, and when a spike far out in the forecast should be read with caution. Available in all ten site languages.",
+      "url": "https://scarecrowwatch.org",
+      "announce": true
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "feature",
+      "title": "UN scrutiny page for all eleven ASEAN states",
+      "summary": "A new page drawing on the OHCHR Universal Human Rights Index shows, for each ASEAN state, how many UN human rights recommendations relate to atrocity risk, the themes and groups they concern, the latest ones with links to the UN documents, and which UPR recommendations the state only noted. Each country dashboard has a summary box.",
+      "url": "https://scarecrowwatch.org/un-scrutiny.html",
+      "announce": "hold until a dedicated LinkedIn post on 8 Dec 2026; mention in bulletins only from 12 Dec 2026 onward"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "feature",
+      "title": "Weekly archive and statements",
+      "summary": "Past Scarecrow Watch Weekly bulletins are collected on one page, and Scarecrow Lab statements (starting with SCL-2026-001) are published under Briefings.",
+      "url": "https://scarecrowwatch.org/weekly.html",
+      "announce": false
+    }
+  ]
+}
