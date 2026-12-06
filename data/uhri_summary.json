@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:16:44+00:00",
+ "generated": "2026-12-06T08:16:22+00:00",
  "source": "OHCHR Universal Human Rights Index (uhri.ohchr.org)",
  "url": "https://uhri.ohchr.org/api/uhri/export-results/export-full-en.json",
  "note": "Discovery stage: not shown on the site yet.",
@@ -316,9 +316,9 @@
    "- WG Transnational corporations": 33,
    "- SR Environment": 32
   },
+  "AffectedPersons": "(long text)",
   "Text": "(long text)",
   "Sdgs": "(long text)",
-  "AffectedPersons": "(long text)",
   "Themes": "(long text)"
  },
  "samples_thailand": [
