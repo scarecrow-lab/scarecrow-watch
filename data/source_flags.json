@@ -28,10 +28,15 @@
     "National News Bureau of Thailand",
     "Xinhua",
     "China Daily",
-    "Anadolu Ajansı"
+    "Anadolu Ajansı",
+    "The Rising Nepal",
+    "Vietnam Investment Review"
   ],
   "deny": [
     "streamlinefeed.co.ke",
-    "Dagens.com"
+    "Dagens.com",
+    "Malaysia Sun",
+    "India's News.Net",
+    "irishsun.com"
   ]
 }
