@@ -7,7 +7,7 @@
       "title": "Conflict event data now covers all eleven ASEAN states",
       "summary": "The UCDP conflict-event feed had been returning events for only three countries. Each country is now requested on its own, so all eleven are covered. As a result the armed-conflict indicator for the Philippines and Indonesia moved to 3 (of 5), and, after Lab review, Myanmar's neighbour-violence indicator moved from 2 to 4, reflecting violence recorded in neighbouring states. These changes come from the wider data coverage, not from any single event this week.",
       "url": "https://scarecrowwatch.org",
-      "announce": true
+      "announce": false
     },
     {
       "date": "2026-12-05",
@@ -15,7 +15,7 @@
       "title": "Forecast tab explains itself",
       "summary": "Under the VIEWS forecast chart, each country's Forecast tab now carries a short automatic note in plain language: what recent conflict data shows, whether violence next door is rising, and when a spike far out in the forecast should be read with caution. Available in all ten site languages.",
       "url": "https://scarecrowwatch.org",
-      "announce": true
+      "announce": "hold until a dedicated LinkedIn post on 15 Dec 2026; mention in bulletins only from 19 Dec 2026 onward"
     },
     {
       "date": "2026-12-04",
@@ -23,7 +23,7 @@
       "title": "UN scrutiny page for all eleven ASEAN states",
       "summary": "A new page drawing on the OHCHR Universal Human Rights Index shows, for each ASEAN state, how many UN human rights recommendations relate to atrocity risk, the themes and groups they concern, the latest ones with links to the UN documents, and which UPR recommendations the state only noted. Each country dashboard has a summary box.",
       "url": "https://scarecrowwatch.org/un-scrutiny.html",
-      "announce": "hold until a dedicated LinkedIn post on 8 Dec 2026; mention in bulletins only from 12 Dec 2026 onward"
+      "announce": "announced in a dedicated LinkedIn post on 8 Dec 2026; may be mentioned briefly in bulletins from 12 Dec 2026 onward"
     },
     {
       "date": "2026-11-29",
