@@ -2,6 +2,14 @@
   "note": "Lab-maintained log of what changed on scarecrowwatch.org. Herald reads this for the bulletin's platform paragraph. Newest first. Add an entry whenever a feature ships or a data change is worth telling readers about.",
   "updates": [
     {
+      "date": "2026-12-09",
+      "kind": "lab_post",
+      "title": "Genocide Convention at 78 (LinkedIn post)",
+      "summary": "On 9 December 2026 Scarecrow Watch marked 78 years since the UN General Assembly adopted the Genocide Convention (9 December 1948), recalling Raphael Lemkin, who coined the word 'genocide' in 1944. Per the UN Treaty Collection (checked 9 Dec 2026), seven ASEAN states are party (Cambodia, Laos, Malaysia, Myanmar, Philippines, Singapore, Viet Nam); Brunei, Indonesia, Thailand and Timor-Leste are neither parties nor signatories.",
+      "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20IV/IV-1.en.xml",
+      "announce": "bulletin of 12 Dec 2026 only: mention in ONE sentence (in the news part or the platform paragraph) that the Convention turned 78 this week and that four ASEAN states (Brunei, Indonesia, Thailand, Timor-Leste) are not party; use only these facts and cite the UN Treaty Collection link in Sources; do not mention after 12 Dec 2026"
+    },
+    {
       "date": "2026-12-05",
       "kind": "data",
       "title": "Conflict event data now covers all eleven ASEAN states",
