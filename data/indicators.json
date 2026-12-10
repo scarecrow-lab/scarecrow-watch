@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T07:41:44+00:00",
+  "generated": "2026-12-10T11:18:01+00:00",
   "source": "World Bank WDI, V-Dem via OWID, UCDP",
   "indicators": {
     "infant_mortality": {
@@ -508,11 +508,11 @@
           "year": "12 months to 2026-12"
         },
         "Thailand": {
-          "value": 92,
+          "value": 90,
           "year": "12 months to 2026-12"
         },
         "Cambodia": {
-          "value": 1,
+          "value": 0,
           "year": "12 months to 2026-12"
         },
         "Laos": {
@@ -581,15 +581,15 @@
           "year": "12 months to 2026-12"
         },
         "Thailand": {
-          "value": 347,
+          "value": 346,
           "year": "12 months to 2026-12"
         },
         "Cambodia": {
-          "value": 44,
+          "value": 42,
           "year": "12 months to 2026-12"
         },
         "Laos": {
-          "value": 11,
+          "value": 9,
           "year": "12 months to 2026-12"
         },
         "Vietnam": {
