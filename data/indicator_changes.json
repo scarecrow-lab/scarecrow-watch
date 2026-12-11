@@ -1,0 +1,16 @@
+{
+  "note": "Every change to a published automated PREVENT indicator score, newest first. The Lab's composite factor scores (assessments.json) are reviewed separately; see its 'reviewed' date.",
+  "changes": [
+    {
+      "date": "2026-12-05",
+      "country": "Myanmar",
+      "indicator": "neighbor_violence",
+      "from": 2,
+      "to": 4,
+      "value": 135,
+      "year": null,
+      "source": "UCDP GED Candidate (per-country fetch fixed 2026-12-05)",
+      "how": "Lab-approved"
+    }
+  ]
+}

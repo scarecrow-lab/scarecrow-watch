@@ -15,7 +15,7 @@ Pulls public data for the 11 ASEAN states and writes JSON files the dashboard re
 Lab assessments (data/assessments.json) are edited by hand and never touched here.
 Standard library only. If a source fails, its previous data is kept and the error is logged in meta.json.
 """
-import collections, csv, email.utils, html, io, json, math, os, random, re, sys, time, urllib.error, urllib.parse, urllib.request
+import collections, csv, email.utils, hashlib, html, io, json, math, os, random, re, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
@@ -441,6 +441,8 @@ def review_auto(indicators):
     ok = {(a.get("country"), a.get("indicator"), a.get("score")) for a in approvals.get("approved", [])}
     no = {(a.get("country"), a.get("indicator"), a.get("score")) for a in approvals.get("rejected", [])}
     pending, stamp = [], NOW.isoformat(timespec="seconds")
+    log = read("indicator_changes.json", {"changes": []})
+    changes = []
     for key, block in indicators.items():
         sp = spec.get(key)
         if not sp or sp.get("type") != "auto":
@@ -455,6 +457,11 @@ def review_auto(indicators):
                 prev = ((pv.get("countries", {}).get(name, {}) or {}).get("lab", {}) or {}).get(key)
             entry = {"score": new, "value": rec.get("value"), "year": rec.get("year"), "source": block.get("source", ""), "at": stamp}
             if prev is None or abs(new - prev) <= step or (name, key, new) in ok:
+                if prev is not None and new != prev:
+                    changes.append({"date": NOW.strftime("%Y-%m-%d"), "country": name, "indicator": key,
+                                    "from": prev, "to": new, "value": rec.get("value"), "year": rec.get("year"),
+                                    "source": block.get("source", ""),
+                                    "how": "Lab-approved" if (name, key, new) in ok and abs(new - prev) > step else "automatic (within auto-step rule)"})
                 pub[key] = entry
             else:
                 pending.append({"country": name, "indicator": key, "published": prev, "proposed": new,
@@ -463,6 +470,12 @@ def review_auto(indicators):
                 if key not in pub:
                     pub[key] = {"score": prev, "value": None, "year": None, "source": "Lab score kept pending review", "at": stamp}
     write("auto_published.json", {"generated": stamp, "countries": published["countries"]})
+    if changes:
+        log["changes"] = (changes + log.get("changes", []))[:500]
+    log["generated"] = stamp
+    log["note"] = ("Every change to a published automated PREVENT indicator score, newest first. "
+                   "The Lab's composite factor scores (assessments.json) are reviewed separately; see its 'reviewed' date.")
+    write("indicator_changes.json", log)
     write("auto_review.json", {"generated": stamp, "pending": pending})
     return sum(1 for p in pending if p.get("status") == "pending")
 
@@ -677,6 +690,41 @@ def partner_sources():
     return out
 
 
+COUNT_DAYS = 400   # how long daily counts are kept
+ID_DAYS = 21       # how long per-day article ids are kept (to avoid counting a re-fetched article twice)
+
+
+def record_signal_counts(items):
+    """Keep a daily count of unique signals per country, taken BEFORE the PER_COUNTRY display cap,
+    so analysts can see real spikes. Counts include all fetched items (noise is not filtered here)."""
+    store = read("signal_counts.json", {"countries": {}})
+    countries = store.setdefault("countries", {})
+    for it in items:
+        d = (it.get("date") or "")[:10]
+        if not d:
+            continue
+        key = hashlib.sha1(it["url"].split("?")[0].rstrip("/").encode()).hexdigest()[:10]
+        day = countries.setdefault(it["country"], {}).setdefault(d, {"n": 0, "ids": []})
+        if "ids" in day and key not in day["ids"]:
+            day["ids"].append(key)
+            day["n"] = len(day["ids"])
+    keep = (NOW - timedelta(days=COUNT_DAYS)).strftime("%Y-%m-%d")
+    drop_ids = (NOW - timedelta(days=ID_DAYS)).strftime("%Y-%m-%d")
+    for name, days in countries.items():
+        for d in list(days):
+            if d < keep:
+                del days[d]
+            elif d < drop_ids:
+                days[d].pop("ids", None)
+        countries[name] = dict(sorted(days.items()))
+    write("signal_counts.json", {
+        "generated": NOW.isoformat(timespec="seconds"),
+        "note": "Unique signals per country per day, counted before the display cap of %d per country. "
+                "Includes unfiltered noise; compare a country with its own past, not with other countries. "
+                "Counting started on 2026-12-11; earlier days are incomplete." % PER_COUNTRY,
+        "countries": countries})
+
+
 def merge_signals(new_items, old_items):
     cutoff = (NOW - timedelta(days=SIGNAL_DAYS)).strftime("%Y-%m-%d")
     seen, merged = set(), []
@@ -689,6 +737,7 @@ def merge_signals(new_items, old_items):
     for it in merged:  # older runs labelled curated items differently
         if it.get("via") == "Partner sources":
             it["via"] = CURATED
+    record_signal_counts(merged)
     # Per country, curated sources take the slots first, then broad news (GDELT, ReliefWeb).
     per, final = {}, []
     for it in sorted(merged, key=lambda x: x.get("via") != CURATED):

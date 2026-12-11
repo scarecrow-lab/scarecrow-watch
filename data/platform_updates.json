@@ -13,7 +13,7 @@
       "date": "2026-12-05",
       "kind": "data",
       "title": "Conflict event data now covers all eleven ASEAN states",
-      "summary": "The UCDP conflict-event feed had been returning events for only three countries. Each country is now requested on its own, so all eleven are covered. As a result the armed-conflict indicator for the Philippines and Indonesia moved to 3 (of 5), and, after Lab review, Myanmar's neighbour-violence indicator moved from 2 to 4, reflecting violence recorded in neighbouring states. These changes come from the wider data coverage, not from any single event this week.",
+      "summary": "The UCDP conflict-event feed had been returning events for only three countries. Each country is now requested on its own, so all eleven are covered. As a result, after Lab review, Myanmar's neighbour-violence indicator moved from 2 to 4, reflecting violence recorded in neighbouring states. The armed-conflict indicator for the Philippines and Indonesia stayed at 3. These changes come from the wider data coverage, not from any single event.",
       "url": "https://scarecrowwatch.org",
       "announce": false
     },
