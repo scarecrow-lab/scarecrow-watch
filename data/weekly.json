@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-12-12",
+    "date": "2026-12-12",
+    "week": "6–12 Dec 2026",
+    "headline": "Three weeks after the genocide ruling, Myanmar's neighbours face the question of who gets sent back",
+    "countries": [
+      "Myanmar",
+      "Malaysia",
+      "Thailand",
+      "Indonesia",
+      "Philippines"
+    ],
+    "paragraphs": [
+      "Three weeks after the International Court of Justice found that Myanmar committed genocide against the Rohingya, the UN Security Council held its first open briefing on Myanmar since April 2024. The 7 December meeting ended without a resolution or a joint statement. China described the crisis as essentially an internal affair, and Russia's ambassador Vassily Nebenzia said the ruling was \"far from as clear-cut\" as the West claimed. Two days later, Myanmar's foreign ministry accused the UN of spreading propaganda to exert political pressure. The Genocide Convention turned 78 this week. Four ASEAN states, Thailand among them, are still not party to it.",
+      "Across the region, the harder question this week was who gets sent back to Myanmar. On 7 December Malaysia put 1,450 Myanmar nationals on navy ships, part of the 6,803 returns it has planned for December. Malaysia says they are detainees, not refugees. Rights groups say the returns put people at risk.",
+      "In Bangkok, immigration officers on 5 December detained Kyaw Han, a senior Arakan Army leader, as he was about to fly to the Czech Republic, which has granted him refugee status. Myanmar wants him handed over on its arrest warrant. Thailand is not party to the 1951 Refugee Convention, but Section 13 of its own anti-torture law bars sending anyone to a country where they would risk torture or enforced disappearance. The National Human Rights Commission cited that law in urging the government not to return him. The foreign minister says Myanmar's request will be weighed under legal procedures.",
+      "In Indonesia, police put the death toll from riots in Papua at 62. The violence followed a false WhatsApp message claiming 18 Papuan students had been killed. A real attack on a student dormitory in Kendari had killed two, police said. More than 5,100 people were airlifted out of Wamena, the worst-hit town.",
+      "In The Hague, Rodrigo Duterte's crimes against humanity trial heard three more prosecution witnesses: political scientist Sol Iglesias, who testified on patterns of violence in Davao and nationwide, and photojournalists Raffy Lerma and Vincent Go, who documented killings during the drug war. Go's testimony on 10 December was the last of the year.",
+      "Next week we are watching Thailand's decision on Kyaw Han and the rest of Malaysia's December returns.",
+      "Our UN scrutiny page now shows, for every ASEAN state, the UN human rights recommendations tied to atrocity risk and which ones each government only noted. For Myanmar and Thailand alike, it is a record of what UN bodies have already asked for: scarecrowwatch.org/un-scrutiny.html. Our own data also shows rising violence around Myanmar's borders, with its neighbour-violence indicator moving from 2 to 4 out of 5 after Lab review.",
+      "We publish this every week as an open, ASEAN-wide read on atrocity risk at scarecrowwatch.org."
+    ],
+    "sources": [
+      {
+        "title": "China and Russia defend Myanmar's military as UN debates genocide ruling (Myanmar Now)",
+        "url": "https://myanmar-now.org/en/news/china-and-russia-defend-myanmars-military-as-un-debates-genocide-ruling/"
+      },
+      {
+        "title": "Myanmar regime rejects UN calls to comply with ICJ Rohingya genocide ruling (DVB)",
+        "url": "https://english.dvb.no/myanmar-regime-rejects-un-calls-to-comply-with-icj-rohingya-genocide-ruling/"
+      },
+      {
+        "title": "Convention on the Prevention and Punishment of the Crime of Genocide: status (UN Treaty Collection)",
+        "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20IV/IV-1.en.xml"
+      },
+      {
+        "title": "Malaysia resumes repatriations of migrants to Myanmar despite fears (AFP via Kuwait Times)",
+        "url": "https://kuwaittimes.com/article/55140/top-stories/malaysia-resumes-repatriations-of-migrants-to-myanmar-despite-fears/"
+      },
+      {
+        "title": "NHRC urges Thailand to halt return of Myanmar's United League of Arakan leader (Khaosod English)",
+        "url": "https://khaosodenglish.com/featured/2026/12/07/nhrc-urges-thailand-to-halt-return-of-myanmars-united-league-of-arakan"
+      },
+      {
+        "title": "Thailand urged to release detained Myanmar rebel leader (RFA)",
+        "url": "https://rfa.org/english/myanmar/2026/12/08/thailand-myanmar-arakan-army-leader/"
+      },
+      {
+        "title": "How and why fake news sparked deadly unrest in Indonesia's Papua region (AP via ABC News)",
+        "url": "https://abcnews.com/International/wireStory/fake-news-sparked-deadly-unrest-indonesias-papua-region-138808108"
+      },
+      {
+        "title": "Rodrigo Duterte trial at ICC, 10 Dec 2026 (GMA News)",
+        "url": "https://www.gmanetwork.com/news/topstories/nation/1012183/live-updates-rodrigo-duterte-trial-at-icc-dec-10-2026/story/"
+      }
+    ],
+    "images": [
+      {
+        "src": "weekly/2026-12-12-1.jpg",
+        "alt": "Map of Myanmar, Thailand and Malaysia titled 'Sent back to Myanmar?': UN Security Council briefing ended with no resolution; Arakan Army leader Kyaw Han detained in Bangkok; Malaysia sent 1,450 people back by ship on 7 December."
+      },
+      {
+        "src": "weekly/2026-12-12-2.jpg",
+        "alt": "The week in numbers: 0 Security Council resolutions or joint statements; 1,450 Myanmar nationals returned by Malaysia; Section 13 of Thailand's anti-torture law; 62 killed in Papua riots."
+      },
+      {
+        "src": "weekly/2026-12-12-3.jpg",
+        "alt": "ASEAN atrocity risk ranking: Myanmar 4.6 severe, Cambodia 3.1 elevated, Philippines and Thailand 2.9, Indonesia 2.2, Vietnam 2.1, Laos 2.0, Timor-Leste 1.6, Brunei 1.4, Singapore 1.2, Malaysia 1.1."
+      }
+    ],
+    "linkedin": "https://lnkd.in/p/gn3XJvxC"
+  },
+  {
     "id": "2026-12-05",
     "date": "2026-12-05",
     "week": "29 Nov – 5 Dec 2026",
