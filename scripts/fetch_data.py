@@ -365,13 +365,15 @@ def ucdp():
             time.sleep(0.3)
         return got, pages, total
 
+    probe_errors = []
     # Monthly GED Candidate releases are versioned YY.0.N; find which exist (this year's and last year's).
     for y in (yy, yy - 1):
         for n in range(12, 0, -1):
             ver = f"{y}.0.{n}"
             try:
                 http_text(f"https://ucdpapi.pcr.uu.se/api/gedevents/{ver}?pagesize=1", hdr, tries=1)
-            except Exception:
+            except Exception as ex:
+                probe_errors.append(f"{ver}: {str(ex)[:60]}")
                 continue
             vgot, bad = 0, []
             for code in codes:
@@ -387,7 +389,8 @@ def ucdp():
             if bad:
                 incomplete.append(ver)
     if not versions:
-        raise RuntimeError("no UCDP candidate data returned (check the token or version names)")
+        kinds = collections.Counter(e.split(": ", 1)[1] for e in probe_errors)
+        raise RuntimeError("no UCDP candidate data returned; probe errors: " + "; ".join(f"{k} x{v}" for k, v in kinds.most_common(3)))
     bp = read("prevent.json", {}).get("border_points", {})
     deaths = {n: 0 for n in GW}
     near = {n: 0 for n in GW}
