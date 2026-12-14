@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T12:19:51+00:00",
+  "generated": "2026-12-14T00:35:07+00:00",
   "sources": {
     "crca": {
       "status": "error",
@@ -7,55 +7,55 @@
       "updated": "2026-12-11T12:03:12+00:00",
       "items": 0,
       "error": "https://www.crcasia.org/atom.xml: HTTP Error 415: Unsupported Media Type",
-      "checked": "2026-12-12T12:19:51+00:00"
+      "checked": "2026-12-14T00:35:07+00:00"
     },
     "maruah": {
       "status": "ok",
       "feed": "https://maruah.org/feed/",
-      "updated": "2026-12-12T12:19:51+00:00",
+      "updated": "2026-12-14T00:35:07+00:00",
       "items": 0,
       "error": null
     },
     "ppdi": {
       "status": "error",
-      "checked": "2026-12-12T12:19:51+00:00",
+      "checked": "2026-12-14T00:35:07+00:00",
       "error": "https://ppdi.or.id/atom.xml: HTTP Error 404: Not Found"
     },
     "stc": {
       "status": "error",
-      "checked": "2026-12-12T12:19:51+00:00",
+      "checked": "2026-12-14T00:35:07+00:00",
       "error": "https://www.savethechildren.net/atom.xml: HTTP Error 404: Not Found"
     },
     "vpdf": {
       "status": "error",
-      "checked": "2026-12-12T12:19:51+00:00",
+      "checked": "2026-12-14T00:35:07+00:00",
       "error": "not well-formed (invalid token): line 124, column 27"
     },
     "aichr": {
       "status": "ok",
       "feed": "https://aichr.org/feed/",
-      "updated": "2026-12-12T12:19:51+00:00",
+      "updated": "2026-12-14T00:35:07+00:00",
       "items": 0,
       "error": null
     },
     "apr2p": {
       "status": "ok",
       "feed": "https://r2pasiapacific.org/rss.xml",
-      "updated": "2026-12-12T12:19:51+00:00",
+      "updated": "2026-12-14T00:35:07+00:00",
       "items": 0,
       "error": null
     },
     "irrawaddy": {
       "status": "ok",
       "feed": "https://www.irrawaddy.com/feed",
-      "updated": "2026-12-12T12:19:51+00:00",
+      "updated": "2026-12-14T00:35:07+00:00",
       "items": 11,
       "error": null
     },
     "rfa": {
       "status": "ok",
       "feed": "https://www.rfa.org/english/rss",
-      "updated": "2026-12-12T12:19:51+00:00",
+      "updated": "2026-12-14T00:35:07+00:00",
       "items": 7,
       "error": null
     },
@@ -65,19 +65,19 @@
       "updated": "2026-12-11T12:03:12+00:00",
       "items": 0,
       "error": "not well-formed (invalid token): line 1, column 120",
-      "checked": "2026-12-12T12:19:51+00:00"
+      "checked": "2026-12-14T00:35:07+00:00"
     },
     "ajc": {
       "status": "ok",
       "feed": "https://www.asiajusticecoalition.org/blog-feed.xml",
-      "updated": "2026-12-12T12:19:51+00:00",
+      "updated": "2026-12-14T00:35:07+00:00",
       "items": 0,
       "error": null
     },
     "forumasia": {
       "status": "ok",
       "feed": "https://forum-asia.org/feed/",
-      "updated": "2026-12-12T12:19:51+00:00",
+      "updated": "2026-12-14T00:35:07+00:00",
       "items": 0,
       "error": null
     },
@@ -87,48 +87,49 @@
       "updated": "2026-12-11T12:03:12+00:00",
       "items": 0,
       "error": "https://asia-ajar.org/atom.xml: <urlopen error timed out>",
-      "checked": "2026-12-12T12:19:51+00:00"
+      "checked": "2026-12-14T00:35:07+00:00"
     },
     "aphr": {
       "status": "error",
-      "checked": "2026-12-12T12:19:51+00:00",
+      "checked": "2026-12-14T00:35:07+00:00",
       "error": "https://aseanmp.org/atom.xml: HTTP Error 404: Not Found"
     },
     "fortify": {
       "status": "error",
-      "checked": "2026-12-12T12:19:51+00:00",
+      "checked": "2026-12-14T00:35:07+00:00",
       "error": "https://www.fortifyrights.org/atom.xml: HTTP Error 415: Unsupported Media Type"
     },
     "ndburma": {
       "status": "error",
-      "checked": "2026-12-12T12:19:51+00:00",
+      "checked": "2026-12-14T00:35:07+00:00",
       "error": "https://www.nd-burma.org/atom.xml: HTTP Error 415: Unsupported Media Type"
     },
     "karapatan": {
-      "status": "ok",
+      "status": "error",
       "feed": "https://www.karapatan.org/feed/",
       "updated": "2026-12-12T12:19:51+00:00",
       "items": 3,
-      "error": null
+      "error": "mismatched tag: line 37, column 123",
+      "checked": "2026-12-14T00:35:07+00:00"
     },
     "dccam": {
       "status": "ok",
       "feed": "https://www.dccam.org/feed/",
-      "updated": "2026-12-12T12:19:51+00:00",
+      "updated": "2026-12-14T00:35:07+00:00",
       "items": 10,
       "error": null
     },
     "asylum": {
       "status": "ok",
       "feed": "https://asylumaccess.org/feed/",
-      "updated": "2026-12-12T12:19:51+00:00",
+      "updated": "2026-12-14T00:35:07+00:00",
       "items": 0,
       "error": null
     },
     "bellingcat": {
       "status": "ok",
       "feed": "https://www.bellingcat.com/feed/",
-      "updated": "2026-12-12T12:19:51+00:00",
+      "updated": "2026-12-14T00:35:07+00:00",
       "items": 0,
       "error": null
     }
