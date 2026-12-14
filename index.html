@@ -1022,8 +1022,11 @@ function fcExplain(c, v){
   const CRIME = /\b(mall|robbery|domestic|traffic|scam|fraud|drug\w*|football|concert)\b/i;
   const NAMES = {Myanmar:"Myanmar|Burm\\w*|Rakhine|Arakan|Kachin|Shan|Karen|Karenni|Chin|Sagaing|Tatmadaw|junta", Thailand:"Thai\\w*|Narathiwat|Pattani|Yala|Songkhla", Cambodia:"Cambodia\\w*|Khmer", Laos:"Lao\\w*", Vietnam:"Viet\\s?nam\\w*", Malaysia:"Malaysia\\w*|Sabah|Sarawak", Singapore:"Singapore\\w*", Brunei:"Brunei\\w*", Philippines:"Philippin\\w*|Filipino|Mindanao|Sulu|BARMM|NPA", Indonesia:"Indonesia\\w*|Papua\\w*|Aceh", "Timor-Leste":"Timor\\w*"};
   const HERE = new RegExp("\\b(" + (NAMES[c.name] || c.name) + ")\\b", "i");
+  // Accidents and disasters mention "army"/"military" but are not conflict. Keep them out unless the title also says shot down / attacked.
+  const ACCIDENT = /\b(crash\w*|accident\w*|collision|capsiz\w*|sank|sinks?|drown\w*|earthquake|flood\w*|landslide\w*|typhoon|cyclone|storm|eruption|wildfires?|forest fires?|training exercise|disaster relief|rescue operation)\b/i;
+  const HOSTILE = /\b(shot down|downed|ambush\w*|attack\w*|fired on|gunfire)\b/i;
   const AWAY = /\b(Russia\w*|Ukrain\w*|Gaza|Israel\w*|Iran\w*|Hormuz|Sudan|Yemen)\b/i;
-  const sig = ((D.s || {}).items || []).filter(i => { const ti = i.title || ""; return i.country === c.name && CONF.test(ti) && HERE.test(ti) && !CRIME.test(ti) && !AWAY.test(ti); })
+  const sig = ((D.s || {}).items || []).filter(i => { const ti = i.title || ""; return i.country === c.name && CONF.test(ti) && HERE.test(ti) && !CRIME.test(ti) && !AWAY.test(ti) && (!ACCIDENT.test(ti) || HOSTILE.test(ti)); })
     .sort((a,b) => String(b.date).localeCompare(String(a.date))).slice(0, 3);
   if (sig.length){
     box.append(el("p",null,t("fxSig")));
