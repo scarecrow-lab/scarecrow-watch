@@ -373,7 +373,7 @@ def ucdp():
             try:
                 http_text(f"https://ucdpapi.pcr.uu.se/api/gedevents/{ver}?pagesize=1", hdr, tries=1)
             except Exception as ex:
-                probe_errors.append(f"{ver}: {str(ex)[:60]}")
+                probe_errors.append(f"{ver}: " + (re.search(r"HTTP Error \d+[^,;]*|timed out|reset|refused", str(ex)) or [str(ex)[-60:]])[0])
                 continue
             vgot, bad = 0, []
             for code in codes:
