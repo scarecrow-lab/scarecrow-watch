@@ -406,6 +406,7 @@ def ucdp():
         for name, pts in bp.items():
             if name != own and any(km(pt, tuple(p)) <= 200 for p in pts):
                 near[name] += d
+    write_ucdp_hotspots(events, since)
     per = collections.Counter(GW_TO_NAME.get(int(e.get("country_id") or 0), "other") for e in events.values()
                               if str(e.get("date_start", ""))[:10] >= since)
     log("ucdp", "events in window by country:", dict(per), "deaths:", deaths)
@@ -418,6 +419,54 @@ def ucdp():
         "neighbor_violence": {"source": "UCDP GED Candidate", "versions": versions,
                               "countries": {n: {"value": v, "year": stamp} for n, v in near.items()}},
     }
+
+
+def write_ucdp_hotspots(events, since):
+    """Where inside each country the UCDP-recorded deaths of the last 12 months took place:
+    by first-level admin area (UCDP's adm_1) and as 0.5-degree map cells, plus the share by type
+    of violence (1 state-based, 2 non-state, 3 one-sided violence against civilians)."""
+    import math
+    s_, tx, ty = MAP_PROJ
+    out = {}
+    for e in events.values():
+        if str(e.get("date_start", ""))[:10] < since:
+            continue
+        try:
+            name = GW_TO_NAME.get(int(e.get("country_id")))
+            d = int(e.get("best") or 0)
+            lat, lon = float(e["latitude"]), float(e["longitude"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if not name or d <= 0:
+            continue
+        c = out.setdefault(name, {"deaths": 0, "events": 0, "types": {"1": 0, "2": 0, "3": 0}, "areas": {}, "cells": {}})
+        c["deaths"] += d
+        c["events"] += 1
+        t = str(e.get("type_of_violence") or "")
+        if t in c["types"]:
+            c["types"][t] += d
+        adm = (e.get("adm_1") or "").strip() or "Unknown area"
+        adm = re.sub(r"\s+(province|region|state|division|state/region)$", "", adm, flags=re.I)
+        c["areas"][adm] = c["areas"].get(adm, 0) + d
+        key = (math.floor(lat * 2) / 2 + 0.25, math.floor(lon * 2) / 2 + 0.25)
+        c["cells"][key] = c["cells"].get(key, 0) + d
+    res = {}
+    for name, c in out.items():
+        tot = c["deaths"]
+        areas = sorted(c["areas"].items(), key=lambda kv: -kv[1])
+        cells = []
+        for (lat, lon), d in sorted(c["cells"].items(), key=lambda kv: -kv[1])[:60]:
+            x = s_ * math.radians(lon) + tx
+            y = -s_ * math.log(math.tan(math.pi / 4 + math.radians(lat) / 2)) + ty
+            cells.append({"lat": lat, "lon": lon, "deaths": d, "x": round(x, 1), "y": round(y, 1)})
+        res[name] = {"deaths": tot, "events": c["events"],
+                     "by_type": {"state_based": c["types"]["1"], "non_state": c["types"]["2"], "one_sided": c["types"]["3"]},
+                     "areas": [{"area": a, "deaths": d, "share": round(d / tot, 3)} for a, d in areas[:8]],
+                     "cells": cells}
+    write("ucdp_hotspots.json", {"generated": NOW.isoformat(timespec="seconds"), "window_from": since,
+                                 "source": "UCDP Georeferenced Event Dataset (Candidate)",
+                                 "note": "Recorded deaths by place over the last 12 months. Past events, not a forecast.",
+                                 "countries": res})
 
 
 # ---------- exception-based review ----------
@@ -865,108 +914,7 @@ def _views_ym(row):
         return None, None
 
 
-# Named areas used to label VIEWS grid hotspots (approximate centres). A cell gets the name of the
-# nearest area within ~300 km; otherwise it is shown by coordinates only.
-PGM_PLACES = [
-    ("Myanmar", "Rakhine", 20.1, 93.6), ("Myanmar", "Chin", 22.0, 93.6), ("Myanmar", "Sagaing", 23.5, 95.4),
-    ("Myanmar", "Kachin", 26.0, 97.4), ("Myanmar", "Shan", 21.3, 97.7), ("Myanmar", "Kayah/Karenni", 19.3, 97.3),
-    ("Myanmar", "Kayin/Karen", 17.0, 97.8), ("Myanmar", "Magway", 20.3, 94.7), ("Myanmar", "Mandalay", 21.5, 96.0),
-    ("Myanmar", "Bago", 18.0, 96.2), ("Myanmar", "Yangon", 16.9, 96.2), ("Myanmar", "Mon", 16.3, 97.7),
-    ("Myanmar", "Tanintharyi", 12.5, 98.9), ("Myanmar", "Ayeyarwady", 17.0, 95.0),
-    ("Thailand", "Deep South (Pattani, Yala, Narathiwat)", 6.4, 101.3), ("Thailand", "Thai–Cambodian border", 14.3, 103.5),
-    ("Thailand", "Thai–Myanmar border (Tak)", 16.7, 98.6), ("Thailand", "Northern border (Chiang Rai, Chiang Mai)", 19.9, 99.6),
-    ("Cambodia", "Cambodian–Thai border", 14.1, 103.4), ("Cambodia", "Phnom Penh", 11.6, 104.9),
-    ("Indonesia", "Papua highlands", -4.1, 138.9), ("Indonesia", "Central Papua / Intan Jaya", -3.6, 137.0),
-    ("Indonesia", "Papua coast (Jayapura)", -2.6, 140.7), ("Indonesia", "West Papua", -1.5, 133.0),
-    ("Indonesia", "South Papua", -6.5, 139.5), ("Indonesia", "Maluku", -3.3, 128.5), ("Indonesia", "Central Sulawesi (Poso)", -1.4, 120.8),
-    ("Indonesia", "Aceh", 4.7, 96.7), ("Indonesia", "Jakarta", -6.2, 106.8),
-    ("Philippines", "Mindanao (BARMM)", 7.2, 124.2), ("Philippines", "Sulu", 6.0, 121.0), ("Philippines", "Davao", 7.1, 125.6),
-    ("Philippines", "Northern Mindanao", 8.2, 124.6), ("Philippines", "Caraga", 8.8, 125.8), ("Philippines", "Negros", 10.0, 123.0),
-    ("Philippines", "Samar", 11.9, 125.0), ("Philippines", "Bicol", 13.4, 123.4), ("Philippines", "Northern Luzon", 17.0, 121.2),
-    ("Philippines", "Metro Manila", 14.6, 121.0),
-    ("Laos", "Northern Laos", 20.5, 102.5), ("Laos", "Xaisomboun", 18.9, 103.0), ("Vietnam", "Central Highlands", 13.0, 108.0),
-    ("Malaysia", "Sabah", 5.5, 117.0), ("Timor-Leste", "Dili", -8.6, 125.6),
-]
-PGM_PROJ = (1106.1217332949657, -1749.0868092551254, 596.4812925059784)  # same Mercator fit as assets/asean-map.svg
-
-
-def _pg_latlon(r):
-    for a, b in (("lat", "lon"), ("latitude", "longitude"), ("y", "x")):
-        if r.get(a) is not None and r.get(b) is not None:
-            try:
-                return float(r[a]), float(r[b])
-            except (TypeError, ValueError):
-                pass
-    gid = r.get("pg_id", r.get("priogrid_gid", r.get("priogrid_id", r.get("gid"))))
-    try:
-        gid = int(gid)
-    except (TypeError, ValueError):
-        return None, None
-    row, col = (gid - 1) // 720 + 1, (gid - 1) % 720 + 1
-    return -90 + (row - 0.5) * 0.5, -180 + (col - 0.5) * 0.5
-
-
-def views_pgm(run):
-    """VIEWS grid-level (PRIO-GRID, ~55 km cells) forecasts for ASEAN, same run as the country layer.
-    Writes the hotspot cells per country (12-month expected fatalities) so the Forecast tab can show
-    WHERE inside a country the projected violence sits."""
-    import math
-    out, keys_seen, total_rows = {}, [], 0
-    by_iso = {iso: name for name, iso in COUNTRIES.items()}
-    for name, iso in COUNTRIES.items():
-        url = f"{VIEWS_API}/{run}/pgm/sb?pagesize=1000&iso={iso}"
-        rows, page = [], url
-        for _ in range(60):
-            req = urllib.request.Request(page, headers={"User-Agent": UA, "Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=120) as r:
-                js = json.loads(r.read().decode("utf-8", "replace"))
-            data = js.get("data") or [] if isinstance(js, dict) else []
-            rows += [d for d in data if isinstance(d, dict)]
-            nxt = (js.get("metadata") or {}).get("next_page") if isinstance(js, dict) else None
-            if not nxt or nxt == page:
-                break
-            page = nxt
-        total_rows += len(rows)
-        if rows and not keys_seen:
-            keys_seen = sorted(rows[0].keys())
-        cells = {}
-        for r in rows:
-            lat, lon = _pg_latlon(r)
-            if lat is None:
-                continue
-            f = _views_fat(r)
-            if f is None:
-                continue
-            k = (round(lat, 2), round(lon, 2))
-            cells[k] = cells.get(k, 0.0) + max(0.0, f)
-        tot = sum(cells.values())
-        top = sorted(cells.items(), key=lambda kv: -kv[1])
-        hot = []
-        s_, tx, ty = PGM_PROJ
-        for (lat, lon), f in top[:15]:
-            if f < 1:
-                break
-            best, bd = None, 1e9
-            for c, place, plat, plon in PGM_PLACES:
-                if c != name:
-                    continue
-                d = math.hypot(lat - plat, (lon - plon) * math.cos(math.radians(lat)))
-                if d < bd:
-                    best, bd = place, d
-            x = s_ * math.radians(lon) + tx
-            y = -s_ * math.log(math.tan(math.pi / 4 + math.radians(lat) / 2)) + ty
-            hot.append({"lat": lat, "lon": lon, "fatalities_12m": round(f, 1), "share": round(f / tot, 3) if tot else 0,
-                        "area": best if bd <= 2.7 else None, "x": round(x, 1), "y": round(y, 1)})
-        areas = {}
-        for h in hot:
-            if h["area"]:
-                areas[h["area"]] = areas.get(h["area"], 0) + h["fatalities_12m"]
-        out[name] = {"total_12m": round(tot, 1), "cells": len(cells), "hotspots": hot,
-                     "areas": [{"area": a, "fatalities_12m": round(v, 1), "share": round(v / tot, 3) if tot else 0}
-                               for a, v in sorted(areas.items(), key=lambda kv: -kv[1])]}
-        log(f"views pgm {name}: rows={len(rows)} cells={len(cells)} total={tot:.0f}")
-    return {"countries": out, "field_keys": keys_seen, "rows": total_rows}
-
+MAP_PROJ = (1106.1217332949657, -1749.0868092551254, 596.4812925059784)  # same Mercator fit as assets/asean-map.svg
 
 def views():
     """VIEWS (viewsforecasting.org) — machine-learning forecasts of state-based armed conflict,
@@ -1379,18 +1327,6 @@ def main():
         meta["sources"]["views"] = {"status": "ok", "updated": stamp, "count": len(v.get("countries", {})),
                                     "node": v.get("node", ""), "field_keys": v.get("field_keys", []), "error": None}
         log("views ok", len(v.get("countries", {})))
-        try:
-            g = views_pgm(v.get("run", ""))
-            write("views_pgm.json", {"generated": stamp, "run": v.get("run", ""),
-                                     "source": "VIEWS grid-level forecasts (PRIO-GRID cells, about 55 km)",
-                                     "note": "Expected state-based conflict fatalities over the next 12 months per grid cell; hotspots only.",
-                                     "countries": g["countries"]})
-            meta["sources"]["views_pgm"] = {"status": "ok", "updated": stamp, "count": g["rows"],
-                                            "field_keys": g["field_keys"], "error": None}
-        except Exception as e:
-            prev = meta["sources"].get("views_pgm", {})
-            meta["sources"]["views_pgm"] = {**prev, "status": "error", "checked": stamp, "error": str(e)[:300]}
-            log("views pgm FAILED", e)
     except Exception as e:
         prev = meta["sources"].get("views", {})
         meta["sources"]["views"] = {**prev, "status": "error", "checked": stamp, "error": str(e)[:300]}
