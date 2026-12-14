@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T13:30:10+00:00",
+  "generated": "2026-12-14T13:34:18+00:00",
   "note": "Unique signals per country per day, counted before the display cap of 15 per country. Includes unfiltered noise; compare a country with its own past, not with other countries. Counting started on 2026-12-11; earlier days are incomplete.",
   "countries": {
     "Myanmar": {
