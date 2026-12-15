@@ -402,6 +402,20 @@ footer p{ margin:0 0 10px; }
 .skip-link{ position:absolute; left:-9999px; top:0; z-index:200; background:var(--gold); color:#13161d; padding:10px 16px; border-radius:0 0 8px 0; font:600 13px var(--sans,'IBM Plex Sans',sans-serif); text-decoration:none; }
 .skip-link:focus{ left:0; }
 @media (prefers-reduced-motion: reduce){ *{ animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; scroll-behavior:auto !important; } }
+.fc-hot{ margin:22px 0 6px; padding-top:14px; border-top:1px solid var(--line); }
+.fc-hot h4{ margin:0 0 4px; }
+.hs-wrap{ display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:18px; align-items:start; margin-top:8px; }
+.hs-map{ background:#faf8f3; border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+.hs-svg{ display:block; width:100%; height:auto; max-height:360px; }
+.hs-list{ list-style:none; margin:0; padding:0; }
+.hs-list li{ margin:0 0 10px; }
+.hs-row{ display:flex; justify-content:space-between; gap:10px; font-size:14px; }
+.hs-name{ font-weight:600; }
+.hs-num{ color:var(--muted, #6b665c); white-space:nowrap; font-size:13px; }
+.hs-track{ height:6px; background:rgba(0,0,0,.06); border-radius:3px; margin-top:4px; overflow:hidden; }
+.hs-bar{ display:block; height:100%; background:#b03a2e; border-radius:3px; }
+.hs-one{ margin:8px 0 0; font-size:14px; }
+@media (max-width:640px){ .hs-wrap{ grid-template-columns:1fr; } }
 .fc-explain{ border-left:3px solid var(--gold); padding-left:14px; }
 .fx-list{ margin:6px 0 8px; padding-left:18px; } .fx-list li{ margin:4px 0; font-size:14px; }
 </style>
@@ -480,7 +494,7 @@ footer p{ margin:0 0 10px; }
   </footer>
 </div>
 
-<script src="assets/i18n.js?v=20261205"></script>
+<script src="assets/i18n.js?v=20261215"></script>
 <script>
 "use strict";
 const SOURCE_NAMES = {reliefweb:"ReliefWeb", googlenews:"Google News", unhcr:"UNHCR", worldbank:"World Bank", vdem:"V-Dem", ucdp:"UCDP", wikidata:"Wikidata", partners:"Curated sources"};
@@ -512,8 +526,9 @@ async function getJSON(path){
 
 async function load(){
   try{
-    const [a, s, d, m, cx, site, pv, ind, apub, arev, fba, vw, hist, flags, un] = await Promise.all(["data/assessments.json","data/signals.json","data/displacement.json","data/meta.json","data/context.json","data/site.json","data/prevent.json","data/indicators.json","data/auto_published.json","data/auto_review.json","data/factbook_auto.json","data/views.json","data/history.json","data/source_flags.json","data/uhri_panel.json"].map(p => getJSON(p).catch(e => (p.includes("assessments") ? Promise.reject(e) : null))));
+    const [a, s, d, m, cx, site, pv, ind, apub, arev, fba, vw, hist, flags, un, hs] = await Promise.all(["data/assessments.json","data/signals.json","data/displacement.json","data/meta.json","data/context.json","data/site.json","data/prevent.json","data/indicators.json","data/auto_published.json","data/auto_review.json","data/factbook_auto.json","data/views.json","data/history.json","data/source_flags.json","data/uhri_panel.json","data/ucdp_hotspots.json"].map(p => getJSON(p).catch(e => (p.includes("assessments") ? Promise.reject(e) : null))));
     D = {a, s: s || {items:[]}, d: d || {countries:{}}, m: m || {sources:{}}, cx: cx || {}, site: site || {}, pv, ind: (ind && ind.indicators) || {}, apub: (apub && apub.countries) || {}, arev: (arev && arev.pending) || [], fba: (fba && fba.countries) || {}, vw: (vw && vw.countries) || {}, vwInfo: vw || {}, hist: (hist && hist.countries) || {}, histMonths: (hist && hist.months) || [], flags: flags || {}, un: (un && un.countries) || {}};
+    D.hs = (hs && hs.countries) || {};
     applySourceFlags();
     D.a.countries.sort((x,y) => avg(y.scores) - avg(x.scores));
     const fromHash = decodeURIComponent((location.hash.match(/country=([^&]+)/) || [])[1] || "");
@@ -1037,6 +1052,66 @@ function fcExplain(c, v){
   box.append(el("p","muted",t("fxNote")));
   return box;
 }
+let _aseanMap = null;
+function loadAseanMap(){
+  if (!_aseanMap) _aseanMap = fetch("assets/asean-map.svg").then(r => r.ok ? r.text() : "").catch(() => "");
+  return _aseanMap;
+}
+function fcHotspots(c){
+  const h = (D.hs || {})[c.name];
+  const box = el("div","fc-hot");
+  box.append(el("h4",null, t("hsH")));
+  if (!h || !h.deaths){ box.append(el("p","muted", t("hsNone"))); return box; }
+  box.append(el("p","note", t("hsLead")));
+  const wrap = el("div","hs-wrap");
+  const mapDiv = el("div","hs-map"); wrap.append(mapDiv);
+  const list = el("ol","hs-list");
+  (h.areas || []).slice(0, 6).forEach(a => {
+    const li = el("li");
+    const bar = el("span","hs-bar"); bar.style.width = Math.max(2, Math.round(a.share * 100)) + "%";
+    const row = el("div","hs-row"); row.append(el("span","hs-name", a.area), el("span","hs-num", fmt(a.deaths) + " " + ((a.deaths === 1 && t("hsDeath")) || t("hsDeaths")) + " · " + Math.round(a.share * 100) + "%"));
+    li.append(row, el("div","hs-track")); li.lastChild.append(bar); list.append(li);
+  });
+  wrap.append(list); box.append(wrap);
+  const os = (h.by_type || {}).one_sided || 0;
+  if (os > 0) box.append(el("p","hs-one", t("hsOne").replace("{p}", Math.round(os / h.deaths * 100))));
+  loadAseanMap().then(txt => {
+    if (!txt) return;
+    const NS = "http://www.w3.org/2000/svg";
+    const tmp = document.createElement("div"); tmp.innerHTML = txt;
+    const src = tmp.querySelector("svg"); if (!src) return;
+    const svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("class","hs-svg"); svg.setAttribute("role","img"); svg.setAttribute("aria-label", t("hsH") + ": " + c.name);
+    [...src.childNodes].forEach(n => svg.appendChild(n.cloneNode(true)));
+    svg.querySelectorAll("path").forEach(pth => {
+      const me = pth.getAttribute("data-name") === c.name;
+      pth.setAttribute("fill", me ? "#e6dcc6" : "#f1ede4"); pth.setAttribute("stroke", me ? "#a8956b" : "#d8d1c2"); pth.setAttribute("stroke-width", me ? "0.8" : "0.5");
+    });
+    const mx = Math.max(...h.cells.map(x => x.deaths), 1);
+    h.cells.forEach(cell => {
+      const ci = document.createElementNS(NS, "circle");
+      ci.setAttribute("cx", cell.x); ci.setAttribute("cy", cell.y);
+      ci.setAttribute("r", (1.6 + 7 * Math.sqrt(cell.deaths / mx)).toFixed(1));
+      ci.setAttribute("fill", "rgba(176,58,46,.55)"); ci.setAttribute("stroke", "#8f2f25"); ci.setAttribute("stroke-width", ".5");
+      const tt = document.createElementNS(NS, "title"); tt.textContent = fmt(cell.deaths) + " " + t("hsDeaths"); ci.appendChild(tt);
+      svg.appendChild(ci);
+    });
+    mapDiv.appendChild(svg);
+    requestAnimationFrame(() => {
+      try{
+        const me = svg.querySelector('path[data-name="' + c.name + '"]');
+        let b = me ? me.getBBox() : null;
+        const xs = h.cells.map(x => x.x), ys = h.cells.map(x => x.y);
+        let x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+        if (b){ x0 = Math.min(x0, b.x); y0 = Math.min(y0, b.y); x1 = Math.max(x1, b.x + b.width); y1 = Math.max(y1, b.y + b.height); }
+        const pad = Math.max(12, (x1 - x0) * 0.08, (y1 - y0) * 0.08);
+        svg.setAttribute("viewBox", [x0 - pad, y0 - pad, (x1 - x0) + 2 * pad, (y1 - y0) + 2 * pad].map(v => v.toFixed(1)).join(" "));
+      }catch(e){ svg.setAttribute("viewBox","0 0 1000 820"); }
+    });
+  });
+  return box;
+}
+
 function renderForecast(body, c){
   const v = (D.vw || {})[c.name], info = D.vwInfo || {};
   body.append(el("p","note", t("fcLead")));
@@ -1052,6 +1127,7 @@ function renderForecast(body, c){
   body.append(el("div","note", t("fcChartTitle")));
   const ch = viewsChart(v.monthly); if (ch) body.append(ch);
   body.append(fcExplain(c, v));
+  body.append(fcHotspots(c));
   const mk = (h, p) => { const s = el("div","vw-sec"); s.append(el("h4",null,h), el("p",null,p)); return s; };
   body.append(mk(t("fcMovesH"), t("fcMoves")));
   body.append(mk(t("fcWhatH"), t("vwViolence")));
