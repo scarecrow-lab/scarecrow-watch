@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-16T10:12:29+00:00",
-  "window_from": "2025-12-16",
+  "generated": "2026-12-17T03:16:24+00:00",
+  "window_from": "2025-12-17",
   "source": "UCDP Georeferenced Event Dataset (Candidate)",
   "note": "Recorded deaths by place over the last 12 months. Past events, not a forecast.",
   "countries": {
     "Myanmar": {
-      "deaths": 1566,
-      "events": 447,
+      "deaths": 1562,
+      "events": 446,
       "by_type": {
-        "state_based": 1452,
+        "state_based": 1448,
         "non_state": 5,
         "one_sided": 109
       },
       "areas": [
         {
           "area": "Sagaing",
-          "deaths": 359,
-          "share": 0.229
+          "deaths": 355,
+          "share": 0.227
         },
         {
           "area": "Rakhine",
@@ -31,7 +31,7 @@
         {
           "area": "Mandalay",
           "deaths": 198,
-          "share": 0.126
+          "share": 0.127
         },
         {
           "area": "Bago",
@@ -105,18 +105,18 @@
           "y": 248.2
         },
         {
-          "lat": 22.75,
-          "lon": 95.75,
-          "deaths": 52,
-          "x": 99.4,
-          "y": 145.3
-        },
-        {
           "lat": 24.25,
           "lon": 97.25,
           "deaths": 52,
           "x": 128.4,
           "y": 113.7
+        },
+        {
+          "lat": 22.75,
+          "lon": 95.75,
+          "deaths": 48,
+          "x": 99.4,
+          "y": 145.3
         },
         {
           "lat": 18.25,
@@ -478,10 +478,10 @@
       ]
     },
     "Thailand": {
-      "deaths": 55,
-      "events": 37,
+      "deaths": 53,
+      "events": 36,
       "by_type": {
-        "state_based": 55,
+        "state_based": 53,
         "non_state": 0,
         "one_sided": 0
       },
@@ -489,32 +489,27 @@
         {
           "area": "Narathiwat",
           "deaths": 23,
-          "share": 0.418
+          "share": 0.434
         },
         {
           "area": "Pattani",
           "deaths": 20,
-          "share": 0.364
+          "share": 0.377
         },
         {
           "area": "Yala",
           "deaths": 5,
-          "share": 0.091
+          "share": 0.094
         },
         {
           "area": "Sa Kaeo",
           "deaths": 4,
-          "share": 0.073
-        },
-        {
-          "area": "Surin",
-          "deaths": 2,
-          "share": 0.036
+          "share": 0.075
         },
         {
           "area": "Sisaket",
           "deaths": 1,
-          "share": 0.018
+          "share": 0.019
         }
       ],
       "cells": [
@@ -559,13 +554,6 @@
           "deaths": 3,
           "x": 215.2,
           "y": 485.3
-        },
-        {
-          "lat": 14.25,
-          "lon": 103.25,
-          "deaths": 2,
-          "x": 244.2,
-          "y": 318.5
         },
         {
           "lat": 14.25,
