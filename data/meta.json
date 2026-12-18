@@ -94,13 +94,6 @@
       "updated": "2026-12-13T14:00:56+00:00",
       "count": 15061,
       "error": null
-    },
-    "views_pgm": {
-      "status": "ok",
-      "updated": "2026-12-14T13:19:30+00:00",
-      "count": 0,
-      "field_keys": [],
-      "error": null
     }
   },
   "last_run": "2026-12-18T02:21:53+00:00",
