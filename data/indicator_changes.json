@@ -5,6 +5,17 @@
       "date": "2026-12-18",
       "country": "Myanmar",
       "indicator": "neighbor_violence",
+      "from": 3,
+      "to": 4,
+      "value": 128,
+      "year": "12 months to 2026-12",
+      "source": "UCDP GED Candidate",
+      "how": "automatic (within auto-step rule)"
+    },
+    {
+      "date": "2026-12-18",
+      "country": "Myanmar",
+      "indicator": "neighbor_violence",
       "from": 4,
       "to": 3,
       "value": 93,
@@ -46,5 +57,5 @@
       "how": "Lab-approved"
     }
   ],
-  "generated": "2026-12-18T02:21:53+00:00"
+  "generated": "2026-12-18T16:25:40+00:00"
 }
