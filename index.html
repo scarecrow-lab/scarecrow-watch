@@ -940,7 +940,10 @@ function renderIncitement(body, c){
   const days = inc.window_days || 28;
   const from = new Date(Date.now() - days * 864e5).toISOString().slice(0,10);
   const all = (inc.countries[c.name] || []).filter(x => String(x.date) >= from);
-  const rep = all.filter(x => x.bucket !== "enforcement"), enf = all.length - rep.length;
+  // one entry per story: several outlets reporting the same event count once (best-sourced article shown)
+  const byStory = list => { const m = new Map(); list.slice().sort((a,b) => (a.tier - b.tier) || (b.severity - a.severity)).forEach(x => { const k = x.story || x.url; if (!m.has(k)) m.set(k, {...x, narratives:[...(x.narratives||[])], targets:[...(x.targets||[])]}); else { const y = m.get(k); (x.narratives||[]).forEach(n => { if (!y.narratives.includes(n)) y.narratives.push(n); }); (x.targets||[]).forEach(n => { if (!y.targets.includes(n)) y.targets.push(n); }); y.severity = Math.max(y.severity, x.severity); } }); return [...m.values()]; };
+  const rep = byStory(all.filter(x => x.bucket !== "enforcement")), enf = byStory(all.filter(x => x.bucket === "enforcement")).length;
+  rep.forEach(y => { if (y.narratives.length > 1) y.narratives = y.narratives.filter(n => n !== "general"); });
   const box = el("div","incbox");
   box.append(el("h3",null,t("incH")));
   if (!rep.length){

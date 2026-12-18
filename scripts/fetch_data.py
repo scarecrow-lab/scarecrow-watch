@@ -1262,18 +1262,38 @@ HS_EN = ('("hate speech" OR incitement OR "incite violence" OR "inciting violenc
          'OR xenophobia OR xenophobic OR "red-tagging" OR "red-tagged" OR "anti-Rohingya" OR "anti-Muslim" '
          'OR "anti-Chinese" OR "hate campaign" OR "hateful")')
 HS_LOCAL = [  # (country, query, hl, gl) — local-language searches; titles need not name the country
-    ("Indonesia", '("ujaran kebencian" OR "hasutan kekerasan" OR rasisme OR "rasis terhadap")', "id", "ID"),
-    ("Malaysia", '("ucapan kebencian" OR "hasutan" OR "perkauman" OR "3R")', "ms", "MY"),
+    ("Indonesia", '("ujaran kebencian" OR "hasutan kekerasan" OR "rasis terhadap")', "id", "ID"),
+    ("Malaysia", '("ucapan kebencian" OR "isu perkauman" OR "sentimen perkauman")', "ms", "MY"),
     ("Thailand", '("ประทุษวาจา" OR "เฮทสปีช" OR "ปลุกปั่นความเกลียดชัง" OR "เหยียดชาติพันธุ์" OR "เกลียดชังแรงงาน")', "th", "TH"),
     ("Philippines", '("red-tagging" OR "red-tagged" OR "hate speech")', "en-PH", "PH"),
 ]
+# Local-language searches return foreign stories too: a result must carry a hint that it is about this country.
+LOCAL_HINT = {
+    "Philippines": re.compile(r"philippin\w*|filipino|manila|mindanao|cebu|davao|iloilo|negros|\bCDO\b|cagayan|quezon|luzon|visayas|bicol|bangsamoro|"
+                              r"\bNPA\b|\bCHR\b|NTF-ELCAC|Inquirer|Rappler|Philstar|GMA|ABS-CBN|MindaNews|Bulatlat|SunStar|Daily Guardian|NewsLine|"
+                              r"\bPNA\b|Daily Tribune|Bombo|Brigada|Interaksyon|BusinessMirror|BusinessWorld|Panay News|Visayan|Mindanao Times|Pinoy", re.I),
+}
+# Titles in local languages that name another country's people or places belong to that country.
+LOCAL_NAMES = {
+    "Myanmar": r"เมียนมา|พม่า|โรฮิงญา|Myanmar|Rohingya|Rakhine|ยะไข่",
+    "Cambodia": r"กัมพูชา|เขมร|Kamboja",
+    "Malaysia": r"มาเลเซีย",
+    "Indonesia": r"อินโดนีเซีย",
+}
+LOCAL_NAMES_RE = {c: re.compile(p, re.I) for c, p in LOCAL_NAMES.items()}
+LOCAL_SELF = {"Thailand": re.compile(r"ไทย|Thai", re.I), "Indonesia": re.compile(r"Indonesia|Papua|Aceh", re.I),
+              "Malaysia": re.compile(r"Malaysia|Sabah|Sarawak", re.I), "Philippines": re.compile(r"Philippin|Pinoy|Filipino", re.I)}
+INC_NOISE = re.compile(r"penyuluhan|sosialisasi|kampanye|gerakan jempol|bijak bermedia|imbau|\bajak\b|webinar|seminar|workshop|training|grant proposal|"
+                       r"algorithm|artificial intelligence|\bAI\b|sepak ?bola|football|soccer|Persebaya|Persib|PSSI|\bliga\b|"
+                       r"Akta Hasutan|Sedition Act|red[- ]tagged (apartment|building|home|house|business|restaurant|structure)|inspection|storm|"
+                       r"how to|tips|explainer|opinion:|op-ed|column", re.I)
 HS_RE = re.compile(r"hate[- ]?speech|incit\w*|dehumani[sz]\w*|xenophob\w*|red[- ]tag\w*|anti-(rohingya|muslim|chinese|migrant|immigrant|refugee|foreigner)s?"
                    r"|hate campaign|hateful|racist|racism|genocidal rhetoric|real genocide|slur\w*"
                    r"|ujaran kebencian|hasutan|rasis\w*|ucapan kebencian|perkauman|ประทุษวาจา|เฮทสปีช|ปลุกปั่น|เกลียดชัง|เหยียด|ชังชาติ", re.I)
-INC_AWAY = re.compile(r"\b(Israel\w*|Gaza|Palestin\w*|Ukrain\w*|Russia\w*|Sudan\w*|Europe\w*|America\w*|Australia\w*|football|soccer|fans?|K-?pop|celebrity)\b", re.I)
+INC_AWAY = re.compile(r"\b(Israel\w*|Gaza|Palestin\w*|Yerusalem|Jerusalem|Netanyahu|Eisenkot|Ukrain\w*|Russia\w*|Sudan\w*|Europe\w*|America\w*|Australia\w*|India\b|Indian (court|govt|government|police|politician|MP|BJP)|Delhi|BJP|Pakistan\w*|Bangladesh court|Milwaukee|Monaco|Ilhan|Trump|K-?pop|celebrity)\b|เนทันยาฮู|อิสราเอล|ยูเครน|รัสเซีย", re.I)
 INC_ENFORCE = re.compile(r"\b(arrest\w*|charged|charges? (filed|against)|detain\w*|sentenc\w*|jail\w*|convict\w*|summon\w*|acquit\w*|remand\w*|indict\w*"
                          r"|police report|lodged a report|sued|lawsuit|ITE law|Section 233|sedition|l[eè]se[- ]?maj\w*)"
-                         r"|ditangkap|tersangka|dipenjara|didakwa|ditahan|จับกุม|แจ้งความ|ดำเนินคดี|ศาล", re.I)
+                         r"|ditangkap|tersangka|dipenjara|didakwa|ditahan|จับกุม|แจ้งความ|ดำเนินคดี|ตั้งข้อหา|สั่งฟ้อง|พิพากษา", re.I)
 INC_NARR = [  # (key, pattern) — a report can carry several
     ("violence", r"call\w* for (violence|killing|genocide|death)|incit\w* (to )?(violence|genocide|killing|hatred and violence)|real genocide|genocidal|kill (them|all|the)|exterminat\w*|wipe out|hasutan kekerasan|threat\w* to kill"),
     ("dehuman", r"dehumani[sz]\w*|vermin|cockroach\w*|subhuman|infest\w*|\bpests?\b"),
@@ -1333,6 +1353,25 @@ def _inc_news(q, hl, gl, ceid):
     return out
 
 
+INC_FRESH_DAYS = 10  # Google News sometimes ignores when:7d; drop anything older on the way in
+
+
+def _inc_words(t):
+    return {w for w in re.findall(r"\w{4,}", t.lower())}
+
+
+def _inc_story(x, pool):
+    """Group articles that report the same story (same country, within 4 days, similar title) under one id."""
+    w = _inc_words(x["title"])
+    for y in pool:
+        if abs((datetime.fromisoformat(y["date"]) - datetime.fromisoformat(x["date"])).days) > 4:
+            continue
+        v = _inc_words(y["title"])
+        if w and v and len(w & v) / len(w | v) >= 0.3:
+            return y.get("story") or y["url"]
+    return x["url"]
+
+
 def incitement(fresh):
     cand, failures = [], 0
     for name in COUNTRIES:
@@ -1347,8 +1386,16 @@ def incitement(fresh):
     for name, q, hl, gl in HS_LOCAL:
         try:
             for it in _inc_news(q + " when:7d", hl, gl, f"{gl}:{hl.split('-')[0]}"):
-                if not any(TERM_RE[o].search(it["title"]) for o in COUNTRIES if o != name):
-                    cand.append((name, it))
+                ti = it["title"]
+                if name in LOCAL_HINT and not LOCAL_HINT[name].search(ti + " " + it["source"]):
+                    continue
+                other = [o for o, rx in LOCAL_NAMES_RE.items() if o != name and rx.search(ti)]
+                if other and not (name in LOCAL_SELF and LOCAL_SELF[name].search(ti)):
+                    cand.append((other[0], it))  # e.g. a Thai-language story about the Rohingya in Myanmar
+                    continue
+                if any(TERM_RE[o].search(ti) for o in COUNTRIES if o != name):
+                    continue
+                cand.append((name, it))
         except Exception as e:
             log("incitement local", name, e)
         time.sleep(1.5)
@@ -1363,16 +1410,21 @@ def incitement(fresh):
         for x in items:
             seen[(c, x["url"].split("?")[0].rstrip("/"))] = x
     added = 0
+    oldest = (NOW - timedelta(days=INC_FRESH_DAYS)).strftime("%Y-%m-%d")
     for c, it in cand:
         ti = it.get("title", "")
-        if not ti or not HS_RE.search(ti + " " + it.get("text", "")[:300]) or INC_AWAY.search(ti):
+        if not ti or not HS_RE.search(ti + " " + it.get("text", "")[:300]) or INC_AWAY.search(ti) or INC_NOISE.search(ti):
+            continue
+        if not it.get("date") or it["date"] < oldest:
             continue
         if not HS_RE.search(ti) and it.get("via") != CURATED:
             continue  # broad news: the title itself must be about hate speech / incitement
         key = (c, it["url"].split("?")[0].rstrip("/"))
         if key in seen:
             continue
-        seen[key] = _inc_classify(it, c)
+        x = _inc_classify(it, c)
+        x["story"] = _inc_story(x, [y for (cc, _), y in seen.items() if cc == c])
+        seen[key] = x
         added += 1
     keep = (NOW - timedelta(days=INC_KEEP_DAYS)).strftime("%Y-%m-%d")
     out = {name: [] for name in COUNTRIES}
@@ -1386,7 +1438,7 @@ def incitement(fresh):
         "started": INC_START, "window_days": INC_WINDOW,
         "note": "Reports ABOUT hate speech, incitement and dehumanisation in each country, from monitors, UN bodies, rights groups "
                 "and news. We do not collect or show the posts themselves and never name accounts. Narrative, target and severity tags "
-                "are assigned automatically from titles and may be wrong. Reports about hate-speech laws used to arrest or charge "
+                "are assigned automatically from titles and may be wrong. Articles on the same story share a 'story' id. Reports about hate-speech laws used to arrest or charge "
                 "people are kept apart (bucket 'enforcement') and not counted as incitement. No trend claims before 8 weeks of data. "
                 "This layer never changes risk scores.",
         "countries": out})
