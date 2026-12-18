@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T03:16:24+00:00",
+  "generated": "2026-12-18T02:21:53+00:00",
   "source": "World Bank WDI, V-Dem via OWID, UCDP",
   "indicators": {
     "infant_mortality": {
@@ -104,7 +104,7 @@
       "code": "NY.GDP.PCAP.PP.CD",
       "countries": {
         "Brunei": {
-          "value": 92429.93,
+          "value": 92718.62,
           "year": 2025
         },
         "Indonesia": {
@@ -116,7 +116,7 @@
           "year": 2025
         },
         "Laos": {
-          "value": 10383.0,
+          "value": 10411.93,
           "year": 2025
         },
         "Myanmar": {
@@ -124,7 +124,7 @@
           "year": 2025
         },
         "Malaysia": {
-          "value": 41497.67,
+          "value": 41528.9,
           "year": 2025
         },
         "Philippines": {
@@ -136,11 +136,11 @@
           "year": 2025
         },
         "Thailand": {
-          "value": 26250.07,
+          "value": 26249.77,
           "year": 2025
         },
         "Timor-Leste": {
-          "value": 4809.49,
+          "value": 4923.32,
           "year": 2025
         },
         "Vietnam": {
@@ -153,7 +153,7 @@
       "code": "NY.GDP.MKTP.KD.ZG",
       "countries": {
         "Brunei": {
-          "value": 0.67,
+          "value": 0.98,
           "year": 2025
         },
         "Indonesia": {
@@ -165,7 +165,7 @@
           "year": 2025
         },
         "Laos": {
-          "value": 4.54,
+          "value": 4.83,
           "year": 2025
         },
         "Myanmar": {
@@ -173,7 +173,7 @@
           "year": 2025
         },
         "Malaysia": {
-          "value": 5.17,
+          "value": 5.15,
           "year": 2025
         },
         "Philippines": {
@@ -189,7 +189,7 @@
           "year": 2025
         },
         "Timor-Leste": {
-          "value": 6.98,
+          "value": 6.92,
           "year": 2025
         },
         "Vietnam": {
@@ -251,7 +251,7 @@
       "code": "NE.TRD.GNFS.ZS",
       "countries": {
         "Brunei": {
-          "value": 123.61,
+          "value": 123.9,
           "year": 2025
         },
         "Indonesia": {
@@ -267,7 +267,7 @@
           "year": 2016
         },
         "Malaysia": {
-          "value": 136.4,
+          "value": 138.98,
           "year": 2025
         },
         "Philippines": {
@@ -279,12 +279,12 @@
           "year": 2025
         },
         "Thailand": {
-          "value": 138.41,
+          "value": 138.55,
           "year": 2025
         },
         "Timor-Leste": {
-          "value": 95.45,
-          "year": 2024
+          "value": 89.37,
+          "year": 2025
         },
         "Vietnam": {
           "value": 190.34,
@@ -482,9 +482,6 @@
         "26.0.10",
         "26.0.9",
         "26.0.8",
-        "26.0.7",
-        "26.0.6",
-        "26.0.5",
         "26.0.4",
         "26.0.3",
         "26.0.2",
@@ -504,11 +501,11 @@
       ],
       "countries": {
         "Myanmar": {
-          "value": 1562,
+          "value": 1235,
           "year": "12 months to 2026-12"
         },
         "Thailand": {
-          "value": 53,
+          "value": 32,
           "year": "12 months to 2026-12"
         },
         "Cambodia": {
@@ -536,11 +533,11 @@
           "year": "12 months to 2026-12"
         },
         "Philippines": {
-          "value": 146,
+          "value": 106,
           "year": "12 months to 2026-12"
         },
         "Indonesia": {
-          "value": 126,
+          "value": 76,
           "year": "12 months to 2026-12"
         },
         "Timor-Leste": {
@@ -555,9 +552,6 @@
         "26.0.10",
         "26.0.9",
         "26.0.8",
-        "26.0.7",
-        "26.0.6",
-        "26.0.5",
         "26.0.4",
         "26.0.3",
         "26.0.2",
@@ -577,19 +571,19 @@
       ],
       "countries": {
         "Myanmar": {
-          "value": 128,
+          "value": 93,
           "year": "12 months to 2026-12"
         },
         "Thailand": {
-          "value": 342,
+          "value": 270,
           "year": "12 months to 2026-12"
         },
         "Cambodia": {
-          "value": 5,
+          "value": 3,
           "year": "12 months to 2026-12"
         },
         "Laos": {
-          "value": 1,
+          "value": 0,
           "year": "12 months to 2026-12"
         },
         "Vietnam": {
@@ -597,7 +591,7 @@
           "year": "12 months to 2026-12"
         },
         "Malaysia": {
-          "value": 48,
+          "value": 29,
           "year": "12 months to 2026-12"
         },
         "Singapore": {

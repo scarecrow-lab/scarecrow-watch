@@ -2,6 +2,28 @@
   "note": "Every change to a published automated PREVENT indicator score, newest first. The Lab's composite factor scores (assessments.json) are reviewed separately; see its 'reviewed' date.",
   "changes": [
     {
+      "date": "2026-12-18",
+      "country": "Myanmar",
+      "indicator": "neighbor_violence",
+      "from": 4,
+      "to": 3,
+      "value": 93,
+      "year": "12 months to 2026-12",
+      "source": "UCDP GED Candidate",
+      "how": "automatic (within auto-step rule)"
+    },
+    {
+      "date": "2026-12-18",
+      "country": "Laos",
+      "indicator": "neighbor_violence",
+      "from": 2,
+      "to": 1,
+      "value": 0,
+      "year": "12 months to 2026-12",
+      "source": "UCDP GED Candidate",
+      "how": "automatic (within auto-step rule)"
+    },
+    {
       "date": "2026-12-11",
       "country": "Cambodia",
       "indicator": "neighbor_violence",
@@ -24,5 +46,5 @@
       "how": "Lab-approved"
     }
   ],
-  "generated": "2026-12-17T03:16:24+00:00"
+  "generated": "2026-12-18T02:21:53+00:00"
 }
