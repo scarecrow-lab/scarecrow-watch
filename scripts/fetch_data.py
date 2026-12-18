@@ -1251,6 +1251,148 @@ def build_alerts():
     return len(out)
 
 
+# ---------- Incitement & dehumanisation (reports ABOUT hate speech; never the posts themselves) ----------
+# Phase 1: we count reports by monitors, UN bodies, rights groups and news that describe hate speech or
+# incitement in an ASEAN country, and tag each with a narrative type, target group and severity.
+# We never fetch, store or show the hateful posts, and never name accounts.
+INC_START = "2026-12-19"
+INC_KEEP_DAYS = 400
+INC_WINDOW = 28
+HS_EN = ('("hate speech" OR incitement OR "incite violence" OR "inciting violence" OR dehumanising OR dehumanizing '
+         'OR xenophobia OR xenophobic OR "red-tagging" OR "red-tagged" OR "anti-Rohingya" OR "anti-Muslim" '
+         'OR "anti-Chinese" OR "hate campaign" OR "hateful")')
+HS_LOCAL = [  # (country, query, hl, gl) — local-language searches; titles need not name the country
+    ("Indonesia", '("ujaran kebencian" OR "hasutan kekerasan" OR rasisme OR "rasis terhadap")', "id", "ID"),
+    ("Malaysia", '("ucapan kebencian" OR "hasutan" OR "perkauman" OR "3R")', "ms", "MY"),
+    ("Thailand", '("ประทุษวาจา" OR "เฮทสปีช" OR "ปลุกปั่นความเกลียดชัง" OR "เหยียดชาติพันธุ์" OR "เกลียดชังแรงงาน")', "th", "TH"),
+    ("Philippines", '("red-tagging" OR "red-tagged" OR "hate speech")', "en-PH", "PH"),
+]
+HS_RE = re.compile(r"hate[- ]?speech|incit\w*|dehumani[sz]\w*|xenophob\w*|red[- ]tag\w*|anti-(rohingya|muslim|chinese|migrant|immigrant|refugee|foreigner)s?"
+                   r"|hate campaign|hateful|racist|racism|genocidal rhetoric|real genocide|slur\w*"
+                   r"|ujaran kebencian|hasutan|rasis\w*|ucapan kebencian|perkauman|ประทุษวาจา|เฮทสปีช|ปลุกปั่น|เกลียดชัง|เหยียด|ชังชาติ", re.I)
+INC_AWAY = re.compile(r"\b(Israel\w*|Gaza|Palestin\w*|Ukrain\w*|Russia\w*|Sudan\w*|Europe\w*|America\w*|Australia\w*|football|soccer|fans?|K-?pop|celebrity)\b", re.I)
+INC_ENFORCE = re.compile(r"\b(arrest\w*|charged|charges? (filed|against)|detain\w*|sentenc\w*|jail\w*|convict\w*|summon\w*|acquit\w*|remand\w*|indict\w*"
+                         r"|police report|lodged a report|sued|lawsuit|ITE law|Section 233|sedition|l[eè]se[- ]?maj\w*)"
+                         r"|ditangkap|tersangka|dipenjara|didakwa|ditahan|จับกุม|แจ้งความ|ดำเนินคดี|ศาล", re.I)
+INC_NARR = [  # (key, pattern) — a report can carry several
+    ("violence", r"call\w* for (violence|killing|genocide|death)|incit\w* (to )?(violence|genocide|killing|hatred and violence)|real genocide|genocidal|kill (them|all|the)|exterminat\w*|wipe out|hasutan kekerasan|threat\w* to kill"),
+    ("dehuman", r"dehumani[sz]\w*|vermin|cockroach\w*|subhuman|infest\w*|\bpests?\b"),
+    ("foreign", r"\bbengali\b|illegal (im)?migrants?|foreigners?|xenophob\w*|anti-(migrant|immigrant|refugee|foreigner)s?|pendatang|ต่างด้าว|deport\w*"),
+    ("security", r"terroris\w*|invader\w*|invasion|national security|security threat|demographic|islami[sz]ation|jihad\w*|separatis\w*|ภัยความมั่นคง"),
+    ("mirror", r"accusation in a mirror|(plan|plot)\w* to (kill|attack|take over)|will (kill|attack) us"),
+    ("redtag", r"red[- ]tag\w*|terrorist[- ]tag\w*|communist (sympathi[sz]er|front|label)|npa (supporter|front)|ชังชาติ|ล้มเจ้า"),
+]
+INC_NARR_RE = [(k, re.compile(p, re.I)) for k, p in INC_NARR]
+INC_TGT = [
+    ("rohingya", r"rohingya"), ("muslims", r"muslim\w*|islam\w*|มุสลิม"), ("christians", r"christian\w*|church\w*|kristen"),
+    ("chinese", r"chinese|tionghoa|cina\b"), ("refugees", r"refugee\w*|migrant\w*|asylum|ผู้ลี้ภัย|แรงงาน|pengungsi"),
+    ("ethnic", r"papuan?\w*|karen|kachin|\bchin\b|shan|khmer|cambodian\w*|montagnard|indigenous|ethnic|ชาติพันธุ์|กัมพูชา|เขมร|malay-?muslim|india(n|ns)\b"),
+    ("women", r"women|woman|female|gender|perempuan|ผู้หญิง"), ("lgbtq", r"lgbt\w*|gay|lesbian|trans(gender)?\b|queer|ความหลากหลายทางเพศ"),
+    ("critics", r"activist\w*|journalist\w*|opposition|critic\w*|defender\w*|student\w*|aktivis|wartawan|นักกิจกรรม|นักข่าว|ผู้เห็นต่าง"),
+]
+INC_TGT_RE = [(k, re.compile(p, re.I)) for k, p in INC_TGT]
+INC_MONITOR = re.compile(r"IIMM|Independent Investigative Mechanism|Burma Human Rights Network|\bBHRN\b|Human Rights Myanmar|Myanmar Witness|"
+                         r"Centre for Information Resilience|Progressive Voice|Centre for Independent Journalism|\bCIJ\b|SAFEnet|Karapatan|ARTICLE ?19|"
+                         r"Global Witness|Amnesty|Human Rights Watch|OHCHR|UN News|United Nations|Fortify Rights|Dangerous Speech|Komnas HAM|"
+                         r"Suhakam|Special Adviser|FORUM-ASIA|Asian Forum for Human Rights|APHR|Asia Pacific Centre for the Responsibility", re.I)
+INC_CITES = re.compile(r"\bUN\b|U\.N\.|United Nations|IIMM|rights group\w*|watchdog|monitor\w*|report\w*|study|researchers?|survey|BHRN|SAFEnet|CIJ|Amnesty|HRW|Human Rights Watch|Komnas HAM|Suhakam", re.I)
+
+
+def _inc_classify(it, country):
+    ti = it["title"]
+    blob = ti + " " + it.get("text", "")[:400]
+    narr = [k for k, rx in INC_NARR_RE if rx.search(blob)] or ["general"]
+    tgt = [k for k, rx in INC_TGT_RE if rx.search(blob)]
+    sev = 3 if "violence" in narr else 2 if "dehuman" in narr else 1
+    src = it.get("source", "")
+    tier = 1 if INC_MONITOR.search(src) else 2 if INC_CITES.search(ti) else 3
+    enforce = bool(INC_ENFORCE.search(ti)) and "violence" not in narr
+    return {"country": country, "date": it.get("date") or NOW.strftime("%Y-%m-%d"), "title": ti[:300], "url": it["url"],
+            "source": src[:80], "narratives": narr, "targets": tgt, "severity": sev, "tier": tier,
+            "bucket": "enforcement" if enforce else "report"}
+
+
+def _inc_news(q, hl, gl, ceid):
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q, "hl": hl, "gl": gl, "ceid": ceid})
+    root = ET.fromstring(http_text(url, tries=3))
+    out = []
+    for item in root.findall(".//item")[:40]:
+        title = (item.findtext("title") or "").strip()
+        link = safe_url(item.findtext("link"))
+        if not title or not link:
+            continue
+        src_el = item.find("source")
+        source = (src_el.text or "").strip() if src_el is not None and src_el.text else ""
+        if source and title.endswith(" - " + source):
+            title = title[: -(len(source) + 3)].strip()
+        try:
+            d = email.utils.parsedate_to_datetime(item.findtext("pubDate") or "").strftime("%Y-%m-%d")
+        except Exception:
+            d = ""
+        out.append({"title": title, "url": link, "source": source, "date": d})
+    return out
+
+
+def incitement(fresh):
+    cand, failures = [], 0
+    for name in COUNTRIES:
+        try:
+            for it in _inc_news(f'"{name}" {HS_EN} when:7d', "en-US", "US", "US:en"):
+                if TERM_RE[name].search(it["title"]):
+                    cand.append((name, it))
+        except Exception as e:
+            failures += 1
+            log("incitement", name, e)
+        time.sleep(1.5)
+    for name, q, hl, gl in HS_LOCAL:
+        try:
+            for it in _inc_news(q + " when:7d", hl, gl, f"{gl}:{hl.split('-')[0]}"):
+                if not any(TERM_RE[o].search(it["title"]) for o in COUNTRIES if o != name):
+                    cand.append((name, it))
+        except Exception as e:
+            log("incitement local", name, e)
+        time.sleep(1.5)
+    for it in fresh:  # signals already fetched today (curated sources, news, ReliefWeb)
+        cand.append((it["country"], it))
+    if failures == len(COUNTRIES):
+        raise RuntimeError("Google News failed for every country")
+    store = read("incitement.json", {"countries": {}})
+    countries = store.get("countries", {})
+    seen = {}
+    for c, items in countries.items():
+        for x in items:
+            seen[(c, x["url"].split("?")[0].rstrip("/"))] = x
+    added = 0
+    for c, it in cand:
+        ti = it.get("title", "")
+        if not ti or not HS_RE.search(ti + " " + it.get("text", "")[:300]) or INC_AWAY.search(ti):
+            continue
+        if not HS_RE.search(ti) and it.get("via") != CURATED:
+            continue  # broad news: the title itself must be about hate speech / incitement
+        key = (c, it["url"].split("?")[0].rstrip("/"))
+        if key in seen:
+            continue
+        seen[key] = _inc_classify(it, c)
+        added += 1
+    keep = (NOW - timedelta(days=INC_KEEP_DAYS)).strftime("%Y-%m-%d")
+    out = {name: [] for name in COUNTRIES}
+    for (c, _), x in seen.items():
+        if x["date"] >= keep and c in out:
+            out[c].append(x)
+    for c in out:
+        out[c].sort(key=lambda x: (x["date"], -x["tier"]), reverse=True)
+    write("incitement.json", {
+        "generated": NOW.isoformat(timespec="seconds"),
+        "started": INC_START, "window_days": INC_WINDOW,
+        "note": "Reports ABOUT hate speech, incitement and dehumanisation in each country, from monitors, UN bodies, rights groups "
+                "and news. We do not collect or show the posts themselves and never name accounts. Narrative, target and severity tags "
+                "are assigned automatically from titles and may be wrong. Reports about hate-speech laws used to arrest or charge "
+                "people are kept apart (bucket 'enforcement') and not counted as incitement. No trend claims before 8 weeks of data. "
+                "This layer never changes risk scores.",
+        "countries": out})
+    return added
+
+
 def main():
     os.makedirs(DATA, exist_ok=True)
     meta = read("meta.json", {"sources": {}})
@@ -1272,6 +1414,15 @@ def main():
 
     write("signals.json", {"generated": stamp, "window_days": SIGNAL_DAYS,
                            "items": merge_signals(fresh, old_sig.get("items", []))})
+
+    try:
+        n = incitement(fresh)
+        meta["sources"]["incitement"] = {"status": "ok", "updated": stamp, "count": n, "error": None}
+        log("incitement ok", n, "new reports")
+    except Exception as e:
+        prev = meta["sources"].get("incitement", {})
+        meta["sources"]["incitement"] = {**prev, "status": "error", "checked": stamp, "error": str(e)[:300]}
+        log("incitement FAILED", e)
 
     try:
         disp = unhcr()

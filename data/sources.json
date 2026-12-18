@@ -180,6 +180,51 @@
       "kind": "media",
       "default_country": null,
       "note": "Global outlet: only items that name an ASEAN country are kept."
+    },
+    {
+      "id": "bhrn",
+      "name": "Burma Human Rights Network (BHRN)",
+      "home": "https://www.bhrn.org.uk/en/",
+      "feed": null,
+      "kind": "monitor",
+      "default_country": "Myanmar",
+      "note": "Monitors hate speech against Muslims, Rohingya and women in Myanmar."
+    },
+    {
+      "id": "hrmyanmar",
+      "name": "Human Rights Myanmar",
+      "home": "https://humanrightsmyanmar.org/",
+      "feed": null,
+      "kind": "monitor",
+      "default_country": "Myanmar",
+      "note": "Monitors hate speech on Facebook, Telegram and TikTok."
+    },
+    {
+      "id": "progressivevoice",
+      "name": "Progressive Voice",
+      "home": "https://progressivevoicemyanmar.org/",
+      "feed": null,
+      "kind": "monitor",
+      "default_country": "Myanmar",
+      "note": "Myanmar civil society; republishes monitor reports."
+    },
+    {
+      "id": "cij",
+      "name": "Centre for Independent Journalism (CIJ Malaysia)",
+      "home": "https://cijmalaysia.net/",
+      "feed": null,
+      "kind": "monitor",
+      "default_country": "Malaysia",
+      "note": "Runs hate-speech monitoring in Malaysia."
+    },
+    {
+      "id": "safenet",
+      "name": "SAFEnet (Southeast Asia Freedom of Expression Network)",
+      "home": "https://safenet.or.id/",
+      "feed": null,
+      "kind": "monitor",
+      "default_country": "Indonesia",
+      "note": "Digital rights and hate-speech research in Indonesia; some posts in Indonesian."
     }
   ]
 }

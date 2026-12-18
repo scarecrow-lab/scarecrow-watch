@@ -402,6 +402,18 @@ footer p{ margin:0 0 10px; }
 .skip-link{ position:absolute; left:-9999px; top:0; z-index:200; background:var(--gold); color:#13161d; padding:10px 16px; border-radius:0 0 8px 0; font:600 13px var(--sans,'IBM Plex Sans',sans-serif); text-decoration:none; }
 .skip-link:focus{ left:0; }
 @media (prefers-reduced-motion: reduce){ *{ animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; scroll-behavior:auto !important; } }
+.incbox{ margin:22px 0 6px; padding-top:14px; border-top:1px solid var(--line); }
+.incbox h3{ margin-bottom:4px; }
+.inc-stats{ margin:6px 0 4px; }
+.inc-sevline{ font-size:13.5px; margin-bottom:8px; }
+.inc-sev{ display:inline-block; padding:1px 8px; border-radius:10px; font-size:12.5px; font-weight:600; }
+.inc-sev.s1{ background:#efe7d4; color:#6b5a2e; } .inc-sev.s2{ background:#f3dcc8; color:#8a4b1c; } .inc-sev.s3{ background:#f2d0cb; color:#8f2f25; }
+.inc-row{ display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:6px 0; }
+.inc-lab{ font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted, #777); margin-right:4px; }
+.inc-chip{ font-size:12.5px; padding:2px 8px; border:1px solid var(--line); border-radius:12px; }
+.inc-list{ margin:10px 0 6px; padding-left:18px; font-size:14px; } .inc-list li{ margin:4px 0; }
+.inc-more{ background:none; border:1px solid var(--line); border-radius:6px; padding:3px 10px; cursor:pointer; font-size:13px; }
+.inc-note{ font-size:12.5px; color:var(--muted, #777); margin-top:8px; }
 .fc-hot{ margin:22px 0 6px; padding-top:14px; border-top:1px solid var(--line); }
 .fc-hot h4{ margin:0 0 4px; }
 .hs-wrap{ display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:18px; align-items:start; margin-top:8px; }
@@ -494,7 +506,7 @@ footer p{ margin:0 0 10px; }
   </footer>
 </div>
 
-<script src="assets/i18n.js?v=20261215"></script>
+<script src="assets/i18n.js?v=20261219"></script>
 <script>
 "use strict";
 const SOURCE_NAMES = {reliefweb:"ReliefWeb", googlenews:"Google News", unhcr:"UNHCR", worldbank:"World Bank", vdem:"V-Dem", ucdp:"UCDP", wikidata:"Wikidata", partners:"Curated sources"};
@@ -526,9 +538,10 @@ async function getJSON(path){
 
 async function load(){
   try{
-    const [a, s, d, m, cx, site, pv, ind, apub, arev, fba, vw, hist, flags, un, hs] = await Promise.all(["data/assessments.json","data/signals.json","data/displacement.json","data/meta.json","data/context.json","data/site.json","data/prevent.json","data/indicators.json","data/auto_published.json","data/auto_review.json","data/factbook_auto.json","data/views.json","data/history.json","data/source_flags.json","data/uhri_panel.json","data/ucdp_hotspots.json"].map(p => getJSON(p).catch(e => (p.includes("assessments") ? Promise.reject(e) : null))));
+    const [a, s, d, m, cx, site, pv, ind, apub, arev, fba, vw, hist, flags, un, hs, inc] = await Promise.all(["data/assessments.json","data/signals.json","data/displacement.json","data/meta.json","data/context.json","data/site.json","data/prevent.json","data/indicators.json","data/auto_published.json","data/auto_review.json","data/factbook_auto.json","data/views.json","data/history.json","data/source_flags.json","data/uhri_panel.json","data/ucdp_hotspots.json","data/incitement.json"].map(p => getJSON(p).catch(e => (p.includes("assessments") ? Promise.reject(e) : null))));
     D = {a, s: s || {items:[]}, d: d || {countries:{}}, m: m || {sources:{}}, cx: cx || {}, site: site || {}, pv, ind: (ind && ind.indicators) || {}, apub: (apub && apub.countries) || {}, arev: (arev && arev.pending) || [], fba: (fba && fba.countries) || {}, vw: (vw && vw.countries) || {}, vwInfo: vw || {}, hist: (hist && hist.countries) || {}, histMonths: (hist && hist.months) || [], flags: flags || {}, un: (un && un.countries) || {}};
     D.hs = (hs && hs.countries) || {};
+    D.inc = inc || null;
     applySourceFlags();
     D.a.countries.sort((x,y) => avg(y.scores) - avg(x.scores));
     const fromHash = decodeURIComponent((location.hash.match(/country=([^&]+)/) || [])[1] || "");
@@ -922,6 +935,42 @@ function renderUnScrutiny(body, c){
   const a = el("a", null, t("unOpen")); a.href = "un-scrutiny.html#" + encodeURIComponent(c.name); box.append(a);
   body.append(box);
 }
+function renderIncitement(body, c){
+  const inc = D.inc; if (!inc || !inc.countries) return;
+  const days = inc.window_days || 28;
+  const from = new Date(Date.now() - days * 864e5).toISOString().slice(0,10);
+  const all = (inc.countries[c.name] || []).filter(x => String(x.date) >= from);
+  const rep = all.filter(x => x.bucket !== "enforcement"), enf = all.length - rep.length;
+  const box = el("div","incbox");
+  box.append(el("h3",null,t("incH")));
+  if (!rep.length){
+    box.append(el("p","muted",t("incNone")));
+    if (enf) box.append(el("p","muted",t("incEnf").replace("{k}", enf)));
+    box.append(el("p","inc-note",t("incNote").replace("{d}", inc.started || "")));
+    body.append(box); return;
+  }
+  box.append(el("p","note",t("incLead")));
+  const mon = rep.filter(x => x.tier === 1).length;
+  const stats = el("div","inc-stats");
+  stats.append(el("b",null,t("incN").replace("{n}", rep.length)));
+  if (mon) stats.append(el("span","muted"," · " + t("incMon").replace("{m}", mon)));
+  const sev = Math.max(...rep.map(x => x.severity || 1));
+  const sv = el("span","inc-sev s" + sev, t("sev" + sev));
+  const sl = el("div","inc-sevline"); sl.append(document.createTextNode(t("incSev").split("{s}")[0]), sv);
+  box.append(stats, sl);
+  const tally = (key, pre) => { const m = {}; rep.forEach(x => (x[key] || []).forEach(k => m[k] = (m[k] || 0) + 1)); return Object.entries(m).sort((a,b) => b[1] - a[1]).map(([k,n]) => [t(pre + k) || k, n]); };
+  const chips = (label, rows) => { if (!rows.length) return; const d = el("div","inc-row"); d.append(el("span","inc-lab",label)); rows.slice(0,6).forEach(([k,n]) => d.append(el("span","inc-chip", k + " · " + n))); box.append(d); };
+  chips(t("incNarH"), tally("narratives","n_"));
+  chips(t("incTgtH"), tally("targets","g_"));
+  const sorted = rep.slice().sort((a,b) => (a.tier - b.tier) || (b.severity - a.severity) || String(b.date).localeCompare(String(a.date)));
+  const ul = el("ul","inc-list");
+  const addItems = list => list.forEach(i => { const li = el("li"); li.append(document.createTextNode(String(i.date).slice(0,10) + " · ")); li.append(link(i.url, i.title)); if (i.source) li.append(el("span","muted"," · " + i.source)); ul.append(li); });
+  addItems(sorted.slice(0,5)); box.append(ul);
+  if (sorted.length > 5){ const more = el("button","inc-more",t("incMore").replace("{n}", sorted.length)); more.onclick = () => { ul.replaceChildren(); addItems(sorted); more.remove(); }; box.append(more); }
+  if (enf) box.append(el("p","muted",t("incEnf").replace("{k}", enf)));
+  box.append(el("p","inc-note",t("incNote").replace("{d}", inc.started || "")));
+  body.append(box);
+}
 function renderWhatChanged(body, c){
   const all = histSeries(c.name);
   const avgS = all.filter(x => x.avg != null);
@@ -1303,6 +1352,7 @@ function renderDetail(){
     renderConfidence(body, c);
     renderWhatChanged(body, c);
     renderUnScrutiny(body, c);
+    renderIncitement(body, c);
     const ev = Object.entries(c.evidence || {});
     if (ev.length){
       body.append(el("h3",null,t("evidence")));

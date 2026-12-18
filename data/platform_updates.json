@@ -2,6 +2,14 @@
   "note": "Lab-maintained log of what changed on scarecrowwatch.org. Herald reads this for the bulletin's platform paragraph. Newest first. Add an entry whenever a feature ships or a data change is worth telling readers about.",
   "updates": [
     {
+      "date": "2026-12-19",
+      "kind": "feature",
+      "title": "Incitement & dehumanisation box on every country page",
+      "summary": "Each country's Overview now counts reports about hate speech, incitement and dehumanisation over the past 4 weeks, from monitors (e.g. BHRN, Human Rights Myanmar, CIJ Malaysia, SAFEnet), UN bodies, rights groups and news. Reports are tagged by narrative type, group targeted and severity. We count reports, not posts, and never show posts or name accounts. Arrests or charges under hate-speech laws are kept apart and not counted. Tracking began 19 Dec 2026; no week-to-week comparisons before 8 weeks of data. It does not change risk scores.",
+      "url": "https://scarecrowwatch.org",
+      "announce": "hold until the Lab decides on a dedicated post; do not mention in bulletins until this note is changed"
+    },
+    {
       "date": "2026-12-15",
       "kind": "feature",
       "title": "Forecast tab shows where recorded violence took place",
