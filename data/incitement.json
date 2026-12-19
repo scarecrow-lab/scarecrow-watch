@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T16:40:15+00:00",
+  "generated": "2026-12-19T02:14:28+00:00",
   "started": "2026-12-19",
   "window_days": 28,
   "note": "Reports ABOUT hate speech, incitement and dehumanisation in each country, from monitors, UN bodies, rights groups and news. We do not collect or show the posts themselves and never name accounts. Narrative, target and severity tags are assigned automatically from titles and may be wrong. Articles on the same story share a 'story' id. Reports about hate-speech laws used to arrest or charge people are kept apart (bucket 'enforcement') and not counted as incitement. No trend claims before 8 weeks of data. This layer never changes risk scores.",
@@ -68,6 +68,23 @@
         "tier": 3,
         "bucket": "report",
         "story": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbUZsS09PM3V1V3lTNElJZks5Y0h1RnF6dV9ldUFoUVVUUFl0MzBvamVfSE13Q1Itbnh4TlhmdUhrd1NqYjIxenlVMmxWOVl5UDdrSVhqLXc3eEtHcy10b3dxV2NRZEVlOGlBdE1GVVowNzFOTE82Y3lEalBzWXpCRWdoQ2xuUHVSX0JXVUdMdDh4YzVjTTlPVHlENElSV1JhT0NfbV9acmNZU0Ntb09abncwRmgwZFJYRFNGT2Z4NW1ubW1m?oc=5"
+      },
+      {
+        "country": "Philippines",
+        "date": "2026-12-18",
+        "title": "The Commission on Human Rights (CHR) has concluded that red-tagging follows recurring patterns that endanger the lives, liberty, and security of human rights defenders. It is asking Congress to define and penalize the practice as a separate crime.\n\nLink to the full story in comment section.",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ0JwRjZ3ZnhTVWVkbHR4d1BuQmZOX2dneUFadEItTnhqOXV2QVFTQXFaN2NlTFFpdFN6UW5MMUF2S29zbDg1OVZib0Z0cTNFZjZoY2VzQlZTMVptU0x0U0pCZHEwbFFSdUI2RnUxeVlQd0FrQkVOZ0drQXE3WnVnd28zQUZXVVR6SVpXeEJfR0dFZmRBbFZvMG9mWEFIZWFFdlRMdHkxVDdtYVM0T3huSFJuSWhDaHlMV015Rk9JNTItQnJLSk1jaVVtNlA4UURaMWR4dDJiQmtfaHAwNk44?oc=5",
+        "source": "Facebook",
+        "narratives": [
+          "redtag"
+        ],
+        "targets": [
+          "critics"
+        ],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "story": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ0JwRjZ3ZnhTVWVkbHR4d1BuQmZOX2dneUFadEItTnhqOXV2QVFTQXFaN2NlTFFpdFN6UW5MMUF2S29zbDg1OVZib0Z0cTNFZjZoY2VzQlZTMVptU0x0U0pCZHEwbFFSdUI2RnUxeVlQd0FrQkVOZ0drQXE3WnVnd28zQUZXVVR6SVpXeEJfR0dFZmRBbFZvMG9mWEFIZWFFdlRMdHkxVDdtYVM0T3huSFJuSWhDaHlMV015Rk9JNTItQnJLSk1jaVVtNlA4UURaMWR4dDJiQmtfaHAwNk44?oc=5"
       },
       {
         "country": "Philippines",
@@ -206,6 +223,21 @@
         "date": "2026-12-14",
         "title": "Sifat perkauman sempit lemahkan hubungan kaum, Melayu - PM",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYkFaYUpMSXlOeTFneHhTRmhraGxIcldDTHV3NndjYmdvb3VUZzN1Tkx3SWs0VFI3QkpicnZ5aE8tWjU1S0FkM2tjOHJSX1hha0xFdjQ3bXE0M2d0RnN0TE5mcmtNT3hxazRhLVNHb2UwQlMzTU0xeWVYeDNZV051Q3NtYTFaX09tMXFoRjJTZXhmUVdJeFk2OUZuY2diOGFndnJyTTVVYzRQLU1mT2hwRENwMVkydFRaV3pYQdIBrwFBVV95cUxQSlNoeVZiUXFqb0h1ZEFEUHJhM3Mwdm5vWm9McDVGTkNJTV9HbFllVGN3TXcxMmp3cHZUNFZmN3F5MGs1MS1hV2E3cGE0Ri1WT1ZiQ1o0TktRc1VLV18xX05sSUNmYk5XX2luMDZEaEdHbEZSaUJHc0ZwWnpXT2pueVJqV3A1ODdzWjBXS3MteUJSV0NldlhiM2FEV1JBMFpPQ0pBQzBzX2JxMjJYUWxj?oc=5",
+        "source": "Harian Metro",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "story": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYkFaYUpMSXlOeTFneHhTRmhraGxIcldDTHV3NndjYmdvb3VUZzN1Tkx3SWs0VFI3QkpicnZ5aE8tWjU1S0FkM2tjOHJSX1hha0xFdjQ3bXE0M2d0RnN0TE5mcmtNT3hxazRhLVNHb2UwQlMzTU0xeWVYeDNZV051Q3NtYTFaX09tMXFoRjJTZXhmUVdJeFk2OUZuY2diOGFndnJyTTVVYzRQLU1mT2hwRENwMVkydFRaV3pYQdIBrwFBVV95cUxQSlNoeVZiUXFqb0h1ZEFEUHJhM3Mwdm5vWm9McDVGTkNJTV9HbFllVGN3TXcxMmp3cHZUNFZmN3F5MGs1MS1hV2E3cGE0Ri1WT1ZiQ1o0TktRc1VLV18xX05sSUNmYk5XX2luMDZEaEdHbEZSaUJHc0ZwWnpXT2pueVJqV3A1ODdzWjBXS3MteUJSV0NldlhiM2FEV1JBMFpPQ0pBQzBzX2JxMjJYUWxj?oc=5"
+      },
+      {
+        "country": "Malaysia",
+        "date": "2026-12-14",
+        "title": "Sifat perkauman sempit lemahkan hubungan kaum, Melayu - PM",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYkFaYUpMSXlOeTFneHhTRmhraGxIcldDTHV3NndjYmdvb3VUZzN1Tkx3SWs0VFI3QkpicnZ5aE8tWjU1S0FkM2tjOHJSX1hha0xFdjQ3bXE0M2d0RnN0TE5mcmtNT3hxazRhLVNHb2UwQlMzTU0xeWVYeDNZV051Q3NtYTFaX09tMXFoRjJTZXhmUVdJeFk2OUZuY2diOGFndnJyTTVVYzRQLU1mT2hwRENwMVkydFRaV3pYQQ?oc=5",
         "source": "Harian Metro",
         "narratives": [
           "general"

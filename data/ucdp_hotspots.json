@@ -1,42 +1,42 @@
 {
-  "generated": "2026-12-18T16:40:15+00:00",
-  "window_from": "2025-12-18",
+  "generated": "2026-12-19T02:14:28+00:00",
+  "window_from": "2025-12-19",
   "source": "UCDP Georeferenced Event Dataset (Candidate)",
   "note": "Recorded deaths by place over the last 12 months. Past events, not a forecast.",
   "countries": {
     "Myanmar": {
-      "deaths": 1550,
-      "events": 444,
+      "deaths": 1537,
+      "events": 443,
       "by_type": {
-        "state_based": 1436,
+        "state_based": 1423,
         "non_state": 5,
         "one_sided": 109
       },
       "areas": [
         {
           "area": "Sagaing",
-          "deaths": 343,
-          "share": 0.221
+          "deaths": 330,
+          "share": 0.215
         },
         {
           "area": "Rakhine",
           "deaths": 228,
-          "share": 0.147
+          "share": 0.148
         },
         {
           "area": "Magway",
           "deaths": 205,
-          "share": 0.132
+          "share": 0.133
         },
         {
           "area": "Mandalay",
           "deaths": 198,
-          "share": 0.128
+          "share": 0.129
         },
         {
           "area": "Bago",
           "deaths": 186,
-          "share": 0.12
+          "share": 0.121
         },
         {
           "area": "Kachin",
@@ -46,7 +46,7 @@
         {
           "area": "Chin",
           "deaths": 89,
-          "share": 0.057
+          "share": 0.058
         },
         {
           "area": "Tanintharyi",
@@ -126,13 +126,6 @@
           "y": 166.1
         },
         {
-          "lat": 22.75,
-          "lon": 95.75,
-          "deaths": 40,
-          "x": 99.4,
-          "y": 145.3
-        },
-        {
           "lat": 20.75,
           "lon": 94.75,
           "deaths": 38,
@@ -166,6 +159,13 @@
           "deaths": 28,
           "x": 99.4,
           "y": 166.1
+        },
+        {
+          "lat": 22.75,
+          "lon": 95.75,
+          "deaths": 27,
+          "x": 99.4,
+          "y": 145.3
         },
         {
           "lat": 23.25,
