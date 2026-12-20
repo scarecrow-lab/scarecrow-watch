@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T02:14:28+00:00",
+  "generated": "2026-12-20T01:57:04+00:00",
   "started": "2026-12-19",
   "window_days": 28,
   "note": "Reports ABOUT hate speech, incitement and dehumanisation in each country, from monitors, UN bodies, rights groups and news. We do not collect or show the posts themselves and never name accounts. Narrative, target and severity tags are assigned automatically from titles and may be wrong. Articles on the same story share a 'story' id. Reports about hate-speech laws used to arrest or charge people are kept apart (bucket 'enforcement') and not counted as incitement. No trend claims before 8 weeks of data. This layer never changes risk scores.",
@@ -124,6 +124,68 @@
     "Thailand": [],
     "Cambodia": [],
     "Indonesia": [
+      {
+        "country": "Indonesia",
+        "date": "2026-12-19",
+        "title": "Polresta Barelang Tegaskan Komitmen Menindak Ujaran Kebencian di Media Sosial",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1NDTEx0RmVaa2JoY2NmaGFuWWJHV0F2Q1hEdDVqaTZwSUJkZkNOY3VidFZidTJ6UC1mMTRQQ3RiZnNYMFByNEpHdmE2c0dmRE1sVGx1Vm1ZOUFBQXpoZVZBM1R0N3QzVlhZLXZuUkxIdER0YXVtN21uaEdCVkRMQ1VqODc4V2xQYkt0ejZ6YkpQMjkxdUtpb0x3TUNiZGtKM1NUQTVjSk1QVGU5OTRKckNmMGlqQUFUR0E?oc=5",
+        "source": "Tribratanews",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "story": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1NDTEx0RmVaa2JoY2NmaGFuWWJHV0F2Q1hEdDVqaTZwSUJkZkNOY3VidFZidTJ6UC1mMTRQQ3RiZnNYMFByNEpHdmE2c0dmRE1sVGx1Vm1ZOUFBQXpoZVZBM1R0N3QzVlhZLXZuUkxIdER0YXVtN21uaEdCVkRMQ1VqODc4V2xQYkt0ejZ6YkpQMjkxdUtpb0x3TUNiZGtKM1NUQTVjSk1QVGU5OTRKckNmMGlqQUFUR0E?oc=5"
+      },
+      {
+        "country": "Indonesia",
+        "date": "2026-12-19",
+        "title": "Jennie (BlackPink) menjadi sasaran ujaran kebencian.",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uX3Rrb1lwV01oaFlzc1hwdE1fSW1zRnFlYm83enZzbTRMbU1JWnFUb0ZGaUVmYTFFNV94emk0bzZXRmdKUXdpaERaOENZVnZ4aUJlTUdpWmVkXzBIdDV0MmxrWTc?oc=5",
+        "source": "Vietnam.vn",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "story": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uX3Rrb1lwV01oaFlzc1hwdE1fSW1zRnFlYm83enZzbTRMbU1JWnFUb0ZGaUVmYTFFNV94emk0bzZXRmdKUXdpaERaOENZVnZ4aUJlTUdpWmVkXzBIdDV0MmxrWTc?oc=5"
+      },
+      {
+        "country": "Indonesia",
+        "date": "2026-12-19",
+        "title": "Melawan Hoaks dan Ujaran Kebencian sebagai Wujud Nyata Bela Negara Generasi Z di Dunia Maya",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdzAwNF9iTW9OeXlYb0xSOFlzZExPN1lpTW5wSXFfd2k5VExxb2VIWVFHa0ZuU0c4U1M3c2JMTDRHUzc5d05FYWFTZktxcV9Vdmt2dzhZVDVTYS12TEJkQW5BRTNkcmVPSmhhWnY1dWE0Qkx4XzNRS0w0aTMyYlY5dkhNNWVXWU1HeXQxYzZrWEV6Q05ldGY3R2JCNnZMcEZLZlFUZS1GNERjRnBud3BSQ3VPMWJGWUhpTXdKSTcwSjVPcWQzZm1fRjJrWkpDelNwQ3RRR3hZSUQ4TktxbWJFZHhMQ01kRDJmZk1LVUJFV3dsTWs?oc=5",
+        "source": "Portal Pekalongan",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "story": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdzAwNF9iTW9OeXlYb0xSOFlzZExPN1lpTW5wSXFfd2k5VExxb2VIWVFHa0ZuU0c4U1M3c2JMTDRHUzc5d05FYWFTZktxcV9Vdmt2dzhZVDVTYS12TEJkQW5BRTNkcmVPSmhhWnY1dWE0Qkx4XzNRS0w0aTMyYlY5dkhNNWVXWU1HeXQxYzZrWEV6Q05ldGY3R2JCNnZMcEZLZlFUZS1GNERjRnBud3BSQ3VPMWJGWUhpTXdKSTcwSjVPcWQzZm1fRjJrWkpDelNwQ3RRR3hZSUQ4TktxbWJFZHhMQ01kRDJmZk1LVUJFV3dsTWs?oc=5"
+      },
+      {
+        "country": "Indonesia",
+        "date": "2026-12-19",
+        "title": "Hoaks Picu Gejolak hingga Papua, LDII Ingatkan Bahaya Ujaran Kebencian",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2VPQTJSWUdMRjBHd3hfMTlfVFZaTFcxaG9NcktRM0NWTDFsZFZTdlpVQnJYVFVDUjZOVzBMWF9NTlZWTGtsUk1SQ3VBZm5NRVg1Z1g4R2RXbWNxOV9ubEhfMUFzcTJfMnpiZWFBM0YyZUozZXVHMDR5S0wwald2TzI4bGxFcGZkVFUzdGpsWGI0V05PZ2lzMnJOTzd1U0hzekFDblFJOA?oc=5",
+        "source": "RRI.co.id",
+        "narratives": [
+          "general"
+        ],
+        "targets": [
+          "ethnic"
+        ],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "story": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2VPQTJSWUdMRjBHd3hfMTlfVFZaTFcxaG9NcktRM0NWTDFsZFZTdlpVQnJYVFVDUjZOVzBMWF9NTlZWTGtsUk1SQ3VBZm5NRVg1Z1g4R2RXbWNxOV9ubEhfMUFzcTJfMnpiZWFBM0YyZUozZXVHMDR5S0wwald2TzI4bGxFcGZkVFUzdGpsWGI0V05PZ2lzMnJOTzd1U0hzekFDblFJOA?oc=5"
+      },
       {
         "country": "Indonesia",
         "date": "2026-12-18",

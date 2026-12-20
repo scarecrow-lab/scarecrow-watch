@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T02:14:28+00:00",
-  "window_from": "2025-12-19",
+  "generated": "2026-12-20T01:57:04+00:00",
+  "window_from": "2025-12-20",
   "source": "UCDP Georeferenced Event Dataset (Candidate)",
   "note": "Recorded deaths by place over the last 12 months. Past events, not a forecast.",
   "countries": {
@@ -553,10 +553,10 @@
       ]
     },
     "Philippines": {
-      "deaths": 146,
-      "events": 44,
+      "deaths": 144,
+      "events": 43,
       "by_type": {
-        "state_based": 134,
+        "state_based": 132,
         "non_state": 7,
         "one_sided": 5
       },
@@ -564,42 +564,42 @@
         {
           "area": "Negros Occidental",
           "deaths": 31,
-          "share": 0.212
+          "share": 0.215
         },
         {
           "area": "Cotabato",
           "deaths": 22,
-          "share": 0.151
+          "share": 0.153
         },
         {
           "area": "Unknown area",
           "deaths": 20,
-          "share": 0.137
+          "share": 0.139
         },
         {
           "area": "Lanao del Sur",
           "deaths": 14,
-          "share": 0.096
+          "share": 0.097
         },
         {
           "area": "Maguindanao del Sur",
           "deaths": 10,
-          "share": 0.068
-        },
-        {
-          "area": "Camarines Sur",
-          "deaths": 9,
-          "share": 0.062
+          "share": 0.069
         },
         {
           "area": "Maguindanao del Norte",
           "deaths": 7,
-          "share": 0.048
+          "share": 0.049
+        },
+        {
+          "area": "Camarines Sur",
+          "deaths": 7,
+          "share": 0.049
         },
         {
           "area": "Surigao del Sur",
           "deaths": 6,
-          "share": 0.041
+          "share": 0.042
         }
       ],
       "cells": [
@@ -667,13 +667,6 @@
           "y": 328.4
         },
         {
-          "lat": 13.25,
-          "lon": 123.25,
-          "deaths": 4,
-          "x": 630.3,
-          "y": 338.4
-        },
-        {
           "lat": 9.75,
           "lon": 122.75,
           "deaths": 4,
@@ -727,6 +720,13 @@
           "lon": 121.25,
           "deaths": 2,
           "x": 591.7,
+          "y": 338.4
+        },
+        {
+          "lat": 13.25,
+          "lon": 123.25,
+          "deaths": 2,
+          "x": 630.3,
           "y": 338.4
         },
         {
