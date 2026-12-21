@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T01:23:54+00:00",
+  "generated": "2026-12-21T02:03:26+00:00",
   "started": "2026-12-19",
   "window_days": 28,
   "note": "Reports ABOUT hate speech, incitement and dehumanisation in each country, from monitors, UN bodies, rights groups and news. We do not collect or show the posts themselves and never name accounts. Narrative, target and severity tags are assigned automatically from titles and may be wrong. Articles on the same story share a 'story' id. Reports about hate-speech laws used to arrest or charge people are kept apart (bucket 'enforcement') and not counted as incitement. No trend claims before 8 weeks of data. This layer never changes risk scores.",
@@ -146,7 +146,7 @@
         "targets": [],
         "severity": 1,
         "tier": 3,
-        "bucket": "report",
+        "bucket": "enforcement",
         "via": "",
         "story": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcnJyYXFIQkp1WFRhT2lOaElESy1lYVpOalRQenpKNXFBTWRCdEpBYTRRU3I4aUIwTy1yMEUwQktQR0VTNkEtRF9fMkM2bkxLbHRUUmNhblpYWHpRV3dtcHg3UTlZNDNDd1lFeXp4RllWWG9HQm9pendNNjF3ank1Y2F4Tm94Q1hnQzFlX2ZESXFtZFhfZ3ZmN2JNSmFyU093N3dvd2R4NlNfNkw3NklWY1RwRDFBSWtDazY0eTk3TnJnM0NkaTFSYVhva3NUelZNMTQ4S0FFbmVWQQ?oc=5"
       },
@@ -162,7 +162,7 @@
         "targets": [],
         "severity": 1,
         "tier": 3,
-        "bucket": "report",
+        "bucket": "enforcement",
         "via": "",
         "story": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcnJyYXFIQkp1WFRhT2lOaElESy1lYVpOalRQenpKNXFBTWRCdEpBYTRRU3I4aUIwTy1yMEUwQktQR0VTNkEtRF9fMkM2bkxLbHRUUmNhblpYWHpRV3dtcHg3UTlZNDNDd1lFeXp4RllWWG9HQm9pendNNjF3ank1Y2F4Tm94Q1hnQzFlX2ZESXFtZFhfZ3ZmN2JNSmFyU093N3dvd2R4NlNfNkw3NklWY1RwRDFBSWtDazY0eTk3TnJnM0NkaTFSYVhva3NUelZNMTQ4S0FFbmVWQQ?oc=5"
       },
@@ -178,7 +178,7 @@
         "targets": [],
         "severity": 1,
         "tier": 3,
-        "bucket": "report",
+        "bucket": "enforcement",
         "via": "",
         "story": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZkdxV2ZSNDJlV1F0M2ZPU1U1LXczMnpOYXFUUFpHMjhaSWRFcElyX0Q4c2pMUEpYb2EtMURxRXFIRzg2TlBodlNRbTN5LWJfLTk3LVd5eTQtbGFHQU0yOHEzY0p3TWdPdHpZSDVhNGJQeWNKQ1BSZGhPX1kzSVpPMXpJVmtiVE8yY3E0NFd3WFhpZzBnT094OFY4SjlUcl82TC1GVmVJRkxtdm44OFVHSEhTODl6RzQ5WEw4N0trRTRnNmM?oc=5"
       },
@@ -194,7 +194,7 @@
         "targets": [],
         "severity": 1,
         "tier": 3,
-        "bucket": "report",
+        "bucket": "enforcement",
         "via": "",
         "story": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcnJyYXFIQkp1WFRhT2lOaElESy1lYVpOalRQenpKNXFBTWRCdEpBYTRRU3I4aUIwTy1yMEUwQktQR0VTNkEtRF9fMkM2bkxLbHRUUmNhblpYWHpRV3dtcHg3UTlZNDNDd1lFeXp4RllWWG9HQm9pendNNjF3ank1Y2F4Tm94Q1hnQzFlX2ZESXFtZFhfZ3ZmN2JNSmFyU093N3dvd2R4NlNfNkw3NklWY1RwRDFBSWtDazY0eTk3TnJnM0NkaTFSYVhva3NUelZNMTQ4S0FFbmVWQQ?oc=5"
       },
@@ -210,25 +210,9 @@
         "targets": [],
         "severity": 1,
         "tier": 3,
-        "bucket": "report",
+        "bucket": "enforcement",
         "via": "",
         "story": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTnpnZVMyazlWWGY3aThZdXVkM25PeUoycmdNanFITDBINkFGN05RZjBxamhiX0R6SVJSSTVxdlZxdmpKZ3lteUExbWd1ai1vUXlPel94SWhWdFFNZ1QwNzlxeW5HZFdzRXFKeGoyb1ZlNnY4MWIyajVQM1JreG82RkFTYXVlSFJiUGhHazM0TlFGSjFNTFM5NXpNSmxWRS1wa1BDM0F1UkgxQmJ0NWVSbWZ3?oc=5"
-      },
-      {
-        "country": "Indonesia",
-        "date": "2026-12-20",
-        "title": "Tim Cyber Patroli Polda NTT Cegah Penyebaran HOAX dan Ujaran Kebencian dalam Rangka Pemilu 2024",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT2FHME9ZV2RVOHRHd2RsUWQxdXdHMEwyYU5YYXhPQU9pYUxRRXJJZENIVVVkU2JINVZLZ1Bka1NOSF8yZmxJQTF0dFp3V0pZUlhXakFZOWhVbXJpblRUN2VwTFlTUE9LNTlKX0p5Q1dXa3ZxMVh1ek5LSHBJWWNoX0tQbUNhWEdicXhSdU1QRzFVNXR2Zjk3d3hETXY1ZTR1d3AtMTVYalVhdWpFcTF3ZkM4NnVtbmFOMkJtcW5BbUZsRmtETWJVcjdfRlhpX05yTEE?oc=5",
-        "source": "Tribratanews",
-        "narratives": [
-          "general"
-        ],
-        "targets": [],
-        "severity": 1,
-        "tier": 3,
-        "bucket": "report",
-        "via": "",
-        "story": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT2FHME9ZV2RVOHRHd2RsUWQxdXdHMEwyYU5YYXhPQU9pYUxRRXJJZENIVVVkU2JINVZLZ1Bka1NOSF8yZmxJQTF0dFp3V0pZUlhXakFZOWhVbXJpblRUN2VwTFlTUE9LNTlKX0p5Q1dXa3ZxMVh1ek5LSHBJWWNoX0tQbUNhWEdicXhSdU1QRzFVNXR2Zjk3d3hETXY1ZTR1d3AtMTVYalVhdWpFcTF3ZkM4NnVtbmFOMkJtcW5BbUZsRmtETWJVcjdfRlhpX05yTEE?oc=5"
       },
       {
         "country": "Indonesia",
