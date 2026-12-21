@@ -31,7 +31,9 @@
     "Anadolu Ajansı",
     "The Rising Nepal",
     "Vietnam Investment Review",
-    "People's Daily Online"
+    "People's Daily Online",
+    "chinadailyhk",
+    "Laodong"
   ],
   "deny": [
     "streamlinefeed.co.ke",
@@ -39,6 +41,8 @@
     "Malaysia Sun",
     "India's News.Net",
     "irishsun.com",
-    "Wisevoter"
+    "Wisevoter",
+    "fundsforNGOs",
+    "UrduPoint"
   ]
 }

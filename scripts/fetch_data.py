@@ -1263,7 +1263,7 @@ HS_EN = ('("hate speech" OR incitement OR "incite violence" OR "inciting violenc
          'OR "anti-Chinese" OR "hate campaign" OR "hateful")')
 HS_LOCAL = [  # (country, query, hl, gl) — local-language searches; titles need not name the country
     ("Indonesia", '("ujaran kebencian" OR "hasutan kekerasan" OR "rasis terhadap")', "id", "ID"),
-    ("Malaysia", '("ucapan kebencian" OR "isu perkauman" OR "sentimen perkauman")', "ms", "MY"),
+    ("Malaysia", '"ucapan kebencian"', "ms", "MY"),  # "perkauman" searches mostly returned politicians condemning racism
     ("Thailand", '("ประทุษวาจา" OR "เฮทสปีช" OR "ปลุกปั่นความเกลียดชัง" OR "เหยียดชาติพันธุ์" OR "เกลียดชังแรงงาน")', "th", "TH"),
     ("Philippines", '("red-tagging" OR "red-tagged" OR "hate speech")', "en-PH", "PH"),
 ]
@@ -1286,7 +1286,8 @@ LOCAL_SELF = {"Thailand": re.compile(r"ไทย|Thai", re.I), "Indonesia": re.c
 INC_NOISE = re.compile(r"penyuluhan|sosialisasi|kampanye|gerakan jempol|bijak bermedia|imbau|\bajak\b|webinar|seminar|workshop|training|grant proposal|"
                        r"algorithm|artificial intelligence|\bAI\b|sepak ?bola|football|soccer|Persebaya|Persib|PSSI|\bliga\b|"
                        r"Akta Hasutan|Sedition Act|red[- ]tagged (apartment|building|home|house|business|restaurant|structure)|inspection|storm|"
-                       r"how to|tips|explainer|opinion:|op-ed|column", re.I)
+                       r"how to|tips|explainer|opinion:|op-ed|column|\bbahas\b|membahas|tegaskan komitmen|komitmen menindak|melawan hoaks|bela negara|ingatkan bahaya|\bimbau\w*|BlackPink|Jennie|pantau konten|memantau konten|patroli siber|linguistik|forensik|"
+                       r"perkauman sempit|menilai pada merit", re.I)
 HS_RE = re.compile(r"hate[- ]?speech|incit\w*|dehumani[sz]\w*|xenophob\w*|red[- ]tag\w*|anti-(rohingya|muslim|chinese|migrant|immigrant|refugee|foreigner)s?"
                    r"|hate campaign|hateful|racist|racism|genocidal rhetoric|real genocide|slur\w*"
                    r"|ujaran kebencian|hasutan|rasis\w*|ucapan kebencian|perkauman|ประทุษวาจา|เฮทสปีช|ปลุกปั่น|เกลียดชัง|เหยียด|ชังชาติ", re.I)
@@ -1295,7 +1296,7 @@ INC_ENFORCE = re.compile(r"\b(arrest\w*|charged|charges? (filed|against)|detain\
                          r"|police report|lodged a report|sued|lawsuit|ITE law|Section 233|sedition|l[eè]se[- ]?maj\w*)"
                          r"|ditangkap|tersangka|dipenjara|didakwa|ditahan|จับกุม|แจ้งความ|ดำเนินคดี|ตั้งข้อหา|สั่งฟ้อง|พิพากษา", re.I)
 INC_NARR = [  # (key, pattern) — a report can carry several
-    ("violence", r"call\w* for (violence|killing|genocide|death)|incit\w* (to )?(violence|genocide|killing|hatred and violence)|real genocide|genocidal|kill (them|all|the)|exterminat\w*|wipe out|hasutan kekerasan|threat\w* to kill"),
+    ("violence", r"call\w* for (violence|killing|genocide|death)|incit\w* (to )?(violence|genocide|killing|hatred and violence)|real genocide|genocidal|kill (them|all|the)|exterminat\w*|wipe out|hasutan kekerasan|threat\w* to kill|death threat\w*|ปลุกปั่นความรุนแรง|ยุยงให้ใช้ความรุนแรง|ความรุนแรงต่อ"),
     ("dehuman", r"dehumani[sz]\w*|vermin|cockroach\w*|subhuman|infest\w*|\bpests?\b"),
     ("foreign", r"\bbengali\b|illegal (im)?migrants?|foreigners?|xenophob\w*|anti-(migrant|immigrant|refugee|foreigner)s?|pendatang|ต่างด้าว|deport\w*"),
     ("security", r"terroris\w*|invader\w*|invasion|national security|security threat|demographic|islami[sz]ation|jihad\w*|separatis\w*|ภัยความมั่นคง"),
@@ -1304,7 +1305,7 @@ INC_NARR = [  # (key, pattern) — a report can carry several
 ]
 INC_NARR_RE = [(k, re.compile(p, re.I)) for k, p in INC_NARR]
 INC_TGT = [
-    ("rohingya", r"rohingya"), ("muslims", r"muslim\w*|islam\w*|มุสลิม"), ("christians", r"christian\w*|church\w*|kristen"),
+    ("rohingya", r"rohingya|โรฮิงญา"), ("muslims", r"muslim\w*|islam\w*|มุสลิม"), ("christians", r"christian\w*|church\w*|kristen"),
     ("chinese", r"chinese|tionghoa|cina\b"), ("refugees", r"refugee\w*|migrant\w*|asylum|ผู้ลี้ภัย|แรงงาน|pengungsi"),
     ("ethnic", r"papuan?\w*|karen|kachin|\bchin\b|shan|khmer|cambodian\w*|montagnard|indigenous|ethnic|ชาติพันธุ์|กัมพูชา|เขมร|malay-?muslim|india(n|ns)\b"),
     ("women", r"women|woman|female|gender|perempuan|ผู้หญิง"), ("lgbtq", r"lgbt\w*|gay|lesbian|trans(gender)?\b|queer|ความหลากหลายทางเพศ"),
@@ -1360,14 +1361,31 @@ def _inc_words(t):
     return {w for w in re.findall(r"\w{4,}", t.lower())}
 
 
+# Names of bodies or places that let us match the same story across languages.
+INC_ANCHORS = [re.compile(p, re.I) for p in (
+    r"\bUN\b|U\.N\.|United Nations|\bPBB\b|ยูเอ็น|สหประชาชาติ|IIMM|Independent Investigative Mechanism|Mekanisme Investigasi",
+    r"\bICJ\b|World Court|International Court of Justice|ศาลโลก|Mahkamah Internasional",
+    r"\bCHR\b|Commission on Human Rights|Komnas HAM|Suhakam",
+    r"\bCDO\b|Cagayan de Oro",
+)]
+
+
+def _inc_same(x, y):
+    if abs((datetime.fromisoformat(y["date"]) - datetime.fromisoformat(x["date"])).days) > 3:
+        return False
+    w, v = _inc_words(x["title"]), _inc_words(y["title"])
+    if w and v and len(w & v) >= 3 and len(w & v) / len(w | v) >= 0.2:
+        return True
+    shared_anchor = any(rx.search(x["title"]) and rx.search(y["title"]) for rx in INC_ANCHORS)
+    tx, ty = set(x.get("targets") or []), set(y.get("targets") or [])
+    return shared_anchor and (bool(tx & ty) or not tx or not ty)
+
+
 def _inc_story(x, pool):
-    """Group articles that report the same story (same country, within 4 days, similar title) under one id."""
-    w = _inc_words(x["title"])
+    """Group articles that report the same story (same country, within 3 days; similar title, or the same body or place
+    named and the same group targeted, which also matches across languages) under one id."""
     for y in pool:
-        if abs((datetime.fromisoformat(y["date"]) - datetime.fromisoformat(x["date"])).days) > 4:
-            continue
-        v = _inc_words(y["title"])
-        if w and v and len(w & v) / len(w | v) >= 0.3:
+        if _inc_same(x, y):
             return y.get("story") or y["url"]
     return x["url"]
 
@@ -1408,7 +1426,15 @@ def incitement(fresh):
     seen = {}
     for c, items in countries.items():
         for x in items:
-            seen[(c, x["url"].split("?")[0].rstrip("/"))] = x
+            # Re-check stored items against today's rules, so rule fixes also apply to what was collected before.
+            ti = x.get("title", "")
+            if not HS_RE.search(ti) and x.get("via") != CURATED:
+                continue
+            if INC_AWAY.search(ti) or INC_NOISE.search(ti):
+                continue
+            y = _inc_classify(x, c)
+            y["date"], y["via"] = x["date"], x.get("via", "")
+            seen[(c, x["url"].split("?")[0].rstrip("/"))] = y
     added = 0
     oldest = (NOW - timedelta(days=INC_FRESH_DAYS)).strftime("%Y-%m-%d")
     for c, it in cand:
@@ -1423,9 +1449,14 @@ def incitement(fresh):
         if key in seen:
             continue
         x = _inc_classify(it, c)
-        x["story"] = _inc_story(x, [y for (cc, _), y in seen.items() if cc == c])
+        x["via"] = it.get("via", "")
         seen[key] = x
         added += 1
+    # Group stories afresh each run, oldest first, so the first article of an event gives the story its id.
+    by_c = {}
+    for (c, _), x in sorted(seen.items(), key=lambda kv: (kv[1]["date"], kv[1]["tier"])):
+        x["story"] = _inc_story(x, by_c.setdefault(c, []))
+        by_c[c].append(x)
     keep = (NOW - timedelta(days=INC_KEEP_DAYS)).strftime("%Y-%m-%d")
     out = {name: [] for name in COUNTRIES}
     for (c, _), x in seen.items():
