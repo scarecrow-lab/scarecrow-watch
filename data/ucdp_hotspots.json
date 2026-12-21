@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-20T01:57:04+00:00",
-  "window_from": "2025-12-20",
+  "generated": "2026-12-21T01:23:54+00:00",
+  "window_from": "2025-12-21",
   "source": "UCDP Georeferenced Event Dataset (Candidate)",
   "note": "Recorded deaths by place over the last 12 months. Past events, not a forecast.",
   "countries": {
     "Myanmar": {
-      "deaths": 1537,
-      "events": 443,
+      "deaths": 1536,
+      "events": 442,
       "by_type": {
-        "state_based": 1423,
+        "state_based": 1422,
         "non_state": 5,
         "one_sided": 109
       },
@@ -25,7 +25,7 @@
         },
         {
           "area": "Magway",
-          "deaths": 205,
+          "deaths": 204,
           "share": 0.133
         },
         {
@@ -121,7 +121,7 @@
         {
           "lat": 21.75,
           "lon": 94.75,
-          "deaths": 41,
+          "deaths": 40,
           "x": 80.1,
           "y": 166.1
         },

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T01:57:04+00:00",
+  "generated": "2026-12-21T01:23:54+00:00",
   "started": "2026-12-19",
   "window_days": 28,
   "note": "Reports ABOUT hate speech, incitement and dehumanisation in each country, from monitors, UN bodies, rights groups and news. We do not collect or show the posts themselves and never name accounts. Narrative, target and severity tags are assigned automatically from titles and may be wrong. Articles on the same story share a 'story' id. Reports about hate-speech laws used to arrest or charge people are kept apart (bucket 'enforcement') and not counted as incitement. No trend claims before 8 weeks of data. This layer never changes risk scores.",
@@ -20,7 +20,8 @@
         "severity": 3,
         "tier": 3,
         "bucket": "report",
-        "story": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dFRnl3ZFAteU9uWVZQbUsyMk1XR2NybFkxVmpFSXdRS2RuYWttZGhiTUFod2E0UHlfTnZlR3c0RTFidWlYTTgxNTJaRUZPQXRDWEN3aWc4OFBwNkk2SzhtQVNnSGFFWlAyb2ZQNlowaVY5ZU0xVElNeGdGdk1heEQ4LVZmMklHRGhuVTlsUmwwNmx0ZEpIT3dEaDZqR1ZGTTMtV0NabDY0bGEzdE1saUwtUEpaMU5mc0FF0gHAAUFVX3lxTE0wd0lybTVwOHhhMlRaVjdoUXh6dUZhenBpaDJ1d0ZGWFRiM1lSQllGYUJ3OXVDaE9LTjV0dHFaMDNVRzBwSVRTdGdFQ1NiT0RnSzU2NFhCMk5VMktrTzRXZlFtbHd6c2loQk0ta2FMUzhaUWJOZzN6b0g0RXZPSWpid1JFVlZUOXpQci0yX2d4cy02WWR4QW1XZ201SzNMb3R3LU1abzJKS180RGdxNi1oMFY0VmpnaXZGV3hJaHd4Mw?oc=5"
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaXpnNzBydkE5RlQ0TWdaMnBXVV9ZdUlFX0FReUZ2OWpKVG1pYUNUUVRIRFhTanR4b0JvUko2WmdwendRQ1VLOEQzNThOS2dGV1BzVUtIRGQ3WVA3aVZZSk5Bd3RFYlhJSms2Ml93QUk4RUVmN0hpc3Z3NzcybkxQcTd4NVZLVGlSWE1xckpMNXRHbW9iNm11TmZEQTJlY2hrV1pWaFRNSlFSWExicFJOUHJDWDJqeWFVRHFnUEpHaVM3aUM1?oc=5"
       },
       {
         "country": "Myanmar",
@@ -35,6 +36,7 @@
         "severity": 1,
         "tier": 2,
         "bucket": "report",
+        "via": "",
         "story": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaXpnNzBydkE5RlQ0TWdaMnBXVV9ZdUlFX0FReUZ2OWpKVG1pYUNUUVRIRFhTanR4b0JvUko2WmdwendRQ1VLOEQzNThOS2dGV1BzVUtIRGQ3WVA3aVZZSk5Bd3RFYlhJSms2Ml93QUk4RUVmN0hpc3Z3NzcybkxQcTd4NVZLVGlSWE1xckpMNXRHbW9iNm11TmZEQTJlY2hrV1pWaFRNSlFSWExicFJOUHJDWDJqeWFVRHFnUEpHaVM3aUM1?oc=5"
       },
       {
@@ -44,13 +46,16 @@
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MSHVJWUJzcF9QcGdGYWFER2Y3RXZuSkFrTUV6OU9LSDJjU3lCX2ZTSU03ODU2d21YU21xNTk2WW9EOXdvcm9iMkI2R1ZzV0ZfU0dIWDJIalZmQ2FWSlE?oc=5",
         "source": "ผู้จัดการออนไลน์",
         "narratives": [
-          "general"
+          "violence"
         ],
-        "targets": [],
-        "severity": 1,
+        "targets": [
+          "rohingya"
+        ],
+        "severity": 3,
         "tier": 2,
         "bucket": "report",
-        "story": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MSHVJWUJzcF9QcGdGYWFER2Y3RXZuSkFrTUV6OU9LSDJjU3lCX2ZTSU03ODU2d21YU21xNTk2WW9EOXdvcm9iMkI2R1ZzV0ZfU0dIWDJIalZmQ2FWSlE?oc=5"
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaXpnNzBydkE5RlQ0TWdaMnBXVV9ZdUlFX0FReUZ2OWpKVG1pYUNUUVRIRFhTanR4b0JvUko2WmdwendRQ1VLOEQzNThOS2dGV1BzVUtIRGQ3WVA3aVZZSk5Bd3RFYlhJSms2Ml93QUk4RUVmN0hpc3Z3NzcybkxQcTd4NVZLVGlSWE1xckpMNXRHbW9iNm11TmZEQTJlY2hrV1pWaFRNSlFSWExicFJOUHJDWDJqeWFVRHFnUEpHaVM3aUM1?oc=5"
       }
     ],
     "Philippines": [
@@ -67,6 +72,7 @@
         "severity": 1,
         "tier": 3,
         "bucket": "report",
+        "via": "",
         "story": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbUZsS09PM3V1V3lTNElJZks5Y0h1RnF6dV9ldUFoUVVUUFl0MzBvamVfSE13Q1Itbnh4TlhmdUhrd1NqYjIxenlVMmxWOVl5UDdrSVhqLXc3eEtHcy10b3dxV2NRZEVlOGlBdE1GVVowNzFOTE82Y3lEalBzWXpCRWdoQ2xuUHVSX0JXVUdMdDh4YzVjTTlPVHlENElSV1JhT0NfbV9acmNZU0Ntb09abncwRmgwZFJYRFNGT2Z4NW1ubW1m?oc=5"
       },
       {
@@ -84,7 +90,8 @@
         "severity": 1,
         "tier": 3,
         "bucket": "report",
-        "story": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ0JwRjZ3ZnhTVWVkbHR4d1BuQmZOX2dneUFadEItTnhqOXV2QVFTQXFaN2NlTFFpdFN6UW5MMUF2S29zbDg1OVZib0Z0cTNFZjZoY2VzQlZTMVptU0x0U0pCZHEwbFFSdUI2RnUxeVlQd0FrQkVOZ0drQXE3WnVnd28zQUZXVVR6SVpXeEJfR0dFZmRBbFZvMG9mWEFIZWFFdlRMdHkxVDdtYVM0T3huSFJuSWhDaHlMV015Rk9JNTItQnJLSk1jaVVtNlA4UURaMWR4dDJiQmtfaHAwNk44?oc=5"
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbUZsS09PM3V1V3lTNElJZks5Y0h1RnF6dV9ldUFoUVVUUFl0MzBvamVfSE13Q1Itbnh4TlhmdUhrd1NqYjIxenlVMmxWOVl5UDdrSVhqLXc3eEtHcy10b3dxV2NRZEVlOGlBdE1GVVowNzFOTE82Y3lEalBzWXpCRWdoQ2xuUHVSX0JXVUdMdDh4YzVjTTlPVHlENElSV1JhT0NfbV9acmNZU0Ntb09abncwRmgwZFJYRFNGT2Z4NW1ubW1m?oc=5"
       },
       {
         "country": "Philippines",
@@ -93,15 +100,17 @@
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGRLaFlMbmktQWwzLXlkTzJyLVlJRFRwRzhnWlAzdmZpb1dIQUJQSExiZXBTRFVjVnNIVzdsUzh3Z2hhNzhnVll2a3pkRmc3MURoSmFnUFl1ZDRIRW1mY2d2OUgxQjNweDdKdHJSdVRHUndadmhNbThyNzl6VURRLUtqV0NpMlRwMUc3NWUwbEs?oc=5",
         "source": "NewsLine Philippines",
         "narratives": [
+          "violence",
           "redtag"
         ],
         "targets": [
           "critics"
         ],
-        "severity": 1,
+        "severity": 3,
         "tier": 3,
         "bucket": "report",
-        "story": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGRLaFlMbmktQWwzLXlkTzJyLVlJRFRwRzhnWlAzdmZpb1dIQUJQSExiZXBTRFVjVnNIVzdsUzh3Z2hhNzhnVll2a3pkRmc3MURoSmFnUFl1ZDRIRW1mY2d2OUgxQjNweDdKdHJSdVRHUndadmhNbThyNzl6VURRLUtqV0NpMlRwMUc3NWUwbEs?oc=5"
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVTNYb3JTQU13am9ydUg4R0lHeWtOM0pTcFN4VHczNUxYeVVxblo4ZTVtZTNteTNIWU5RaXJrM0NiTEdWMHFuNmJiYVE4MU9SVWN3RG91bDZSblFXV2JnVXhidXNzLVplSlVLM1FrS00xZUpOOEp2a1ExZFh6WDdoX3Znek5vX2JTZ2VJOVZSTWNzQ25pelBQdDRJSDZuNTQ3dzM1a3RhTmRxMjjSAbABQVVfeXFMUERVQUY2eXYxMlZBNHpzSG9QczRPNktybUcyMTJyekg3RW5xcWF4MUJOWG9LMm45alFLY1J0eGVMVFcyOV9xdUdEQXo0Z0dYTU5fc2d1RmZSMWc1QlBzM2x0TENRckdmcDdFeVVjLVVWMEkzMUFDR0t3RmtYWHFXb1dES2ZSc3VWWUV6WFFBSmMwWUowLXdUSmZsbW1KSWh5S2c1UU1tUDJZX3NNcmprWHA?oc=5"
       },
       {
         "country": "Philippines",
@@ -118,6 +127,7 @@
         "severity": 1,
         "tier": 3,
         "bucket": "report",
+        "via": "",
         "story": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVTNYb3JTQU13am9ydUg4R0lHeWtOM0pTcFN4VHczNUxYeVVxblo4ZTVtZTNteTNIWU5RaXJrM0NiTEdWMHFuNmJiYVE4MU9SVWN3RG91bDZSblFXV2JnVXhidXNzLVplSlVLM1FrS00xZUpOOEp2a1ExZFh6WDdoX3Znek5vX2JTZ2VJOVZSTWNzQ25pelBQdDRJSDZuNTQ3dzM1a3RhTmRxMjjSAbABQVVfeXFMUERVQUY2eXYxMlZBNHpzSG9QczRPNktybUcyMTJyekg3RW5xcWF4MUJOWG9LMm45alFLY1J0eGVMVFcyOV9xdUdEQXo0Z0dYTU5fc2d1RmZSMWc1QlBzM2x0TENRckdmcDdFeVVjLVVWMEkzMUFDR0t3RmtYWHFXb1dES2ZSc3VWWUV6WFFBSmMwWUowLXdUSmZsbW1KSWh5S2c1UU1tUDJZX3NNcmprWHA?oc=5"
       }
     ],
@@ -126,9 +136,9 @@
     "Indonesia": [
       {
         "country": "Indonesia",
-        "date": "2026-12-19",
-        "title": "Polresta Barelang Tegaskan Komitmen Menindak Ujaran Kebencian di Media Sosial",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1NDTEx0RmVaa2JoY2NmaGFuWWJHV0F2Q1hEdDVqaTZwSUJkZkNOY3VidFZidTJ6UC1mMTRQQ3RiZnNYMFByNEpHdmE2c0dmRE1sVGx1Vm1ZOUFBQXpoZVZBM1R0N3QzVlhZLXZuUkxIdER0YXVtN21uaEdCVkRMQ1VqODc4V2xQYkt0ejZ6YkpQMjkxdUtpb0x3TUNiZGtKM1NUQTVjSk1QVGU5OTRKckNmMGlqQUFUR0E?oc=5",
+        "date": "2026-12-20",
+        "title": "Bareskrim Polri Lakukan Penyelidikan/Penyidikan Terkait Kasus Ujaran Kebencian yang Dilakukan oleh EM",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcnJyYXFIQkp1WFRhT2lOaElESy1lYVpOalRQenpKNXFBTWRCdEpBYTRRU3I4aUIwTy1yMEUwQktQR0VTNkEtRF9fMkM2bkxLbHRUUmNhblpYWHpRV3dtcHg3UTlZNDNDd1lFeXp4RllWWG9HQm9pendNNjF3ank1Y2F4Tm94Q1hnQzFlX2ZESXFtZFhfZ3ZmN2JNSmFyU093N3dvd2R4NlNfNkw3NklWY1RwRDFBSWtDazY0eTk3TnJnM0NkaTFSYVhva3NUelZNMTQ4S0FFbmVWQQ?oc=5",
         "source": "Tribratanews",
         "narratives": [
           "general"
@@ -137,14 +147,15 @@
         "severity": 1,
         "tier": 3,
         "bucket": "report",
-        "story": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1NDTEx0RmVaa2JoY2NmaGFuWWJHV0F2Q1hEdDVqaTZwSUJkZkNOY3VidFZidTJ6UC1mMTRQQ3RiZnNYMFByNEpHdmE2c0dmRE1sVGx1Vm1ZOUFBQXpoZVZBM1R0N3QzVlhZLXZuUkxIdER0YXVtN21uaEdCVkRMQ1VqODc4V2xQYkt0ejZ6YkpQMjkxdUtpb0x3TUNiZGtKM1NUQTVjSk1QVGU5OTRKckNmMGlqQUFUR0E?oc=5"
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcnJyYXFIQkp1WFRhT2lOaElESy1lYVpOalRQenpKNXFBTWRCdEpBYTRRU3I4aUIwTy1yMEUwQktQR0VTNkEtRF9fMkM2bkxLbHRUUmNhblpYWHpRV3dtcHg3UTlZNDNDd1lFeXp4RllWWG9HQm9pendNNjF3ank1Y2F4Tm94Q1hnQzFlX2ZESXFtZFhfZ3ZmN2JNSmFyU093N3dvd2R4NlNfNkw3NklWY1RwRDFBSWtDazY0eTk3TnJnM0NkaTFSYVhva3NUelZNMTQ4S0FFbmVWQQ?oc=5"
       },
       {
         "country": "Indonesia",
-        "date": "2026-12-19",
-        "title": "Jennie (BlackPink) menjadi sasaran ujaran kebencian.",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uX3Rrb1lwV01oaFlzc1hwdE1fSW1zRnFlYm83enZzbTRMbU1JWnFUb0ZGaUVmYTFFNV94emk0bzZXRmdKUXdpaERaOENZVnZ4aUJlTUdpWmVkXzBIdDV0MmxrWTc?oc=5",
-        "source": "Vietnam.vn",
+        "date": "2026-12-20",
+        "title": "Direktorat Siber Bareskrim Polri Tangkap Pelaku Penyebaran Ujaran Kebencian Lukas Enembe",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUG94VWcyd1laUE5nQTFCRENqMHJubzE3cGVEQWc3ZTRHVFVtQlhQa0pkY1dNV0FSQ0RhZllWNlJjd0E2ZUZBZEhEZFFzUXJvOGFEM1h6NzZZeWl0ZmYyazVWS3hONnZCcXJHb3FleGdVeEw4a2x3OTBDbDh0Zm1RQ2ZyTTFuakNvejhnSTN0d1BFemVjVVc3OHAwd2JMTl9hQWxCNGRZT3RXQWZnaks4NC1tTHZYS29TWlNVeVIyWGc1Tmhib0pFNw?oc=5",
+        "source": "Tribratanews",
         "narratives": [
           "general"
         ],
@@ -152,14 +163,15 @@
         "severity": 1,
         "tier": 3,
         "bucket": "report",
-        "story": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uX3Rrb1lwV01oaFlzc1hwdE1fSW1zRnFlYm83enZzbTRMbU1JWnFUb0ZGaUVmYTFFNV94emk0bzZXRmdKUXdpaERaOENZVnZ4aUJlTUdpWmVkXzBIdDV0MmxrWTc?oc=5"
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcnJyYXFIQkp1WFRhT2lOaElESy1lYVpOalRQenpKNXFBTWRCdEpBYTRRU3I4aUIwTy1yMEUwQktQR0VTNkEtRF9fMkM2bkxLbHRUUmNhblpYWHpRV3dtcHg3UTlZNDNDd1lFeXp4RllWWG9HQm9pendNNjF3ank1Y2F4Tm94Q1hnQzFlX2ZESXFtZFhfZ3ZmN2JNSmFyU093N3dvd2R4NlNfNkw3NklWY1RwRDFBSWtDazY0eTk3TnJnM0NkaTFSYVhva3NUelZNMTQ4S0FFbmVWQQ?oc=5"
       },
       {
         "country": "Indonesia",
-        "date": "2026-12-19",
-        "title": "Melawan Hoaks dan Ujaran Kebencian sebagai Wujud Nyata Bela Negara Generasi Z di Dunia Maya",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdzAwNF9iTW9OeXlYb0xSOFlzZExPN1lpTW5wSXFfd2k5VExxb2VIWVFHa0ZuU0c4U1M3c2JMTDRHUzc5d05FYWFTZktxcV9Vdmt2dzhZVDVTYS12TEJkQW5BRTNkcmVPSmhhWnY1dWE0Qkx4XzNRS0w0aTMyYlY5dkhNNWVXWU1HeXQxYzZrWEV6Q05ldGY3R2JCNnZMcEZLZlFUZS1GNERjRnBud3BSQ3VPMWJGWUhpTXdKSTcwSjVPcWQzZm1fRjJrWkpDelNwQ3RRR3hZSUQ4TktxbWJFZHhMQ01kRDJmZk1LVUJFV3dsTWs?oc=5",
-        "source": "Portal Pekalongan",
+        "date": "2026-12-20",
+        "title": "Polda Sumsel Berhasil Amankan Pelaku Penyebar Ujaran Kebencian dan Hasutan di Medsos",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZkdxV2ZSNDJlV1F0M2ZPU1U1LXczMnpOYXFUUFpHMjhaSWRFcElyX0Q4c2pMUEpYb2EtMURxRXFIRzg2TlBodlNRbTN5LWJfLTk3LVd5eTQtbGFHQU0yOHEzY0p3TWdPdHpZSDVhNGJQeWNKQ1BSZGhPX1kzSVpPMXpJVmtiVE8yY3E0NFd3WFhpZzBnT094OFY4SjlUcl82TC1GVmVJRkxtdm44OFVHSEhTODl6RzQ5WEw4N0trRTRnNmM?oc=5",
+        "source": "Tribratanews",
         "narratives": [
           "general"
         ],
@@ -167,31 +179,15 @@
         "severity": 1,
         "tier": 3,
         "bucket": "report",
-        "story": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdzAwNF9iTW9OeXlYb0xSOFlzZExPN1lpTW5wSXFfd2k5VExxb2VIWVFHa0ZuU0c4U1M3c2JMTDRHUzc5d05FYWFTZktxcV9Vdmt2dzhZVDVTYS12TEJkQW5BRTNkcmVPSmhhWnY1dWE0Qkx4XzNRS0w0aTMyYlY5dkhNNWVXWU1HeXQxYzZrWEV6Q05ldGY3R2JCNnZMcEZLZlFUZS1GNERjRnBud3BSQ3VPMWJGWUhpTXdKSTcwSjVPcWQzZm1fRjJrWkpDelNwQ3RRR3hZSUQ4TktxbWJFZHhMQ01kRDJmZk1LVUJFV3dsTWs?oc=5"
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZkdxV2ZSNDJlV1F0M2ZPU1U1LXczMnpOYXFUUFpHMjhaSWRFcElyX0Q4c2pMUEpYb2EtMURxRXFIRzg2TlBodlNRbTN5LWJfLTk3LVd5eTQtbGFHQU0yOHEzY0p3TWdPdHpZSDVhNGJQeWNKQ1BSZGhPX1kzSVpPMXpJVmtiVE8yY3E0NFd3WFhpZzBnT094OFY4SjlUcl82TC1GVmVJRkxtdm44OFVHSEhTODl6RzQ5WEw4N0trRTRnNmM?oc=5"
       },
       {
         "country": "Indonesia",
-        "date": "2026-12-19",
-        "title": "Hoaks Picu Gejolak hingga Papua, LDII Ingatkan Bahaya Ujaran Kebencian",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2VPQTJSWUdMRjBHd3hfMTlfVFZaTFcxaG9NcktRM0NWTDFsZFZTdlpVQnJYVFVDUjZOVzBMWF9NTlZWTGtsUk1SQ3VBZm5NRVg1Z1g4R2RXbWNxOV9ubEhfMUFzcTJfMnpiZWFBM0YyZUozZXVHMDR5S0wwald2TzI4bGxFcGZkVFUzdGpsWGI0V05PZ2lzMnJOTzd1U0hzekFDblFJOA?oc=5",
-        "source": "RRI.co.id",
-        "narratives": [
-          "general"
-        ],
-        "targets": [
-          "ethnic"
-        ],
-        "severity": 1,
-        "tier": 3,
-        "bucket": "report",
-        "story": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2VPQTJSWUdMRjBHd3hfMTlfVFZaTFcxaG9NcktRM0NWTDFsZFZTdlpVQnJYVFVDUjZOVzBMWF9NTlZWTGtsUk1SQ3VBZm5NRVg1Z1g4R2RXbWNxOV9ubEhfMUFzcTJfMnpiZWFBM0YyZUozZXVHMDR5S0wwald2TzI4bGxFcGZkVFUzdGpsWGI0V05PZ2lzMnJOTzd1U0hzekFDblFJOA?oc=5"
-      },
-      {
-        "country": "Indonesia",
-        "date": "2026-12-18",
-        "title": "Bahas Ujaran Kebencian – Hoax, Reri Pambudi Tegaskan Ini",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ0hMekdVVWo3OUkzU0lJaC1SdmprS1VFZzBzQ1dBMnp4SjJCSEg4SXRZcGRLRmY0c0k3UnlDc2NfbVhCYXF1V1paQ3U1UTNhY3VacHVmMVNxRVVTaG55a0FtOUJ3RHM3R3dZbTA3UEdhWmdzT3dfNE1EQUJTaWZMMDdMMHc?oc=5",
-        "source": "sumatera post",
+        "date": "2026-12-20",
+        "title": "Bareskrim Tangkap APH Terkait Ujaran Kebencian",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOTZXTmYzQ2pJQjRzMGhRWGJtMExzYmdiUnFSRmdGMFdFdDRxcXIzZDAzU0JaaDNLa19SZjVibGdUSTZ0ZVlHUXY0eXZNX3I0NDlTZ1lqdFRfT3dSUHRiaG9kYnFwZ1V6aG9tUG5wZFNjTmExWlNtQVFQQmxLOUVsVXlHc3JOZFNMc0lSaDNiVXo?oc=5",
+        "source": "Tribratanews",
         "narratives": [
           "general"
         ],
@@ -199,7 +195,56 @@
         "severity": 1,
         "tier": 3,
         "bucket": "report",
-        "story": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ0hMekdVVWo3OUkzU0lJaC1SdmprS1VFZzBzQ1dBMnp4SjJCSEg4SXRZcGRLRmY0c0k3UnlDc2NfbVhCYXF1V1paQ3U1UTNhY3VacHVmMVNxRVVTaG55a0FtOUJ3RHM3R3dZbTA3UEdhWmdzT3dfNE1EQUJTaWZMMDdMMHc?oc=5"
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcnJyYXFIQkp1WFRhT2lOaElESy1lYVpOalRQenpKNXFBTWRCdEpBYTRRU3I4aUIwTy1yMEUwQktQR0VTNkEtRF9fMkM2bkxLbHRUUmNhblpYWHpRV3dtcHg3UTlZNDNDd1lFeXp4RllWWG9HQm9pendNNjF3ank1Y2F4Tm94Q1hnQzFlX2ZESXFtZFhfZ3ZmN2JNSmFyU093N3dvd2R4NlNfNkw3NklWY1RwRDFBSWtDazY0eTk3TnJnM0NkaTFSYVhva3NUelZNMTQ4S0FFbmVWQQ?oc=5"
+      },
+      {
+        "country": "Indonesia",
+        "date": "2026-12-20",
+        "title": "Polda Jabar Selidiki Dugaan Ujaran Kebencian Masyarakat Sunda",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUhBaHkzbjNHaVZNbHdFUkZ5azFWelo1MlhnWkhmT3plVlVwbVJNTTJRWXppd2dfVDJYSlpYc1ZLS2ZwdkpkZlZHN3drVW12U1RjUHR2Xy1VeTdlSGRoSXpGSHVfR0l5d3JLZ1BYSlJlSzJ6RlpZQ2F0MHpjTzZ2Z1pBZWhJVUdIWlBaYV95S0FybHRocHRObGdqLXNmS1JTSnhCMA?oc=5",
+        "source": "Tribratanews",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTnpnZVMyazlWWGY3aThZdXVkM25PeUoycmdNanFITDBINkFGN05RZjBxamhiX0R6SVJSSTVxdlZxdmpKZ3lteUExbWd1ai1vUXlPel94SWhWdFFNZ1QwNzlxeW5HZFdzRXFKeGoyb1ZlNnY4MWIyajVQM1JreG82RkFTYXVlSFJiUGhHazM0TlFGSjFNTFM5NXpNSmxWRS1wa1BDM0F1UkgxQmJ0NWVSbWZ3?oc=5"
+      },
+      {
+        "country": "Indonesia",
+        "date": "2026-12-20",
+        "title": "Tim Cyber Patroli Polda NTT Cegah Penyebaran HOAX dan Ujaran Kebencian dalam Rangka Pemilu 2024",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT2FHME9ZV2RVOHRHd2RsUWQxdXdHMEwyYU5YYXhPQU9pYUxRRXJJZENIVVVkU2JINVZLZ1Bka1NOSF8yZmxJQTF0dFp3V0pZUlhXakFZOWhVbXJpblRUN2VwTFlTUE9LNTlKX0p5Q1dXa3ZxMVh1ek5LSHBJWWNoX0tQbUNhWEdicXhSdU1QRzFVNXR2Zjk3d3hETXY1ZTR1d3AtMTVYalVhdWpFcTF3ZkM4NnVtbmFOMkJtcW5BbUZsRmtETWJVcjdfRlhpX05yTEE?oc=5",
+        "source": "Tribratanews",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT2FHME9ZV2RVOHRHd2RsUWQxdXdHMEwyYU5YYXhPQU9pYUxRRXJJZENIVVVkU2JINVZLZ1Bka1NOSF8yZmxJQTF0dFp3V0pZUlhXakFZOWhVbXJpblRUN2VwTFlTUE9LNTlKX0p5Q1dXa3ZxMVh1ek5LSHBJWWNoX0tQbUNhWEdicXhSdU1QRzFVNXR2Zjk3d3hETXY1ZTR1d3AtMTVYalVhdWpFcTF3ZkM4NnVtbmFOMkJtcW5BbUZsRmtETWJVcjdfRlhpX05yTEE?oc=5"
+      },
+      {
+        "country": "Indonesia",
+        "date": "2026-12-19",
+        "title": "Bawaslu: DKI Jakarta Paling Rawan Hoaks dan Ujaran Kebencian",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ0t6NDE5ajZIMUpkTm5xT0pWZTFMdWJ5LUY3TFJTX3RiXzVTb09lcnVhWGJGS3hRemZIWGxMM3ZWUGl3XzJrR3l4MWdTdDZqeUwwNXNDVnZGUk5yRkRNbjZXVVVIYmJucERtS0VPU1JqM2pzS09TZ2x5d01MZW9GRG1yYnpsb0YwSmdGU05YeWNuc1o5MzltQVJHU0drMUppanc?oc=5",
+        "source": "Tribratanews",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ0t6NDE5ajZIMUpkTm5xT0pWZTFMdWJ5LUY3TFJTX3RiXzVTb09lcnVhWGJGS3hRemZIWGxMM3ZWUGl3XzJrR3l4MWdTdDZqeUwwNXNDVnZGUk5yRkRNbjZXVVVIYmJucERtS0VPU1JqM2pzS09TZ2x5d01MZW9GRG1yYnpsb0YwSmdGU05YeWNuc1o5MzltQVJHU0drMUppanc?oc=5"
       },
       {
         "country": "Indonesia",
@@ -214,37 +259,8 @@
         "severity": 1,
         "tier": 3,
         "bucket": "enforcement",
+        "via": "",
         "story": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTnpnZVMyazlWWGY3aThZdXVkM25PeUoycmdNanFITDBINkFGN05RZjBxamhiX0R6SVJSSTVxdlZxdmpKZ3lteUExbWd1ai1vUXlPel94SWhWdFFNZ1QwNzlxeW5HZFdzRXFKeGoyb1ZlNnY4MWIyajVQM1JreG82RkFTYXVlSFJiUGhHazM0TlFGSjFNTFM5NXpNSmxWRS1wa1BDM0F1UkgxQmJ0NWVSbWZ3?oc=5"
-      },
-      {
-        "country": "Indonesia",
-        "date": "2026-12-17",
-        "title": "Polri Pantau Konten Ujaran Kebencian di Grup WhatsApp",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVmhiVnlSeHBxT0hPMUdONnhRY2dWZFhLQzhYUmdrT3lqUzBNRkV2bWZLdF9jbmVmTTJjcmJabUlhanRDR0JuX0dOQXhPOUJ6MndOVmNTWldYSmRxNC1YWXAzTXd2elQ2cTRvZi1WUjkwODN1Ti1iWjZnZVVuUWxzaHdZbmUxbENNaXJkSjNGVjd3U0tXQ3FaRmNDTldBcVgwVDdLS3VETlZJNWNV?oc=5",
-        "source": "Tribratanews",
-        "narratives": [
-          "general"
-        ],
-        "targets": [],
-        "severity": 1,
-        "tier": 3,
-        "bucket": "report",
-        "story": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVmhiVnlSeHBxT0hPMUdONnhRY2dWZFhLQzhYUmdrT3lqUzBNRkV2bWZLdF9jbmVmTTJjcmJabUlhanRDR0JuX0dOQXhPOUJ6MndOVmNTWldYSmRxNC1YWXAzTXd2elQ2cTRvZi1WUjkwODN1Ti1iWjZnZVVuUWxzaHdZbmUxbENNaXJkSjNGVjd3U0tXQ3FaRmNDTldBcVgwVDdLS3VETlZJNWNV?oc=5"
-      },
-      {
-        "country": "Indonesia",
-        "date": "2026-12-15",
-        "title": "Ketika Komentar Menjadi Bukti Hukum: Linguistik Forensik dan Ujaran Kebencian di Media Sosial",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVUtJX09ZaUlTNUxBSGRzZ1JIdk1EYVJIUkU5cjR3N2VDUFk3RGEweUI2R291SURPXzdSMmV0SXR0VU55bzBPMUFxR2ZCcmItc3drTVRXRDR6azlBejUydHduSjJBNDF6Z3Jtbkh1b3BMam93T0JwNkhLY2p2X01wSHZfSEZRQUx1bG1fRERLQVZfTWtyMEJ6UkQ2RUF0Y2FnSzYySUlkUHdHcDFoQjNUM3Q4d3JPXzRrSW1qTmJwM2ZYc3VxdV9F?oc=5",
-        "source": "berjayanews",
-        "narratives": [
-          "general"
-        ],
-        "targets": [],
-        "severity": 1,
-        "tier": 3,
-        "bucket": "report",
-        "story": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVUtJX09ZaUlTNUxBSGRzZ1JIdk1EYVJIUkU5cjR3N2VDUFk3RGEweUI2R291SURPXzdSMmV0SXR0VU55bzBPMUFxR2ZCcmItc3drTVRXRDR6azlBejUydHduSjJBNDF6Z3Jtbkh1b3BMam93T0JwNkhLY2p2X01wSHZfSEZRQUx1bG1fRERLQVZfTWtyMEJ6UkQ2RUF0Y2FnSzYySUlkUHdHcDFoQjNUM3Q4d3JPXzRrSW1qTmJwM2ZYc3VxdV9F?oc=5"
       }
     ],
     "Laos": [],
@@ -263,52 +279,8 @@
         "severity": 1,
         "tier": 3,
         "bucket": "report",
+        "via": "",
         "story": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb3ZzZFJjWGFDWVB5eTZCOEZpZ08zUEtuRmJ1RDVpdXVhOTJ2R21XRW9BcHprbWJ0TGNnV0psS25VaVRrSXBHRkJlaGNLZUFTQk9KdEQtV3ZvM2pfOFRUVHY2TkltMEJQQ3g5bm9ra3Y2NEZ4NFp0LXhRVmlVOTk1UGZxdVVPOXRYZXR5UzEtZnQzd0c5U0t5LThtTzlkeldCNi1YbW5TOVZnbVpKMzBKV1V0bm91YlcwUUNtS0IyZ3c?oc=5"
-      },
-      {
-        "country": "Malaysia",
-        "date": "2026-12-14",
-        "title": "Rakyat menilai pada merit bukan melalui sentimen perkauman",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQUJOak5HVVRhaFJmU0RzYVRfakxiQ280QzNXQ01kaVJ5Q0FGd0RHYUJSbktuOU9BbFo0c19fVkFlckxacjVNNzJvaVZWUHBpb2hPeElWVnBZZUE3LTJiTnJmWmtYbUJGWmpsNDQtTXRxRDdQRmJUVjhDTjR6RjBKT0JTb29zYm5kQk9MV1c3X1Z6ODQ4Szh0OHI3UXV0ZUo4cVFXcDZRNlNYTUdqRGVsT1ZGMElBU3BDU3N4bjhpdEwtMjlMQ0RBM3l3?oc=5",
-        "source": "Sinar Harian",
-        "narratives": [
-          "general"
-        ],
-        "targets": [],
-        "severity": 1,
-        "tier": 3,
-        "bucket": "report",
-        "story": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQUJOak5HVVRhaFJmU0RzYVRfakxiQ280QzNXQ01kaVJ5Q0FGd0RHYUJSbktuOU9BbFo0c19fVkFlckxacjVNNzJvaVZWUHBpb2hPeElWVnBZZUE3LTJiTnJmWmtYbUJGWmpsNDQtTXRxRDdQRmJUVjhDTjR6RjBKT0JTb29zYm5kQk9MV1c3X1Z6ODQ4Szh0OHI3UXV0ZUo4cVFXcDZRNlNYTUdqRGVsT1ZGMElBU3BDU3N4bjhpdEwtMjlMQ0RBM3l3?oc=5"
-      },
-      {
-        "country": "Malaysia",
-        "date": "2026-12-14",
-        "title": "Sifat perkauman sempit lemahkan hubungan kaum, Melayu - PM",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYkFaYUpMSXlOeTFneHhTRmhraGxIcldDTHV3NndjYmdvb3VUZzN1Tkx3SWs0VFI3QkpicnZ5aE8tWjU1S0FkM2tjOHJSX1hha0xFdjQ3bXE0M2d0RnN0TE5mcmtNT3hxazRhLVNHb2UwQlMzTU0xeWVYeDNZV051Q3NtYTFaX09tMXFoRjJTZXhmUVdJeFk2OUZuY2diOGFndnJyTTVVYzRQLU1mT2hwRENwMVkydFRaV3pYQdIBrwFBVV95cUxQSlNoeVZiUXFqb0h1ZEFEUHJhM3Mwdm5vWm9McDVGTkNJTV9HbFllVGN3TXcxMmp3cHZUNFZmN3F5MGs1MS1hV2E3cGE0Ri1WT1ZiQ1o0TktRc1VLV18xX05sSUNmYk5XX2luMDZEaEdHbEZSaUJHc0ZwWnpXT2pueVJqV3A1ODdzWjBXS3MteUJSV0NldlhiM2FEV1JBMFpPQ0pBQzBzX2JxMjJYUWxj?oc=5",
-        "source": "Harian Metro",
-        "narratives": [
-          "general"
-        ],
-        "targets": [],
-        "severity": 1,
-        "tier": 3,
-        "bucket": "report",
-        "story": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYkFaYUpMSXlOeTFneHhTRmhraGxIcldDTHV3NndjYmdvb3VUZzN1Tkx3SWs0VFI3QkpicnZ5aE8tWjU1S0FkM2tjOHJSX1hha0xFdjQ3bXE0M2d0RnN0TE5mcmtNT3hxazRhLVNHb2UwQlMzTU0xeWVYeDNZV051Q3NtYTFaX09tMXFoRjJTZXhmUVdJeFk2OUZuY2diOGFndnJyTTVVYzRQLU1mT2hwRENwMVkydFRaV3pYQdIBrwFBVV95cUxQSlNoeVZiUXFqb0h1ZEFEUHJhM3Mwdm5vWm9McDVGTkNJTV9HbFllVGN3TXcxMmp3cHZUNFZmN3F5MGs1MS1hV2E3cGE0Ri1WT1ZiQ1o0TktRc1VLV18xX05sSUNmYk5XX2luMDZEaEdHbEZSaUJHc0ZwWnpXT2pueVJqV3A1ODdzWjBXS3MteUJSV0NldlhiM2FEV1JBMFpPQ0pBQzBzX2JxMjJYUWxj?oc=5"
-      },
-      {
-        "country": "Malaysia",
-        "date": "2026-12-14",
-        "title": "Sifat perkauman sempit lemahkan hubungan kaum, Melayu - PM",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYkFaYUpMSXlOeTFneHhTRmhraGxIcldDTHV3NndjYmdvb3VUZzN1Tkx3SWs0VFI3QkpicnZ5aE8tWjU1S0FkM2tjOHJSX1hha0xFdjQ3bXE0M2d0RnN0TE5mcmtNT3hxazRhLVNHb2UwQlMzTU0xeWVYeDNZV051Q3NtYTFaX09tMXFoRjJTZXhmUVdJeFk2OUZuY2diOGFndnJyTTVVYzRQLU1mT2hwRENwMVkydFRaV3pYQQ?oc=5",
-        "source": "Harian Metro",
-        "narratives": [
-          "general"
-        ],
-        "targets": [],
-        "severity": 1,
-        "tier": 3,
-        "bucket": "report",
-        "story": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYkFaYUpMSXlOeTFneHhTRmhraGxIcldDTHV3NndjYmdvb3VUZzN1Tkx3SWs0VFI3QkpicnZ5aE8tWjU1S0FkM2tjOHJSX1hha0xFdjQ3bXE0M2d0RnN0TE5mcmtNT3hxazRhLVNHb2UwQlMzTU0xeWVYeDNZV051Q3NtYTFaX09tMXFoRjJTZXhmUVdJeFk2OUZuY2diOGFndnJyTTVVYzRQLU1mT2hwRENwMVkydFRaV3pYQdIBrwFBVV95cUxQSlNoeVZiUXFqb0h1ZEFEUHJhM3Mwdm5vWm9McDVGTkNJTV9HbFllVGN3TXcxMmp3cHZUNFZmN3F5MGs1MS1hV2E3cGE0Ri1WT1ZiQ1o0TktRc1VLV18xX05sSUNmYk5XX2luMDZEaEdHbEZSaUJHc0ZwWnpXT2pueVJqV3A1ODdzWjBXS3MteUJSV0NldlhiM2FEV1JBMFpPQ0pBQzBzX2JxMjJYUWxj?oc=5"
       }
     ],
     "Singapore": [],
