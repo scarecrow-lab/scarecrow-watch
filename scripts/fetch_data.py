@@ -1286,7 +1286,7 @@ LOCAL_SELF = {"Thailand": re.compile(r"ไทย|Thai", re.I), "Indonesia": re.c
 INC_NOISE = re.compile(r"penyuluhan|sosialisasi|kampanye|gerakan jempol|bijak bermedia|imbau|\bajak\b|webinar|seminar|workshop|training|grant proposal|"
                        r"algorithm|artificial intelligence|\bAI\b|sepak ?bola|football|soccer|Persebaya|Persib|PSSI|\bliga\b|"
                        r"Akta Hasutan|Sedition Act|red[- ]tagged (apartment|building|home|house|business|restaurant|structure)|inspection|storm|"
-                       r"how to|tips|explainer|opinion:|op-ed|column|\bbahas\b|membahas|tegaskan komitmen|komitmen menindak|melawan hoaks|bela negara|ingatkan bahaya|\bimbau\w*|BlackPink|Jennie|pantau konten|memantau konten|patroli siber|linguistik|forensik|"
+                       r"how to|tips|explainer|opinion:|op-ed|column|\bbahas\b|membahas|tegaskan komitmen|komitmen menindak|melawan hoaks|bela negara|ingatkan bahaya|\bimbau\w*|BlackPink|Jennie|pantau konten|memantau konten|patroli siber|cyber patroli|linguistik|forensik|"
                        r"perkauman sempit|menilai pada merit", re.I)
 HS_RE = re.compile(r"hate[- ]?speech|incit\w*|dehumani[sz]\w*|xenophob\w*|red[- ]tag\w*|anti-(rohingya|muslim|chinese|migrant|immigrant|refugee|foreigner)s?"
                    r"|hate campaign|hateful|racist|racism|genocidal rhetoric|real genocide|slur\w*"
@@ -1294,7 +1294,7 @@ HS_RE = re.compile(r"hate[- ]?speech|incit\w*|dehumani[sz]\w*|xenophob\w*|red[- 
 INC_AWAY = re.compile(r"\b(Israel\w*|Gaza|Palestin\w*|Yerusalem|Jerusalem|Netanyahu|Eisenkot|Ukrain\w*|Russia\w*|Sudan\w*|Europe\w*|America\w*|Australia\w*|India\b|Indian (court|govt|government|police|politician|MP|BJP)|Delhi|BJP|Pakistan\w*|Bangladesh court|Milwaukee|Monaco|Ilhan|Trump|K-?pop|celebrity)\b|เนทันยาฮู|อิสราเอล|ยูเครน|รัสเซีย", re.I)
 INC_ENFORCE = re.compile(r"\b(arrest\w*|charged|charges? (filed|against)|detain\w*|sentenc\w*|jail\w*|convict\w*|summon\w*|acquit\w*|remand\w*|indict\w*"
                          r"|police report|lodged a report|sued|lawsuit|ITE law|Section 233|sedition|l[eè]se[- ]?maj\w*)"
-                         r"|ditangkap|tersangka|dipenjara|didakwa|ditahan|จับกุม|แจ้งความ|ดำเนินคดี|ตั้งข้อหา|สั่งฟ้อง|พิพากษา", re.I)
+                         r"|ditangkap|\btangkap|menangkap|amankan|mengamankan|selidiki|penyelidikan|penyidikan|diperiksa|tersangka|dipenjara|didakwa|ditahan|จับกุม|แจ้งความ|ดำเนินคดี|ตั้งข้อหา|สั่งฟ้อง|พิพากษา", re.I)
 INC_NARR = [  # (key, pattern) — a report can carry several
     ("violence", r"call\w* for (violence|killing|genocide|death)|incit\w* (to )?(violence|genocide|killing|hatred and violence)|real genocide|genocidal|kill (them|all|the)|exterminat\w*|wipe out|hasutan kekerasan|threat\w* to kill|death threat\w*|ปลุกปั่นความรุนแรง|ยุยงให้ใช้ความรุนแรง|ความรุนแรงต่อ"),
     ("dehuman", r"dehumani[sz]\w*|vermin|cockroach\w*|subhuman|infest\w*|\bpests?\b"),
