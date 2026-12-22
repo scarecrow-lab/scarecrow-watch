@@ -2,7 +2,7 @@ name: Update data
 
 on:
   schedule:
-    - cron: "15 23 * * *"   # every day 06:15 Bangkok time
+    - cron: "41 20 * * *"   # 03:41 Bangkok; GitHub often starts scheduled runs ~3 hours late, so data is usually ready by ~06:40
   workflow_dispatch: {}     # "Run workflow" button for a manual update
 
 permissions:
@@ -41,5 +41,7 @@ jobs:
             echo "No changes"
           else
             git commit -m "Data update $(date -u +%Y-%m-%dT%H:%MZ)"
+            # someone may have pushed code while this run was working; the run only touches data/, so rebase cleanly
+            git pull --rebase origin main
             git push
           fi
