@@ -1,10 +1,26 @@
 {
-  "generated": "2026-12-21T02:03:26+00:00",
+  "generated": "2026-12-23T02:49:12+00:00",
   "started": "2026-12-19",
   "window_days": 28,
   "note": "Reports ABOUT hate speech, incitement and dehumanisation in each country, from monitors, UN bodies, rights groups and news. We do not collect or show the posts themselves and never name accounts. Narrative, target and severity tags are assigned automatically from titles and may be wrong. Articles on the same story share a 'story' id. Reports about hate-speech laws used to arrest or charge people are kept apart (bucket 'enforcement') and not counted as incitement. No trend claims before 8 weeks of data. This layer never changes risk scores.",
   "countries": {
     "Myanmar": [
+      {
+        "country": "Myanmar",
+        "date": "2026-12-21",
+        "title": "The ICJ’s The Gambia v Myanmar Ruling Erred in Not Finding Direct and Public Incitement to Genocide",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYlRqRVFLS3pyOThWc3NadmUwd0lGMjBCbkh0V0loSE1yWTIxdWlqSWlVWGVLaUJ2X3dOb3p6VE1HeTQxUUJHd0poLWFIYklkNmlLUnIxSEdxbkFVV1ZBN1F1RHl1a3p2NkN3YmJVbmhYWUY1dmlBMHNOdWVvS0Fhc09JWE43dEM3SUJ2OE1scGpTaHdmS2g1dnZlRTA3Vk5FMHM3ZHZvbUhtR2FFdHlYbTFmaTRmbmNrV1VJNDk0M1ZpZw?oc=5",
+        "source": "EJIL: Talk!",
+        "narratives": [
+          "violence"
+        ],
+        "targets": [],
+        "severity": 3,
+        "tier": 3,
+        "bucket": "report",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYlRqRVFLS3pyOThWc3NadmUwd0lGMjBCbkh0V0loSE1yWTIxdWlqSWlVWGVLaUJ2X3dOb3p6VE1HeTQxUUJHd0poLWFIYklkNmlLUnIxSEdxbkFVV1ZBN1F1RHl1a3p2NkN3YmJVbmhYWUY1dmlBMHNOdWVvS0Fhc09JWE43dEM3SUJ2OE1scGpTaHdmS2g1dnZlRTA3Vk5FMHM3ZHZvbUhtR2FFdHlYbTFmaTRmbmNrV1VJNDk0M1ZpZw?oc=5"
+      },
       {
         "country": "Myanmar",
         "date": "2026-12-16",
@@ -134,6 +150,86 @@
     "Thailand": [],
     "Cambodia": [],
     "Indonesia": [
+      {
+        "country": "Indonesia",
+        "date": "2026-12-22",
+        "title": "Dai Kamtibmas Kabupaten Malang Didorong Tangkal Hoaks dan Ujaran Kebencian",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUURmOHFabE1KUUR0MExCTWE4OHo0aVJKT3hXNXd5bGF0VEQtVmNGbS1XbjBJcElTNE9DQ2N4R1VKbkxTYW1KSmRnSnVhRmxUak5DV3d5UjZncjl4RjU1ZjhZdnNfOHRyZS13S1VjcXdvVEk3dXhsc2Jfb3BBSDFrNkRkbXRqSFprSGwzOVFsNzh0Y28tUWRPaHdleFI5Y0Z5WjZ4T1A4LVZFMHlidEVfaURUS21mYzY5NEhmX1VhdUhMQQ?oc=5",
+        "source": "TIMES Jatim",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ0t6NDE5ajZIMUpkTm5xT0pWZTFMdWJ5LUY3TFJTX3RiXzVTb09lcnVhWGJGS3hRemZIWGxMM3ZWUGl3XzJrR3l4MWdTdDZqeUwwNXNDVnZGUk5yRkRNbjZXVVVIYmJucERtS0VPU1JqM2pzS09TZ2x5d01MZW9GRG1yYnpsb0YwSmdGU05YeWNuc1o5MzltQVJHU0drMUppanc?oc=5"
+      },
+      {
+        "country": "Indonesia",
+        "date": "2026-12-22",
+        "title": "Dugaan Ujaran Kebencian terhadap Lembaga, Ketum BPM Kalbar Resmi Adukan Akun FB ke Polda Kalbar",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON1dNN2F0dmdpZWpOTWhqSEJfSGZwLVZnWGlHZFB0bkUyNmI0QmFDSTNMOFU1UGJpZ1RaRVFqVV9lVWxpbFh1R1A0QzVnYjZObXFkQl9ZbW5WSHpSVC11Zl9GQW9lNjRCZi1xWDUtZ2hveVYyVzkwRVNrcG1JLUFPTjFwaFRoOENPdnBLRldObWFkMkUtNTFMNkM1b1dXWjFOQk9wWmhSeFp0eXpQSGU2YjVjbnhpc1hZd0JNVDN5WGg2VXJvcFRDM0dpTTVyQdIB0wFBVV95cUxONk54bDZIazZqTnlDZ1oyc0UwdFZDRFIyZkhpM2VlbW1qX2EwSjR0ZFh3NGd3YTZYSk1jY3BRQkZyMUpkZGdFNTIwWDMyU3JhQTctM19oWEJLc3BaMW1iZkRXT0Z3endwSHViT3RkWDJLQ2otNnFxZnFRcjdLNXFWeFpVRHFKVEZPQkdiU0taYmpNSjJZcW5CLXNuUUE1ejM5aENuQ2t1TmZqSGJSYnBlQi1TYmw3Q3R1TGxodXVQN1JWSEZwOEJ6M3k5RFE0cGpmT2Nn?oc=5",
+        "source": "Radar Kalbar",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTnpnZVMyazlWWGY3aThZdXVkM25PeUoycmdNanFITDBINkFGN05RZjBxamhiX0R6SVJSSTVxdlZxdmpKZ3lteUExbWd1ai1vUXlPel94SWhWdFFNZ1QwNzlxeW5HZFdzRXFKeGoyb1ZlNnY4MWIyajVQM1JreG82RkFTYXVlSFJiUGhHazM0TlFGSjFNTFM5NXpNSmxWRS1wa1BDM0F1UkgxQmJ0NWVSbWZ3?oc=5"
+      },
+      {
+        "country": "Indonesia",
+        "date": "2026-12-21",
+        "title": "Polda Jatim Gelar Press Conference Terkait Pengungkapan Kasus Penyebar Ujaran Kebencian Terhadap Menkopolhukam Mahfud MD",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcE8tOVhzYWltamE1WUhqUEFGOWVxQ0ZWaUluM0IzRkFXR3ZuVmRkdkxzSmhuMkRibjYwbG8xckJGMkhLOHc2TVNhVDhlNU5UWXR3NnFUN0tVczJQcmNSc3BWRHV6VGNfblV5dU15SEE3aGU5OXVkQzJzMzROakg1bHBsMl83YTJ3SU1ybnB2WlBQSE53UTB4VmJpX2lVWV9tVnlxaHh4ZDhnUEpTaHNUck5xT1JmNmtldEtiR3RENHppQWplT3lqNjRid292U3dZVi1NLUQ5NzJsRmhrUUFxZ0d6bGpuVzhnVlg4RWhtVkFhb2M?oc=5",
+        "source": "Tribratanews",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZkdxV2ZSNDJlV1F0M2ZPU1U1LXczMnpOYXFUUFpHMjhaSWRFcElyX0Q4c2pMUEpYb2EtMURxRXFIRzg2TlBodlNRbTN5LWJfLTk3LVd5eTQtbGFHQU0yOHEzY0p3TWdPdHpZSDVhNGJQeWNKQ1BSZGhPX1kzSVpPMXpJVmtiVE8yY3E0NFd3WFhpZzBnT094OFY4SjlUcl82TC1GVmVJRkxtdm44OFVHSEhTODl6RzQ5WEw4N0trRTRnNmM?oc=5"
+      },
+      {
+        "country": "Indonesia",
+        "date": "2026-12-21",
+        "title": "Temu Netizen Polda Malut di SMAN 5 Ternate, Polda Malut : Mari Lawan Hoax dan Ujaran Kebencian",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSXpvY2JNZGJtUDctT2Flcjc2RG15azBNcy0wUG9DSnRsUExuTUlNVExDQkx5UzBjeWFiVUtLNkJGckhhVHJBRFhta3BvTWxEOG0taXdxMHZHc280Ri1nVmZ6WWw0clNzYmF5T0VCX1pHNElWWW1CemgzWUF6aFFGSzQ1RkFuZDFvR043TzB6YVFZSElWM29OV0Vac1NwRzdPYTJwcVNMUVpyY0ZWUURKY2NGY3gxM0dmejU0Y1o1Z3RCZFo5RGtCSVBDQ3U?oc=5",
+        "source": "Tribratanews",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSXpvY2JNZGJtUDctT2Flcjc2RG15azBNcy0wUG9DSnRsUExuTUlNVExDQkx5UzBjeWFiVUtLNkJGckhhVHJBRFhta3BvTWxEOG0taXdxMHZHc280Ri1nVmZ6WWw0clNzYmF5T0VCX1pHNElWWW1CemgzWUF6aFFGSzQ1RkFuZDFvR043TzB6YVFZSElWM29OV0Vac1NwRzdPYTJwcVNMUVpyY0ZWUURKY2NGY3gxM0dmejU0Y1o1Z3RCZFo5RGtCSVBDQ3U?oc=5"
+      },
+      {
+        "country": "Indonesia",
+        "date": "2026-12-21",
+        "title": "Ujaran Kebencian Warnai Media Sosial Selama Pilpres 2024 Halaman all",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWmRZUUhVUXpadEQ5VnowbmlqZEV2Q0ZHcTdxZTNvYmJHNUx0bzhqeG9mTk91bnRHc2VFNXNTSkVZOWF6OUJGNU02RXZzQWYzRnc0VXl1MzJoU2YwTVFxVDdJTTJfUUdQVjV3QlZTTzJVNUtyRkg4TkU5eVRoZlQ4WVVkMW5KQzZESjFFVjZXS3A3OW9CZzJtZEVDTzVVeHpUUmktdktMdmpuaVpuekpuOXRMcm1tRkplM3ViamdubUsxbXZlbjBhODlwOUJCRm8?oc=5",
+        "source": "Kompasiana.com",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWmRZUUhVUXpadEQ5VnowbmlqZEV2Q0ZHcTdxZTNvYmJHNUx0bzhqeG9mTk91bnRHc2VFNXNTSkVZOWF6OUJGNU02RXZzQWYzRnc0VXl1MzJoU2YwTVFxVDdJTTJfUUdQVjV3QlZTTzJVNUtyRkg4TkU5eVRoZlQ4WVVkMW5KQzZESjFFVjZXS3A3OW9CZzJtZEVDTzVVeHpUUmktdktMdmpuaVpuekpuOXRMcm1tRkplM3ViamdubUsxbXZlbjBhODlwOUJCRm8?oc=5"
+      },
       {
         "country": "Indonesia",
         "date": "2026-12-20",

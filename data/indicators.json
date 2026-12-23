@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T02:03:26+00:00",
+  "generated": "2026-12-23T02:49:12+00:00",
   "source": "World Bank WDI, V-Dem via OWID, UCDP",
   "indicators": {
     "infant_mortality": {
@@ -479,6 +479,7 @@
     "armed_conflict": {
       "source": "UCDP GED Candidate",
       "versions": [
+        "26.0.11",
         "26.0.10",
         "26.0.9",
         "26.0.8",
@@ -504,11 +505,11 @@
       ],
       "countries": {
         "Myanmar": {
-          "value": 1536,
+          "value": 1729,
           "year": "12 months to 2026-12"
         },
         "Thailand": {
-          "value": 51,
+          "value": 52,
           "year": "12 months to 2026-12"
         },
         "Cambodia": {
@@ -536,11 +537,11 @@
           "year": "12 months to 2026-12"
         },
         "Philippines": {
-          "value": 144,
+          "value": 146,
           "year": "12 months to 2026-12"
         },
         "Indonesia": {
-          "value": 126,
+          "value": 128,
           "year": "12 months to 2026-12"
         },
         "Timor-Leste": {
@@ -552,6 +553,7 @@
     "neighbor_violence": {
       "source": "UCDP GED Candidate",
       "versions": [
+        "26.0.11",
         "26.0.10",
         "26.0.9",
         "26.0.8",
@@ -577,11 +579,11 @@
       ],
       "countries": {
         "Myanmar": {
-          "value": 128,
+          "value": 138,
           "year": "12 months to 2026-12"
         },
         "Thailand": {
-          "value": 342,
+          "value": 411,
           "year": "12 months to 2026-12"
         },
         "Cambodia": {
@@ -597,7 +599,7 @@
           "year": "12 months to 2026-12"
         },
         "Malaysia": {
-          "value": 48,
+          "value": 49,
           "year": "12 months to 2026-12"
         },
         "Singapore": {

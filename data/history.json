@@ -64,8 +64,8 @@
           "enabling": 5,
           "trigger": 4
         },
-        "views_fat": 1255,
-        "views_trend": "rising"
+        "views_fat": 1066,
+        "views_trend": "falling"
       }
     },
     "Philippines": {
@@ -132,7 +132,7 @@
           "enabling": 2,
           "trigger": 3
         },
-        "views_fat": 664,
+        "views_fat": 558,
         "views_trend": "rising"
       }
     },
@@ -200,7 +200,7 @@
           "enabling": 2,
           "trigger": 4
         },
-        "views_fat": 389,
+        "views_fat": 322,
         "views_trend": "rising"
       }
     },
@@ -268,8 +268,8 @@
           "enabling": 2,
           "trigger": 3
         },
-        "views_fat": 3,
-        "views_trend": "flat"
+        "views_fat": 14,
+        "views_trend": "rising"
       }
     },
     "Indonesia": {
@@ -336,8 +336,8 @@
           "enabling": 2,
           "trigger": 2
         },
-        "views_fat": 437,
-        "views_trend": "flat"
+        "views_fat": 328,
+        "views_trend": "falling"
       }
     },
     "Laos": {
@@ -761,5 +761,5 @@
     "2026-11",
     "2026-12"
   ],
-  "generated": "2026-12-21T02:03:26+00:00"
+  "generated": "2026-12-23T02:49:12+00:00"
 }
