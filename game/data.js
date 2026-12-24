@@ -135,8 +135,8 @@ const STORY = [
   {t:['Lock the office and hope','ล็อกสำนักงาน แล้วภาวนา'],d:{hill:14,border:10},o:['Nobody sleeps. In the morning you start to count.','คืนนั้นไม่มีใครหลับ พอเช้ามา คุณต้องเริ่มนับความสูญเสีย']}]}
 ];
 const REAL = {
- H:['In November 2026 the UN’s top court ruled that Myanmar committed genocide against the Rohingya. It was the first such ruling against a State.','พฤศจิกายน 2026 ศาลยุติธรรมระหว่างประเทศ (ศาลโลก) ตัดสินว่าเมียนมาฆ่าล้างเผ่าพันธุ์ชาวโรฮีนจา นับเป็นครั้งแรกที่ศาลตัดสินเช่นนี้ต่อรัฐ'],
- E:['Myanmar’s 1982 citizenship law, as applied, left most Rohingya without citizenship. The papers came decades before the violence of 2017.','กฎหมายสัญชาติของเมียนมาปี 1982 ทำให้ชาวโรฮีนจาส่วนใหญ่กลายเป็นคนไร้สัญชาติในทางปฏิบัติ การลิดรอนสิทธิบนกระดาษเกิดขึ้นก่อนความรุนแรงปี 2017 หลายสิบปี'],
+ H:['In November 2026 the UN’s top court ruled that Myanmar committed genocide against the Rohingya. It was the first time the Court found a State responsible for committing genocide.','พฤศจิกายน 2026 ศาลยุติธรรมระหว่างประเทศ (ศาลโลก) ตัดสินว่าเมียนมาฆ่าล้างเผ่าพันธุ์ชาวโรฮิงญา นับเป็นครั้งแรกที่ศาลวินิจฉัยว่ารัฐหนึ่งต้องรับผิดชอบในการก่อการฆ่าล้างเผ่าพันธุ์'],
+ E:['Myanmar’s 1982 citizenship law, as applied, left most Rohingya without citizenship. The papers came decades before the violence of 2017.','กฎหมายสัญชาติของเมียนมาปี 1982 ทำให้ชาวโรฮิงญาส่วนใหญ่กลายเป็นคนไร้สัญชาติในทางปฏิบัติ การลิดรอนสิทธิบนกระดาษเกิดขึ้นก่อนความรุนแรงปี 2017 หลายสิบปี'],
  A:['In 2001 a court in Dili convicted ten militia members of crimes against humanity, for attacks around Timor-Leste’s 1999 independence vote.','ปี 2001 ศาลในกรุงดิลีตัดสินให้สมาชิกกองกำลังติดอาวุธสิบคนมีความผิดฐานก่ออาชญากรรมต่อมนุษยชาติ จากเหตุโจมตีช่วงลงประชามติแยกเป็นเอกราชของติมอร์-เลสเตเมื่อปี 1999'],
  S:['The Khmer Rouge prison S-21 had been a high school. Its records are now kept at the Tuol Sleng Genocide Museum in Phnom Penh.','เรือนจำ S-21 ของเขมรแดงเคยเป็นโรงเรียนมัธยมมาก่อน ปัจจุบันเอกสารของเรือนจำเก็บรักษาไว้ที่พิพิธภัณฑ์ตวลสเลงในกรุงพนมเปญ']
 };

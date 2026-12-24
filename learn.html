@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Learn · Scarecrow Watch</title>
+<meta name="description" content="Learn how atrocity early warning works: a training simulation set in a fictional country, and plain-language guides to how Scarecrow Watch assesses risk.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scarecrow Watch">
+<meta property="og:title" content="Learn — Scarecrow Watch">
+<meta property="og:description" content="Learn how atrocity early warning works: a training simulation set in a fictional country, and plain-language guides to how Scarecrow Watch assesses risk.">
+<meta property="og:url" content="https://scarecrowwatch.org/learn.html">
+<meta property="og:image" content="https://scarecrowwatch.org/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scarecrow Watch — early warning for mass-atrocity risk across the eleven ASEAN states">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Learn — Scarecrow Watch">
+<meta name="twitter:description" content="Learn how atrocity early warning works: a training simulation set in a fictional country, and plain-language guides to how Scarecrow Watch assesses risk.">
+<meta name="twitter:image" content="https://scarecrowwatch.org/assets/og-image.png">
+<meta name="theme-color" content="#14181f">
+<link rel="icon" href="assets/logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Montserrat:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#14181f; --panel:#1c222c; --panel-2:#232a35; --line:#333d4b;
+  --ink:#e9e6df; --ink-dim:#a9b0bc; --ink-faint:#8f98a7; --gold:#c99a4b;
+  --glass:rgba(28,34,44,.72); --shadow:0 1px 2px rgba(0,0,0,.2), 0 12px 34px rgba(0,0,0,.28);
+  --serif:'Source Serif 4', Georgia, serif;
+  --sans:'IBM Plex Sans','IBM Plex Sans Thai',-apple-system,'Segoe UI',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,monospace;
+  --brand:'Montserrat','Chakra Petch',var(--sans);
+}
+:root[data-theme="light"]{ --bg:#f2efe8; --panel:#fff; --panel-2:#faf8f3; --line:#ddd6c6; --ink:#20242b; --ink-dim:#4d5560; --ink-faint:#62676f; --gold:#916418; --glass:rgba(255,255,255,.84); --shadow:0 1px 2px rgba(32,36,43,.06), 0 10px 30px rgba(32,36,43,.08); }
+@media (prefers-color-scheme: light){ :root:not([data-theme="dark"]){ --bg:#f2efe8; --panel:#fff; --panel-2:#faf8f3; --line:#ddd6c6; --ink:#20242b; --ink-dim:#4d5560; --ink-faint:#62676f; --gold:#916418; --glass:rgba(255,255,255,.84); --shadow:0 1px 2px rgba(32,36,43,.06), 0 10px 30px rgba(32,36,43,.08); } }
+*{ box-sizing:border-box; }
+body{ margin:0; background:radial-gradient(1200px 700px at 85% -10%, rgba(201,154,75,.10), transparent 60%), radial-gradient(900px 600px at -10% 110%, rgba(77,139,120,.08), transparent 60%), var(--bg); background-attachment:fixed; color:var(--ink); font-family:var(--sans); line-height:1.5; }
+a{ color:var(--gold); }
+.wrap{ max-width:1040px; margin:0 auto; padding:28px 22px 60px; }
+.logo-mark{ display:inline-block; width:36px; height:37px; background:var(--ink); -webkit-mask:url(assets/logo-icon.png) center/contain no-repeat; mask:url(assets/logo-icon.png) center/contain no-repeat; flex:none; }
+header{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; align-items:flex-end; padding-bottom:20px; border-bottom:1px solid var(--line); margin-bottom:22px; }
+.wordmark{ display:flex; align-items:center; gap:11px; margin-bottom:12px; }
+.brand{ font-family:var(--brand); font-weight:800; font-size:21px; letter-spacing:.05em; color:var(--ink); line-height:1; }
+.brand em{ font-style:normal; font-weight:700; color:var(--gold); margin-left:.3em; }
+h1{ font-family:var(--serif); font-size:clamp(26px,4vw,34px); margin:0 0 6px; line-height:1.15; }
+.lede{ color:var(--ink-dim); margin:0; max-width:62ch; font-size:14.5px; }
+.controls{ display:flex; gap:8px; align-items:center; }
+.navlink,.btn{ background:var(--panel-2); color:var(--ink-dim); border:1px solid var(--line); border-radius:999px; padding:7px 14px; font:500 12px var(--mono); cursor:pointer; text-decoration:none; transition:border-color .15s, color .15s; white-space:nowrap; }
+.navlink:hover,.btn:hover{ border-color:var(--gold); color:var(--gold); }
+.navlink.here{ border-color:var(--gold); color:var(--gold); }
+.policy{ background:var(--panel); border:1px solid var(--line); border-left:3px solid var(--gold); border-radius:12px; padding:18px 20px; margin-bottom:24px; box-shadow:var(--shadow); }
+.policy h2{ font:700 12px var(--mono); letter-spacing:.08em; text-transform:uppercase; color:var(--gold); margin:0 0 10px; }
+.policy ul{ margin:0; padding-left:18px; color:var(--ink-dim); font-size:13.5px; }
+.policy li{ margin:0 0 7px; }
+.policy li b{ color:var(--ink); font-weight:600; }
+.count{ color:var(--ink-faint); font-size:11.5px; letter-spacing:.04em; text-transform:uppercase; margin:0 0 14px; }
+.grid{ display:grid; gap:14px; }
+.card{ display:block; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:20px 22px; box-shadow:var(--shadow); }
+.card .meta{ display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center; margin-bottom:9px; }
+.badge{ font:600 10.5px var(--mono); letter-spacing:.06em; text-transform:uppercase; padding:3px 9px; border-radius:999px; border:1px solid var(--gold); color:var(--gold); }
+.badge.retraction{ border-color:#d98a6a; color:#d98a6a; } :root[data-theme="light"] .badge.retraction{ color:#b85c3a; }
+.cdate{ font:500 12px var(--mono); color:var(--ink-faint); }
+.ccountry{ font:600 12.5px var(--sans); color:var(--ink-dim); }
+.card h2{ font-family:var(--serif); font-size:18px; line-height:1.3; margin:0 0 6px; color:var(--ink); }
+.card p{ margin:0 0 8px; color:var(--ink-dim); font-size:13.5px; }
+.card .chg{ margin:8px 0 0; padding:10px 12px; background:var(--panel-2); border-radius:8px; font-size:13px; color:var(--ink-dim); }
+.card .chg b{ color:var(--ink); font-weight:600; }
+.card .src a{ font-size:12px; margin-right:10px; }
+.empty{ background:var(--panel); border:1px dashed var(--line); border-radius:12px; padding:38px 24px; text-align:center; color:var(--ink-dim); }
+.empty b{ color:var(--ink); display:block; margin-bottom:6px; font-size:15px; }
+.empty span{ max-width:52ch; display:inline-block; font-size:13.5px; }
+.note{ margin-top:28px; padding-top:18px; border-top:1px solid var(--line); color:var(--ink-faint); font-size:12px; max-width:72ch; }
+footer{ max-width:1040px; margin:0 auto; padding:0 22px 40px; color:var(--ink-faint); font-size:12px; }
+footer a{ color:var(--ink-dim); }
+@media (max-width:620px){ header{ align-items:flex-start; } }
+a:focus-visible,button:focus-visible,select:focus-visible,[tabindex]:focus-visible,.row:focus-visible,.tab:focus-visible,.chip:focus-visible,.navlink:focus-visible,.navmenu-item:focus-visible{ outline:2px solid var(--gold); outline-offset:2px; border-radius:5px; }
+.skip-link{ position:absolute; left:-9999px; top:0; z-index:200; background:var(--gold); color:#13161d; padding:10px 16px; border-radius:0 0 8px 0; font:600 13px var(--sans,'IBM Plex Sans',sans-serif); text-decoration:none; }
+.skip-link:focus{ left:0; }
+@media (prefers-reduced-motion: reduce){ *{ animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; scroll-behavior:auto !important; } }
+.lcard{ display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:0; background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden; box-shadow:var(--shadow); margin-bottom:16px; text-decoration:none; color:inherit; }
+.lcard img{ width:100%; height:100%; object-fit:cover; display:block; min-height:220px; }
+.lcard .b{ padding:22px 24px; }
+.lcard h2{ font-family:var(--serif); font-size:22px; margin:6px 0 8px; color:var(--ink); }
+.lcard p{ color:var(--ink-dim); font-size:14px; margin:0 0 10px; }
+.lcard .go{ display:inline-block; margin-top:6px; background:var(--gold); color:#14181f; font:600 13px var(--sans); padding:9px 16px; border-radius:999px; }
+.lcard.small{ grid-template-columns:1fr; }
+.disc{ font-size:12.5px; color:var(--ink-faint); border-left:2px solid var(--line); padding-left:10px; margin:16px 0 0; }
+@media (max-width:700px){ .lcard{ grid-template-columns:1fr; } .lcard img{ min-height:180px; max-height:240px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="wordmark"><span class="logo-mark" role="img" aria-label="Scarecrow"></span><span class="brand">SCARECROW<em>WATCH</em></span></div>
+      <h1>Learn</h1>
+      <p class="lede">How does early warning for mass atrocities actually work? Start here. These pages explain the method behind the dashboard, and let you try the work yourself.</p>
+    </div>
+    <nav class="controls" aria-label="Sections">
+      <a class="navlink" href="index.html">← Dashboard</a>
+      <a class="navlink here" href="learn.html" aria-current="page">Learn</a>
+      <a class="navlink" href="about.html">About</a>
+      <button class="btn" id="theme" type="button">Theme</button>
+    </nav>
+  </header>
+
+  <a class="lcard" href="game/">
+    <img src="game/title.jpg" alt="Before the Harvest, a training simulation">
+    <div class="b">
+      <span class="badge">Training simulation</span>
+      <h2>Before the Harvest</h2>
+      <p>You lead a small monitoring team in Ravari, a made-up country, twelve weeks before a vote. Reports come in. Some are true, some are not. Check them, decide when to act, protect your sources and keep people's trust.</p>
+      <p>It walks through the kinds of choices real monitoring faces every week. Play in English or Thai, on a phone or computer, even offline.</p>
+      <span class="go">Play Before the Harvest →</span>
+      <p class="disc">Ravari, its people and every event in the game are fictional. Nothing in it is a Scarecrow Watch assessment. Real cases from Southeast Asia appear only at the end, to show where the patterns come from.</p>
+    </div>
+  </a>
+
+  <a class="lcard small" href="prevent.html">
+    <div class="b">
+      <span class="badge">Method</span>
+      <h2>How we assess risk</h2>
+      <p>A plain-language guide to the PREVENT framework for assessing mass-atrocity risk, and how Scarecrow Watch uses it to score each country.</p>
+      <span class="go">Read the method →</span>
+    </div>
+  </a>
+
+  <p class="note">Ideas for other learning tools, or using these in a class or training? Get in touch through the feedback channel on the dashboard.</p>
+</div>
+
+<footer>
+  <p>Scarecrow Watch — an independent, non-profit, open-source early-warning watch for Southeast Asia. <a href="about.html">About &amp; independence</a> · <a href="privacy.html">Privacy</a> · <a href="index.html">Live dashboard</a></p>
+</footer>
+
+<script>
+"use strict";
+document.getElementById("theme").onclick = function(){
+  var r = document.documentElement;
+  var dark = r.dataset.theme ? r.dataset.theme === "dark" : !matchMedia("(prefers-color-scheme: light)").matches;
+  r.dataset.theme = dark ? "light" : "dark";
+};
+</script>
+</body>
+</html>
