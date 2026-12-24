@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Before the Harvest</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#f4ebd6"><meta name="apple-mobile-web-app-title" content="Harvest"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="description" content="A free strategy game from Scarecrow Watch. Twelve weeks, six provinces: spot the early warnings before the harvest vote. English and Thai.">
+<meta property="og:title" content="Before the Harvest"><meta property="og:description" content="A free strategy game from Scarecrow Watch. Twelve weeks. Six provinces. Someone wants the fields to burn."><meta property="og:image" content="https://scarecrowwatch.org/game/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+
+<style>
+@font-face{font-family:Sarabun;font-weight:400;font-display:swap;src:url(sarabun-thai-400.woff2) format('woff2');unicode-range:U+0E01-0E5B,U+200C-200D,U+25CC}
+@font-face{font-family:Sarabun;font-weight:400;font-display:swap;src:url(sarabun-latin-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DC,U+2000-200B,U+200E-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Sarabun;font-weight:600;font-display:swap;src:url(sarabun-thai-600.woff2) format('woff2');unicode-range:U+0E01-0E5B,U+200C-200D,U+25CC}
+@font-face{font-family:Sarabun;font-weight:600;font-display:swap;src:url(sarabun-latin-600.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DC,U+2000-200B,U+200E-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Sarabun;font-weight:700;font-display:swap;src:url(sarabun-thai-700.woff2) format('woff2');unicode-range:U+0E01-0E5B,U+200C-200D,U+25CC}
+@font-face{font-family:Sarabun;font-weight:700;font-display:swap;src:url(sarabun-latin-700.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DC,U+2000-200B,U+200E-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Trirong;font-weight:700;font-display:swap;src:url(trirong-thai-700.woff2) format('woff2');unicode-range:U+0E01-0E5B,U+200C-200D,U+25CC}
+@font-face{font-family:Trirong;font-weight:700;font-display:swap;src:url(trirong-latin-700.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DC,U+2000-200B,U+200E-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Trirong;font-weight:800;font-display:swap;src:url(trirong-thai-800.woff2) format('woff2');unicode-range:U+0E01-0E5B,U+200C-200D,U+25CC}
+@font-face{font-family:Trirong;font-weight:800;font-display:swap;src:url(trirong-latin-800.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DC,U+2000-200B,U+200E-206F,U+20AC,U+2122,U+2212}
+
+:root{color-scheme:light;--bg:#f4ebd6;--bg2:#fffaee;--paper:#fffaee;--ink:#3b2d26;--red:#a94f3b;--gold:#8a6320;--teal:#3f716b;--line:#cdae76}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font:16px/1.45 Sarabun,"Noto Sans Thai",system-ui,sans-serif}
+h1,h2,h3{font-family:Trirong,"Noto Serif Thai",Georgia,serif;font-weight:800;line-height:1.15;margin:0}
+p{margin:0}
+button{font:inherit;font-weight:700;color:inherit;cursor:pointer;border:0;min-height:44px;background:none}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+img{display:block;max-width:100%}
+[hidden]{display:none!important}
+.weave{height:23px;background:url(weave.svg) center/auto 100% repeat-x;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+button,.sig,#hint,.found,.fx li,.tag,.bar,.bar i{border-radius:8px}.sig{overflow:hidden}.lang button:first-child{border-radius:8px 0 0 8px}.lang button+button{border-radius:0 8px 8px 0}.pin{border-radius:0}
+</style>
+</head>
+<body>
+<style>
+#title{height:100%;overflow:auto;background:#f4ebd6;display:flex;flex-direction:column}
+#title header{flex:1 0 auto;min-height:440px;padding:10px 16px 0;width:100%;text-align:center;background:#bfdfd6 url(title.jpg) center bottom/cover;border-radius:0}
+#title h1{font-size:clamp(38px,11vw,58px);color:#5a2c20;text-shadow:0 1px 0 #fff8e6,0 0 18px #fff8e6}
+#title header p{margin-top:6px;font-weight:600;font-size:17px;text-shadow:0 0 8px #fff8e6,0 0 3px #fff8e6}
+#title .go{background:#f4ebd6;padding:14px 18px 18px}
+#title header img{width:46px;margin:0 auto 2px}#title h1 #word{width:min(86vw,370px);margin:12px auto 10px}:lang(th) #title h1 #word{width:min(68vw,290px)}#title header p{display:inline-block;background:#fffaeed9;border-radius:12px;padding:3px 12px;text-shadow:none}
+@media(min-width:620px){#title header{max-width:520px;margin:0 auto}}
+/* Thai vowels and tone marks stack above the letters, so Thai headings need taller lines */
+:lang(th) .lv button{line-height:1.5;padding-top:8px;padding-bottom:9px}:lang(th) .lv button small{margin-top:5px;line-height:1.5}:lang(th) .c small,:lang(th) .sig small{margin-top:4px;line-height:1.5}
+:lang(th) h2,:lang(th) h3,:lang(th) .sig strong{line-height:1.4}
+@media(max-height:700px){#title header{min-height:365px}#title header img{width:36px}#title h1 #word{width:min(86vw,320px)}:lang(th) #title h1 #word{width:min(66vw,250px)}}
+#title header small{display:block;font-size:14px;font-weight:700;text-shadow:0 0 6px #fff8e6,0 0 2px #fff8e6}
+#title .bot{display:block}
+.go>div{max-width:560px;margin:0 auto;display:grid;gap:10px}
+.lv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.lv button{background:var(--red);color:#fff;border:2px solid #8a3d2c;padding:8px 4px;line-height:1.2}
+.lv button small{display:block;font-weight:400;font-size:13px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1 1 auto}
+.b{border-radius:8px;background:var(--bg2);border:2px solid var(--line);padding:8px 14px}
+.b.main{background:var(--red);color:#fff}
+.lang{display:flex;gap:0;justify-content:center}
+.lang button{padding:6px 16px;border:2px solid var(--line);background:#fffaee}.lang button+button{border-left:0}
+.lang button[aria-pressed=true]{background:var(--teal);color:#fff}
+</style>
+<main id="title">
+  <header><img src="logo-icon.svg" alt="Scarecrow"><small data-t="by"></small><h1><img id="word" src="title-en.png" alt="Before the Harvest"></h1><p data-t="tag"></p></header>
+  <div class="bot"><div class="weave"></div><div class="go"><div>
+    <button class="b main" id="cont" hidden></button>
+    <div class="lv" id="lv"></div>
+    <div class="row"><button class="b" id="daily" data-t="daily"></button><button class="b" id="how" data-t="how"></button><button class="b" id="craft" data-t="craft"></button></div>
+    <button id="inst" hidden style="font-size:15px;text-decoration:underline"></button>
+    <button id="sndline" style="font-size:15px;text-decoration:underline"></button>
+    <div class="lang" role="group" aria-label="Language / ภาษา"><button data-l="0">English</button><button data-l="1">ไทย</button></div>
+    <p id="best" style="text-align:center;font-size:14px"></p>
+  </div></div></div>
+</main>
+<style>
+#game{height:100%;display:flex;flex-direction:column;max-width:1180px;margin:0 auto}
+#top{display:flex;align-items:center;gap:8px;padding:6px 10px 4px}
+#top h2{font-size:19px;flex:1}#top button{padding:4px 10px;min-width:44px;border:1px solid #cdae76}
+#meters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0 10px 8px}
+#meters button{text-align:start;padding:0;line-height:1.2;font-size:14px;font-weight:600}
+#meters span{display:flex;justify-content:space-between;gap:4px;margin-bottom:4px}
+.bar{height:9px;background:#e4d5b4;border:1px solid #cdae76;display:block}.bar i{display:block;height:100%;transition:width .5s}
+#play{flex:1;overflow:auto;display:block}
+#map{position:relative;aspect-ratio:800/720;width:100%;max-width:min(100%,62vh);margin:0 auto;overflow:hidden;user-select:none}
+#map>img.bg{width:100%;height:100%}
+#map svg{position:absolute;inset:0;width:100%;height:100%}
+#map polygon{cursor:pointer;stroke:transparent;stroke-width:4;transition:fill-opacity .6s}
+#map polygon:focus{outline:none;stroke:var(--teal)}
+#map .lb{z-index:2;position:absolute;transform:translate(-50%,0);pointer-events:none;text-align:center;font:700 13px/1.1 Sarabun,sans-serif;background:#fffaeeee;color:var(--ink);border:1px solid #cdae76;padding:2px 6px;white-space:nowrap}
+#map .lb b{color:#9a3f2c}
+#map .cr{position:absolute;width:11%;pointer-events:none;animation:bob 2.6s ease-in-out infinite alternate}
+#map .sc{position:absolute;width:10.5%;pointer-events:none;transform:translate(-50%,-78%)}
+@keyframes bob{to{translate:0 -7px}}
+.pin{z-index:3;position:absolute;width:44px;height:44px;margin:-22px;display:grid;place-items:center}
+.pin i{width:28px;height:28px;rotate:45deg;border-radius:6px;background:var(--paper);border:3px solid #6b5140;display:grid;place-items:center;box-shadow:0 0 0 2px var(--paper)}
+.pin b{rotate:-45deg;font:800 16px/1 Trirong,serif;color:var(--ink)}
+.pin.true i{background:var(--red)}.pin.true b{color:#fff}.pin.false i{background:#8fb3a6}
+#side{padding:8px 10px 12px;display:grid;gap:8px;align-content:start}
+#hint{color:#fff;background:var(--teal);padding:8px 12px;font-weight:600}
+.sig{display:flex;gap:10px;align-items:stretch;background:var(--paper);color:var(--ink);text-align:start;padding:0;width:100%;border:2px solid var(--line)}
+.sig img{width:84px;height:76px;object-fit:cover}
+.sig div{flex:1;padding:6px 8px 6px 0;line-height:1.25}.sig strong{display:block;font:700 16.5px/1.25 Trirong,serif}.sig small{font-size:13.5px;font-weight:400;display:block;margin-top:2px}
+.tag{display:inline-block;color:#fff;font-size:13px;font-weight:700;padding:1px 7px}
+#foot{display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));background:var(--bg2);align-items:center}
+#foot button{flex:1;padding:6px 6px;line-height:1.15}
+#ap{display:grid;gap:3px;justify-items:center;font-size:13px;font-weight:600;min-width:62px}
+#ap div{display:flex;gap:4px}#ap i{width:12px;height:12px;border:2px solid var(--red);border-radius:50%}#ap i.on{background:var(--red)}
+@media(min-width:820px){#play{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);overflow:hidden}#side{overflow:auto}#map{max-width:min(100%,calc((100vh - 170px)*1.11))}}
+</style>
+<section id="game" hidden>
+  <div id="top"><img src="logo-icon.svg" alt="Scarecrow" width="36" height="38"><h2 id="wk"></h2><button id="snd"></button><button id="menu" data-t="menu"></button></div>
+  <div id="meters"></div>
+  <div id="play"><div id="map"></div><div id="side"><p id="hint"></p><div id="list" style="display:grid;gap:8px"></div></div></div>
+  <div class="weave" style="height:18px"></div>
+  <div id="foot"><div id="ap"></div><button class="b" id="team" data-t="team"></button><button class="b" id="book"></button><button class="b main" id="end" data-t="end"></button></div>
+</section>
+<style>
+dialog{border:0;padding:0;margin:auto auto 0;width:min(100%,560px);max-width:100%;max-height:94%;background:var(--paper);color:var(--ink);border-top:4px solid var(--line);overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#4a3a2f99}
+@media(min-width:640px){dialog{margin:auto;border:4px solid var(--line)}}
+dialog .art{width:100%;height:clamp(130px,26vh,220px);object-fit:cover}
+dialog .in{padding:14px 16px 18px;display:grid;gap:11px}
+dialog h2{font-size:25px}dialog h3{font-size:18px;margin-top:4px}
+dialog .who{display:flex;gap:12px;align-items:center}.who img{width:92px;height:92px;border:3px solid var(--line);flex:none}
+.c{display:block;width:100%;text-align:start;background:#fff7df;border:2px solid #a98549;padding:9px 12px;line-height:1.3}
+.c small{display:block;font-weight:400;font-size:14.5px}.c em{font-style:normal;color:#8d2a1c;font-weight:700}
+.c.main{background:var(--red);color:#fff;border-color:#7d2418;text-align:center}
+.c.ok{border-color:var(--teal);border-width:3px}.c.no{text-decoration:line-through}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.fx{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;list-style:none}.fx li{padding:3px 9px;font-weight:700;font-size:15px;color:#fff;background:#23614f}.fx li.bad{background:#9c2f22}.fx li.cl{background:#4a3560}
+.found{background:#dfe8d8;padding:9px 12px;border-left:0}.found.f{background:#e9d9bb}
+.sus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sus button{background:#fff7df;border:2px solid #a98549;padding:0;text-align:start;line-height:1.25;display:flex;flex-direction:column;position:relative}
+.sus img{width:100%;height:92px;object-fit:cover;object-position:50% 25%}.sus span{padding:6px 8px;font-size:14px;font-weight:400}.sus strong{display:block;font-size:15px}
+.sus .sel{border-color:var(--red);box-shadow:0 0 0 2px var(--red)}.sus .x img{filter:grayscale(1) opacity(.45)}.sus .x strong{text-decoration:line-through}
+.cl{margin:0;padding-left:20px;display:grid;gap:4px}
+.pat{display:grid;gap:8px;padding:0;margin:0;list-style:none}.pat li{display:flex;gap:11px;align-items:center;line-height:1.3}.pat img{width:54px;height:54px;flex:none}.pat b{display:block}
+.big{font:800 74px/1 Trirong,serif;color:var(--red)}
+dialog a{color:#8d2a1c;font-weight:700}
+</style>
+<dialog id="dlg" aria-live="polite"></dialog>
+<script src="data.js"></script>
+<script src="game.js"></script>
+<script>
+{
+const UI={
+ by:['A Scarecrow Watch game','เกมจาก Scarecrow Watch'],craft:['Patterns and sounds','ลายผ้าและเสียง'],craftd:['One pattern and one sound from each of the eleven ASEAN countries, woven together. The patterns are simplified drawings. The music is original and made by computer, inspired by these instruments.','ลายผ้าหนึ่งลายและเสียงดนตรีหนึ่งเสียงจากแต่ละชาติ รวม 11 ชาติอาเซียน นำมาร้อยเรียงเข้าด้วยกัน ลายที่เห็นเป็นภาพวาดอย่างง่าย ส่วนเพลงแต่งขึ้นใหม่ด้วยคอมพิวเตอร์ โดยได้แรงบันดาลใจจากเครื่องดนตรีเหล่านี้'],musoff:['Music: off','เพลง: ปิด'],muson:['Music: on','เพลง: เปิด'],fxoff:['Effects: off','เสียงประกอบ: ปิด'],fxon:['Effects: on','เสียงประกอบ: เปิด'],
+ name:['Before the Harvest','ก่อนเก็บเกี่ยว'],tag:['Twelve weeks. Six provinces. Someone wants the fields to burn.','สิบสองสัปดาห์ หกจังหวัด กับใครบางคนที่อยากเห็นท้องนาลุกเป็นไฟ'],
+ daily:['Today’s case','ภารกิจวันนี้'],how:['How to play','วิธีเล่น'],menu:['Menu','เมนู'],team:['Team','ทีม'],end:['End week','จบสัปดาห์'],
+ book:['Casebook','แฟ้มคดี'],cont:['Continue, week','เล่นต่อ สัปดาห์ที่'],week:['Week','สัปดาห์'],of:['of 12','จาก 12'],
+ calm:['Calm','สบายๆ'],calm2:['Learn the ropes','เหมาะกับมือใหม่'],tense:['Tense','ตึงเครียด'],tense2:['The real game','ระดับปกติ'],storm:['Storm','มรสุม'],storm2:['Few survive','สุดหิน'],
+ access:['Access','รัฐร่วมมือ'],trust:['Trust','ชุมชนไว้ใจ'],cred:['Credibility','ความน่าเชื่อถือ'],risk:['Risk','ความเสี่ยง'],lev:['Neighbour favour','แรงหนุนอาเซียน'],ap:['Actions','แต้ม'],
+ new:['Not checked','ยังไม่ได้ตรวจสอบ'],true:['Confirmed','ยืนยันแล้ว'],false:['Not a warning','ไม่ใช่สัญญาณอันตราย'],left2:['2 weeks left','เหลือเวลา 2 สัปดาห์'],left1:['Last week to act','ต้องลงมือภายในสัปดาห์นี้'],
+ check:['Check it first (1 action)','ตรวจสอบก่อน (ใช้ 1 แต้ม)'],tried:['Told you nothing','ลองแล้ว ไม่ได้ข้อมูลอะไร'],now:['Act without checking (1 action)','ลงมือเลยโดยไม่ตรวจสอบ (ใช้ 1 แต้ม)'],nowd:['Weaker, and it costs you dearly if the story is false.','ได้ผลน้อยกว่า และถ้าเป็นข่าวปลอม คุณจะเสียหายหนัก'],
+ act:['Choose how to act (1 action)','จะรับมืออย่างไร (ใช้ 1 แต้ม)'],strong:['Works well here','เหมาะกับเรื่องนี้'],needlev:['uses 1 neighbour favour','ใช้แรงหนุนอาเซียน 1'],drop:['Set it aside','ปล่อยเรื่องนี้ไป'],
+ debunk:['Tell people what you found (1 action)','ชี้แจงความจริงให้ทุกคนรู้ (ใช้ 1 แต้ม)'],close:['Close','ปิด'],back:['Back to the map','กลับไปที่แผนที่'],next:['Go on','ไปต่อ'],
+ wrong:['Wrong tool. You learned nothing, and the day is gone.','วิธีนี้ใช้กับเรื่องนี้ไม่ได้ คุณเสียเวลาไปเปล่าๆ หนึ่งวัน'],isreal:['It is real.','เรื่องนี้จริง'],isfalse:['It is not what it seems.','เรื่องนี้ไม่เป็นอย่างที่เห็น'],clue:['New clue in the casebook','ได้เบาะแสใหม่ในแฟ้มคดี'],
+ fooled:['You raised the alarm over something that never happened. People will remember.','คุณเตือนภัยเรื่องที่ไม่ได้เกิดขึ้นจริง และผู้คนจะจำเรื่องนี้ไว้'],
+ rep:['What happened','สรุปเหตุการณ์สัปดาห์นี้'],quietw:['A quiet week. Even the crows look bored.','สัปดาห์นี้เงียบสงบ แม้แต่อีกายังทำหน้าเบื่อ'],late:['Too late. No one answered this in time.','สายเกินไป ไม่มีใครเข้าไปรับมือได้ทัน'],faded:['It came to nothing. It was never a real warning.','เรื่องเงียบหายไปเอง เพราะไม่ใช่สัญญาณอันตรายตั้งแต่แรก'],bossr:['Whoever pays for this has made a last push. Risk is up in every province.','คนที่คอยจ่ายเงินอยู่เบื้องหลังทุ่มสุดตัวเป็นครั้งสุดท้าย ความเสี่ยงเพิ่มขึ้นทุกจังหวัด'],
+ post:['Post a scarecrow here (1 action)','ตั้งหุ่นไล่กาที่นี่ (ใช้ 1 แต้ม)'],postd:['A trained local monitor. Risk grows more slowly. You have three.','อาสาเฝ้าระวังในพื้นที่ ช่วยให้ความเสี่ยงเพิ่มช้าลง มีทั้งหมดสามตัว'],unpost:['Take the scarecrow back (free)','เก็บหุ่นไล่กากลับ (ไม่เสียแต้ม)'],full:['All three scarecrows are out. Take one back first.','ใช้หุ่นไล่กาครบทั้งสามตัวแล้ว ต้องเก็บกลับมาก่อนหนึ่งตัว'],
+ teamh:['What the team can do','สิ่งที่ทีมทำได้'],meet:['Meet the officials','เข้าพบเจ้าหน้าที่รัฐ'],meetd:['Access +8, 1 action','รัฐร่วมมือ +8 (ใช้ 1 แต้ม)'],sit:['Sit down with the community','ไปนั่งคุยกับชาวบ้าน'],sitd:['Trust +8, 1 action','ชุมชนไว้ใจ +8 (ใช้ 1 แต้ม)'],teamp:['To post a scarecrow, tap a province on the map.','ถ้าอยากตั้งหุ่นไล่กา ให้แตะจังหวัดบนแผนที่'],
+ bookh:['Who is behind this?','ใครอยู่เบื้องหลังเรื่องนี้'],bookd:['Each clue rules something out. Tap a face to select it, then cross it out yourself.','เบาะแสแต่ละข้อช่วยตัดความเป็นไปได้ออกหนึ่งอย่าง แตะรูปผู้ต้องสงสัยเพื่อเลือก แล้วกดตัดชื่อคนที่ไม่ใช่ออก'],noclue:['No clues yet. Confirmed warnings sometimes leave one.','ยังไม่มีเบาะแส เมื่อคุณยืนยันได้ว่าสัญญาณไหนเป็นเรื่องจริง บางครั้งจะได้เบาะแสมาด้วย'],cross:['Cross out','ตัดชื่อออก'],uncross:['Bring back','นำชื่อกลับมา'],send:['Send the sealed file (2 actions)','ส่งแฟ้มลับของคนนี้ (ใช้ 2 แต้ม)'],sendd:['It goes to the Human Rights Commission, not to the press. A wrong name costs you credibility.','แฟ้มจะส่งถึงคณะกรรมการสิทธิมนุษยชนโดยตรง ไม่ผ่านสื่อ ถ้าส่งผิดคน คุณจะเสียความน่าเชื่อถือ'],locked:['The Commission wants two weeks before it reads another file.','คณะกรรมการขอเวลาสองสัปดาห์ ก่อนจะรับแฟ้มใหม่'],sent:['Your file is with the Commission. The money has slowed.','แฟ้มอยู่ในมือคณะกรรมการแล้ว เงินที่คอยหนุนหลังเริ่มติดขัด'],
+ good:['The Commission opens a case. Phones stop ringing in certain offices.','คณะกรรมการรับเรื่องไว้สอบสวน โทรศัพท์ในสำนักงานบางแห่งเงียบไปทันที'],bad:['The Commission sends it back. The evidence does not fit this person.','คณะกรรมการส่งแฟ้มคืน เพราะหลักฐานไม่ตรงกับคนนี้'],
+ needs:['Needs','ต้องมี'],again:['Play again','เล่นอีกครั้ง'],home:['Main menu','หน้าแรก'],quit:['Save and leave','บันทึกแล้วออกจากเกม'],best:['Best score','คะแนนสูงสุด'],points:['points','คะแนน'],was:['Behind it all:','ผู้อยู่เบื้องหลังทั้งหมดคือ'],
+ real:['This part is real','เรื่องนี้เกิดขึ้นจริง'],realf:['The country and people in this game are made up. Facts checked December 2026.','ประเทศและตัวละครในเกมเป็นเรื่องแต่ง ส่วนข้อเท็จจริงในกรอบนี้ตรวจสอบเมื่อธันวาคม 2026'],link:['See what Scarecrow Watch tracks in ASEAN','ดูข้อมูลอาเซียนที่ Scarecrow Watch เฝ้าติดตาม'],
+ stat:['Checks that worked','ตรวจสอบถูกวิธี'],stat2:['Warnings missed','สัญญาณเตือนที่รับมือไม่ทัน'],stat3:['False alarms raised','เตือนภัยผิดพลาด'],stat4:['Highest risk','จังหวัดที่เสี่ยงที่สุด'],empty:['Nothing open. Build ties, or end the week.','ไม่มีเรื่องค้างแล้ว ใช้แต้มที่เหลือสร้างความสัมพันธ์ หรือกดจบสัปดาห์ได้เลย'],noap:['No actions left this week.','สัปดาห์นี้ใช้แต้มหมดแล้ว'],
+ sndon:['Sound on','เปิดเสียง'],sndtap:['Tap for sound','แตะเพื่อเปิดเสียง'],sndplay:['Music is playing. Tap to turn it off.','เพลงกำลังเล่น แตะเพื่อปิด'],sndoff:['Sound off','ปิดเสียง'],start:['Begin','เริ่มงาน'],today:['Everyone who plays today gets this same case.','วันนี้ทุกคนที่เล่นจะได้โจทย์เดียวกัน']};
+const CRAFT=[['TH',['Thailand','ไทย'],['Prajam yam flower','ลายประจำยาม'],['ranat, wooden xylophone','ระนาด']],['LA',['Laos','ลาว'],['Hooked diamond of the sinh skirt','ลายข้าวหลามตัดมีขอ บนผ้าซิ่น'],['khaen, bamboo mouth organ','แคน']],['KH',['Cambodia','กัมพูชา'],['Krama check','ลายตาราง ผ้าขาวม้ากรอมา'],['chhing, small cymbals','ฉิ่ง']],['VN',['Viet Nam','เวียดนาม'],['Star of the Dong Son drum','ลายดาวกลองมโหระทึกดงเซิน'],['dan bau, one-string zither','ดั่นเบ่า พิณสายเดียว']],['MM',['Myanmar','เมียนมา'],['Acheik waves','ลายคลื่นอะเชะ'],['saung, arched harp','ซองเกาะ พิณโค้ง']],['MY',['Malaysia','มาเลเซีย'],['Bamboo shoot of songket cloth','ลายหน่อไม้ บนผ้าซงเก็ต'],['rebana, hand drum','รือบานา กลองมือ']],['SG',['Singapore','สิงคโปร์'],['Peranakan tile','ลายกระเบื้องเปอรานากัน'],['fiddle, as in dondang sayang songs','ไวโอลิน แบบในเพลงดนดังซายัง']],['ID',['Indonesia','อินโดนีเซีย'],['Kawung batik','ลายบาติกกาวุง'],['saron, gong and angklung','ซารอน ฆ้อง และอังกะลุง']],['BN',['Brunei','บรูไน'],['Air muleh scroll','ลายก้านขด “อาเยร์มูเละห์”'],['gulintangan, row of gongs','กูลินตางัน ฆ้องราว']],['PH',['Philippines','ฟิลิปปินส์'],['Yakan-style diamonds','ลายข้าวหลามตัดแบบชาวยาคาน'],['kulintang, row of gongs','กูลินตัง ฆ้องราว']],['TL',['Timor-Leste','ติมอร์-เลสเต'],['Hooks of tais cloth','ลายขอ บนผ้าไตส์'],['babadok, small hand drum','บาบาดก กลองมือเล็ก']]];
+const HINT=[['Tap a warning. Read it closely: the odd detail tells you how to check it.','แตะเรื่องที่แจ้งเข้ามา แล้วอ่านให้ละเอียด จุดที่ดูผิดสังเกตจะบอกใบ้ว่าควรตรวจสอบด้วยวิธีไหน'],['Confirmed. Now choose who to call. Each choice helps one side and annoys another.','ยืนยันแล้วว่าเป็นเรื่องจริง ทีนี้เลือกว่าจะรับมืออย่างไร แต่ละทางทำให้ฝ่ายหนึ่งพอใจ แต่อีกฝ่ายอาจไม่พอใจ'],['Tap a dark province to post a scarecrow there.','แตะจังหวัดที่มีความเสี่ยงสูง เพื่อตั้งหุ่นไล่กาไว้ที่นั่น'],['Out of actions. End the week.','แต้มหมดแล้ว กดจบสัปดาห์ได้เลย']];
+const OUT={quiet:[['The official sighs, then picks up a second phone.','เจ้าหน้าที่ถอนหายใจ แล้วหยิบโทรศัพท์อีกเครื่องขึ้นมา'],['“I never got this call,” he says. By evening the order is gone.','“ถือว่าผมไม่เคยได้รับสายนี้นะ” เขาบอก แล้วตกเย็น คำสั่งนั้นก็ถูกยกเลิก']],net:[['Drums, then doors, then boats. Everyone knows before dark.','เสียงกลองดังขึ้น ตามด้วยเสียงเคาะประตู แล้วเรือก็ออกไปบอกต่อ ทุกคนรู้ข่าวก่อนมืด'],['Grandmothers turn out to be the fastest network in the country.','กลายเป็นว่าเครือข่ายที่เร็วที่สุดในประเทศคือบรรดาคุณยาย']],pub:[['The report is on every bus by noon. The Ministry “regrets the tone”.','เที่ยงวัน ผู้คนบนรถเมล์ทุกคันก็ได้อ่านรายงาน ส่วนกระทรวงแถลงว่า “เสียใจกับถ้อยคำที่ใช้”'],['Two signatures, no names of victims, every source protected. It holds.','มีผู้ลงนามสองคน ไม่ระบุชื่อเหยื่อ และปกป้องแหล่งข่าวทุกราย รายงานฉบับนี้ไม่มีใครหักล้างได้']],asean:[['A neighbour’s ambassador asks one polite question at dinner. It is enough.','ทูตประเทศเพื่อนบ้านเอ่ยถามอย่างสุภาพเพียงข้อเดียวกลางโต๊ะอาหาร แค่นั้นก็เพียงพอ'],['Three capitals call on the same morning. What a coincidence.','รัฐบาลสามประเทศโทรมาในเช้าวันเดียวกัน ช่างบังเอิญเสียจริง']]};
+const END={win:{S:['The best harvest in years','ข้าวงามที่สุดในรอบหลายปี'],A:['The fields stand','ท้องนายังอยู่ครบ'],B:['A thin harvest, but a harvest','ข้าวได้น้อย แต่ก็ยังได้เกี่ยว'],C:['By one night','รอดมาได้อย่างหวุดหวิด']},
+ wint:['Trucks go home empty. Children cut the last row of rice. Nobody will write about the thing that did not happen, and that is how you know it worked.','รถบรรทุกกลับไปมือเปล่า เด็กๆ ช่วยกันเกี่ยวข้าวแถวสุดท้าย จะไม่มีใครเขียนถึงเหตุการณ์ที่ไม่ได้เกิดขึ้น และนั่นแหละคือเครื่องพิสูจน์ว่างานของคุณสำเร็จ'],
+ risk:[['No one was left to call','ไม่เหลือใครให้โทรหาแล้ว'],['It began before dawn in {p}. Every sign had been there: the words, the lists, the silence. You go back to the first page of your notes, and start again, so that the next team sees it sooner.','เหตุร้ายเริ่มขึ้นก่อนฟ้าสางที่{p} ทั้งที่มีสัญญาณเตือนมาครบทุกอย่าง ทั้งถ้อยคำ รายชื่อ และความเงียบ คุณเปิดสมุดบันทึกกลับไปหน้าแรก แล้วเริ่มทบทวนใหม่ทั้งหมด เพื่อให้ทีมต่อไปมองเห็นได้เร็วกว่านี้']],
+ access:[['The office is sealed','สำนักงานถูกสั่งปิด'],['A paper on the door, a chain on the gate. You pushed the officials until no one inside would speak for you.','มีหมายปิดอยู่บนประตู และโซ่คล้องอยู่ที่รั้ว คุณกดดันภาครัฐหนักเกินไป จนไม่เหลือใครข้างในที่กล้าพูดแทนคุณ']],
+ trust:[['Nobody calls any more','ไม่มีใครโทรมาอีกแล้ว'],['The phone is quiet. The people you wanted to protect have stopped telling you things.','โทรศัพท์เงียบสนิท คนที่คุณตั้งใจจะปกป้อง ไม่ไว้ใจเล่าอะไรให้คุณฟังอีกแล้ว']],
+ cred:[['Nobody believes you','ไม่มีใครเชื่อคุณอีกแล้ว'],['Too many alarms, too few of them true. When the real one comes, people scroll past it.','คุณเตือนภัยบ่อยเกินไป แต่เป็นเรื่องจริงน้อยเกินไป พอภัยจริงมาถึง ผู้คนก็แค่เลื่อนผ่าน']]};
+const POLY={hill:'260,60 420,50 520,66 480,240 330,230',border:'520,66 590,80 690,170 700,300 560,370 480,240',plain:'120,110 260,60 330,230 300,420 110,390 80,240',cap:'330,230 480,240 560,370 500,500 400,520 300,420',delta:'300,420 400,520 370,670 240,620 170,500 110,390',coast:'560,370 700,300 650,420 610,540 500,640 370,670 400,520 500,500'};
+const $=i=>document.getElementById(i),dlg=$('dlg'),G=Game,KEY='bth1';
+let L=(navigator.language||'').startsWith('th')?1:0,mute=false,sfx=true,best=0,sel=null,after=null,busy=null;
+const t=k=>UI[k][L],x=a=>a[L],mem={get(k){try{return JSON.parse(localStorage.getItem(KEY+k))}catch(e){return null}},set(k,v){try{localStorage.setItem(KEY+k,JSON.stringify(v))}catch(e){}}};
+const im=i=>`c${String(i).padStart(2,'0')}.jpg`;
+// sound: three music layers that loop together, plus short effects. Starts after the first tap.
+const LOOP=92.16,PRE=.25,LV={base:.5,melody:.52,tension:0};let ac,bus,fxb,gn={},buf={},mus=true;
+const load=n=>fetch(`${n}.mp3`).then(r=>r.arrayBuffer()).then(b=>new Promise((y,z)=>ac.decodeAudioData(b,y,z))).then(b=>buf[n]=b);
+// Phones only let sound start inside a finished tap (touchend or click), so wake() runs on those.
+// silent.mp3 as a media element makes iPhones treat the game as media, so the ring/silent switch does not mute it.
+let hush=null,plain=null;
+function wake(){
+ try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+ if(!hush){hush=new Audio('silent.mp3');hush.loop=true}if(hush.paused&&!document.hidden)hush.play().catch(()=>{});
+ if(plain&&plain.paused&&!mute&&mus)plain.play().catch(()=>{});
+ if(ac){if(ac.state!=='running'&&!document.hidden)ac.resume().then(lamp,()=>{});return}
+ const C=window.AudioContext||window.webkitAudioContext;if(!C){fallback();return}
+ try{ac=new C();ac.onstatechange=lamp;bus=ac.createGain();fxb=ac.createGain();bus.gain.value=0;bus.connect(ac.destination);fxb.connect(ac.destination);
+ const z=ac.createBufferSource();z.buffer=ac.createBuffer(1,1,22050);z.connect(ac.destination);z.start(0);ac.resume().then(lamp,()=>{});
+ ['tap','good','bad','bell','crow','win','lose'].forEach(n=>load(n).catch(()=>{}));
+ Promise.all(Object.keys(LV).map(load)).then(()=>{const at=ac.currentTime+.1;for(const n in LV){const q=ac.createBufferSource(),g=ac.createGain();q.buffer=buf[n];q.loop=true;q.loopStart=PRE;q.loopEnd=PRE+LOOP;g.gain.value=LV[n];q.connect(g).connect(bus);q.start(at,PRE);gn[n]=g}mix()}).catch(fallback)}catch(e){fallback()}}
+// if the layered music cannot load, play the mixed track with a plain audio element
+function fallback(){if(plain)return;plain=new Audio('theme.mp3');plain.loop=true;plain.volume=.6;if(!mute&&mus)plain.play().catch(()=>{})}
+function lamp(){const b=$('snd');if(b)b.textContent=mute?t('sndon'):ac&&ac.state==='running'||plain?t('sndoff'):t('sndtap');const m=$('sndline');if(m)m.textContent=mute?t('sndon'):ac&&ac.state==='running'||plain?t('sndplay'):t('sndtap')}
+const ramp=(p,v,t=1.6)=>{try{p.cancelScheduledValues(ac.currentTime);p.setTargetAtTime(v,ac.currentTime,t/3)}catch(e){}};
+let duck=0;function mix(){if(plain){mute||!mus?plain.pause():plain.play().catch(()=>{})}if(!gn.base)return;const on=!$('game').hidden&&G.S&&!G.S.over,m=on?Math.max(...Object.values(G.S.risk)):0,h=clamp((m-42)/42,0,1);ramp(gn.tension.gain,h*.62);ramp(gn.melody.gain,.52-h*.2);ramp(gn.base.gain,.5-h*.08);ramp(bus.gain,mute||!mus?0:Date.now()<duck?.12:dlg.open?.55:.8)}
+const play=(n,v=.6)=>{if(mute||!sfx||!ac||!buf[n])return;try{const q=ac.createBufferSource(),g=ac.createGain();q.buffer=buf[n];g.gain.value=v;q.connect(g).connect(fxb);q.start()}catch(e){}};
+const snd={tap(){play('tap',.5)},good(){play('good')},bad(){play('bad',.7)},crow(){play('crow',.5)},bell(){play('bell',.7)},end(w){duck=Date.now()+8500;play(w?'win':'lose',.9);mix();setTimeout(mix,8700)}};
+for(const e of ['touchend','pointerup','click','keydown'])document.addEventListener(e,wake,true);document.addEventListener('visibilitychange',()=>{if(document.hidden){hush&&hush.pause();plain&&plain.pause();ac&&ac.suspend()}else if(ac)ac.resume().then(lamp,()=>{})});
+const save=()=>mem.set('save',{S:G.S,busy});
+function show(h,done){dlg.innerHTML=h.replace(/(<img class="art"[^>]*>)/,'$1<div class="weave"></div>');if(!dlg.querySelector('.weave'))dlg.insertAdjacentHTML('afterbegin','<div class="weave"></div>');after=done||null;if(!dlg.open)dlg.showModal();dlg.scrollTop=0;const f=dlg.querySelector('h2');if(f){f.tabIndex=-1;f.style.outline='none';f.focus()}mix()}
+function shut(){dlg.close();mix()}
+dlg.addEventListener('cancel',e=>{e.preventDefault();if(!dlg.querySelector('[data-hold]'))go('close')});
+const fxs=r=>r&&r.length?`<ul class="fx">${r.map(([k,v])=>k==='clue'?`<li class="cl">${t('clue')}</li>`:`<li class="${(PROV[k]?v>0:v<0)?'bad':''}">${PROV[k]?x(PROV[k].n)+' · '+t('risk'):t(k)} ${v>0?'+':'−'}${Math.abs(v)}</li>`).join('')}</ul>`:'';
+const tag=d=>`<span class="tag" style="background:${FIELD[d.f].c}">${x(FIELD[d.f].n)}</span>`;
+function lang(l){L=l;mem.set('lang',l);document.documentElement.lang=l?'th':'en';document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));document.querySelectorAll('[data-l]').forEach(e=>e.setAttribute('aria-pressed',e.dataset.l==l));
+ $('lv').innerHTML=['calm','tense','storm'].map(k=>`<button data-go="new" data-v="${k}">${t(k)}<small>${t(k+'2')}</small></button>`).join('');const s=mem.get('save');$('cont').hidden=!(s&&s.S&&!s.S.over);if(s&&s.S)$('cont').textContent=`${t('cont')} ${s.S.week}`;$('word').src=l?'title-th.png':'title-en.png';$('word').alt=t('name');$('best').textContent=best?`${t('best')} ${best}`:'';lamp()}
+function draw(){const S=G.S;if(!S)return;$('wk').textContent=`${t('week')} ${S.week} ${t('of')}`;
+ $('meters').innerHTML=['access','trust','cred'].map(m=>`<button data-go="team"><span>${t(m)}<b>${Math.round(S[m])}</b></span><i class="bar"><i style="width:${S[m]}%;background:${S[m]<25?'#c9614c':{access:'#6d9ab8',trust:'#7ba56c',cred:'#d0a047'}[m]}"></i></i></button>`).join('');
+ const A=Math.max(LEVEL[S.level].ap,S.ap);$('ap').innerHTML=`<div>${Array.from({length:A},(_,i)=>`<i class="${i<S.ap?'on':''}"></i>`).join('')}</div>${t('ap')} ${S.ap}`;
+ $('book').textContent=`${t('book')} ${S.clues.length?`(${S.clues.length})`:''}`;$('end').classList.toggle('main',S.ap===0||!S.sig.length||S.week>1);
+ let h='<img class="bg" src="map.jpg" alt=""><svg viewBox="0 0 800 720">'+Object.keys(PROV).map(p=>`<polygon points="${POLY[p]}" tabindex="0" role="button" aria-label="${x(PROV[p].n)}, ${t('risk')} ${S.risk[p]}" data-go="prov" data-v="${p}" fill="${S.risk[p]>=70?'#a8402f':'#b8674a'}" fill-opacity="${Math.max(0,(S.risk[p]-25)/140).toFixed(2)}"/>`).join('')+'</svg>';
+ for(const p in PROV){const [a,b]=PROV[p].c,n=Math.floor(S.risk[p]/18),l=(q,w)=>`left:${(q/8).toFixed(1)}%;top:${(w/7.2).toFixed(1)}%`;
+  for(let i=0;i<n;i++)h+=`<img class="cr" alt="" src="crow.png" style="${l(a-78+(i*47)%128,b-88+(i*31)%64)};animation-delay:${-i*.7}s${i%2?';scale:-1 1':''}">`;
+  if(S.mon.includes(p))h+=`<img class="sc" alt="" src="scare.png" style="${l(a+62,b+52)}">`;h+=`<div class="lb" style="${l(a,b+34)}">${x(PROV[p].n)} <b>${S.risk[p]}</b></div>`;
+  S.sig.filter(s=>s.p===p).forEach((s,i)=>h+=`<button class="pin ${s.st}" data-go="sig" data-v="${s.id}" aria-label="${x(SIG[s.k].t).replace(/"/g,'')}" style="${l(a-26+i*54,b+4)}"><i><b>${s.st==='new'?'?':s.st==='true'?'!':'×'}</b></i></button>`)}
+ $('map').innerHTML=h;
+ $('list').innerHTML=S.sig.length?S.sig.slice().sort((a,b)=>b.age-a.age).map(s=>{const d=SIG[s.k];return `<button class="sig" data-go="sig" data-v="${s.id}"><img src="${im(d.i)}" alt=""><div><strong>${x(d.t)}</strong><small>${x(PROV[s.p].n)} · ${t(s.st)}<br>${s.age?`<b style="color:#9c2f22">${t('left1')}</b>`:t('left2')}</small></div></button>`}).join(''):`<p>${t('empty')}</p>`;
+ const hi=S.week>2?null:S.ap===0?3:S.sig.some(s=>s.st==='true')?1:S.week===2&&!S.mon.length?2:0;$('hint').hidden=hi===null;if(hi!==null)$('hint').textContent=x(HINT[hi]);save();mix()}
+const chs=(s)=>{const d=SIG[s.k],S=G.S;return Object.keys(CH).map(k=>{const c=CH[k],off=S.ap<1||(c.lev&&S.lev<1);const cost=Object.entries(c.d).map(([m,v])=>`${t(m)} ${v>0?'+':'−'}${Math.abs(v)}`).join(', ');return `<button class="c ${c.best.includes(d.f)?'ok':''}" ${off?'disabled':''} data-go="act" data-v="${k}">${x(c.n)}${c.best.includes(d.f)?` <em>${t('strong')}</em>`:''}<small>${t('risk')} −${G.preview(s.id,k)} · ${cost}${c.lev?` · ${t('needlev')} (${S.lev})`:''}</small></button>`}).join('')};
+function sigSheet(msg){const S=G.S,s=G.sig(sel),d=SIG[s.k];let b='';
+ if(s.st==='new')b=`${msg||''}<h3>${t('check')}</h3><div class="two">${Object.keys(METHOD).map(m=>{const o=s.tried.includes(m);return `<button class="c ${o?'no':''}" ${o||S.ap<1?'disabled':''} data-go="check" data-v="${m}">${x(METHOD[m].n)}<small>${o?t('tried'):x(METHOD[m].d)}</small></button>`}).join('')}</div><details><summary style="padding:10px 0;font-weight:700;cursor:pointer">${t('now')}</summary><p style="margin-bottom:8px">${t('nowd')}</p>${chs(s)}</details>`;
+ if(s.st==='true')b=`<div class="found"><b>${t('isreal')}</b> ${x(d.v)}</div>${msg||''}<h3>${t('act')}</h3>${chs(s)}`;
+ if(s.st==='false')b=`<div class="found f"><b>${t('isfalse')}</b> ${x(d.v)}</div>${msg||''}<button class="c ok" ${S.ap<1?'disabled':''} data-go="debunk">${t('debunk')}<small>${t('cred')} +5, ${t('trust')} +2, ${t('risk')} −6</small></button>`;
+ show(`<img class="art" src="${im(d.i)}" alt=""><div class="in"><div>${tag(d)} ${x(PROV[s.p].n)} · ${s.age?t('left1'):t('left2')}</div><h2>${x(d.t)}</h2><p>${x(d.o)}</p>${S.ap<1?`<p><b>${t('noap')}</b></p>`:''}${b}<div class="two">${s.st!=='false'?'':`<button class="c" data-go="drop">${t('drop')}</button>`}<button class="c" data-go="close">${t('close')}</button></div></div>`)}
+function result(img,title,text,fx,cls,next){show(`<img class="art" src="${img}" alt=""><div class="in"><h2>${title}</h2><p>${text}</p>${fxs(fx)}<button class="c main" data-go="${next||'close'}">${t('back')}</button></div>`)}
+function book(m){const S=G.S,q=SUS.find(s=>s.id===sel);show(`<div class="in"><h2>${t('bookh')}</h2><p>${t('bookd')}</p>${m||''}${S.clues.length?`<ul class="cl">${S.clues.map(c=>`<li>${x(CLUE[c])}</li>`).join('')}</ul>`:`<p><b>${t('noclue')}</b></p>`}
+ <div class="sus">${SUS.map(s=>`<button class="${S.out.includes(s.id)?'x':''} ${sel===s.id?'sel':''}" data-go="pick" data-v="${s.id}" aria-pressed="${sel===s.id}"><img src="${s.id}.jpg" alt=""><span><strong>${x(s.n)}</strong>${s.a.map((a,i)=>`${x(CAT[i])} ${x(ATT[a])}`).join('<br>')}</span></button>`).join('')}</div>
+ ${S.file?`<div class="found">${t('sent')}</div>`:q?`<h3>${x(q.n)}</h3><button class="c" data-go="cross">${t(S.out.includes(q.id)?'uncross':'cross')}</button><button class="c main" ${S.ap<2||S.lock>S.week?'disabled':''} data-go="file">${t('send')}</button><p>${S.lock>S.week?t('locked'):t('sendd')}</p>`:''}<button class="c" data-go="close">${t('close')}</button></div>`)}
+function story(s){busy={story:s.id};save();snd.bell();show(`<div class="in" data-hold><div class="who"><img src="${s.who}.jpg" alt=""><h2 style="font-size:21px">${x(CAST[s.who])}</h2></div><p style="font-size:18px">${x(s.t)}</p>${s.c.map((c,i)=>{const ok=G.can(c);return `<button class="c" ${ok?'':'disabled'} data-go="choose" data-v="${i}">${x(c.t)}${ok?'':`<small>${t('needs')} ${Object.entries(c.need).map(([k,v])=>`${t(k)} ${v}`).join(', ')}</small>`}</button>`}).join('')}</div>`)}
+function tell(){const s=G.story();if(s)story(s);else{busy=null;shut();draw()}}
+function endgame(){const S=G.S,o=S.over,r=G.score(),w=o.k==='win',b=SUS.find(s=>s.id===S.boss);if(r.pts>best){best=r.pts;mem.set('best',best)}save();snd.end(w);
+ const f=w?(S.log[0]||'S'):(o.k==='risk'?'A':o.k==='cred'?'H':'S'),fk=S.log.length?S.log.slice().sort((a,c)=>S.log.filter(z=>z===c).length-S.log.filter(z=>z===a).length)[0]:f;
+ show(`<img class="art" src="${w?'win':'lose'}.jpg" alt=""><div class="in" data-hold><h2>${w?x(END.win[r.g]):x(END[o.k][0])}</h2><p>${(w?x(END.wint):x(END[o.k][1])).replace('{p}',o.p?x(PROV[o.p].n):'')}</p>${w?`<div style="display:flex;gap:16px;align-items:center"><span class="big">${r.g}</span><b style="font-size:20px">${r.pts} ${t('points')}</b></div>`:`<b>${r.pts} ${t('points')}</b>`}
+ <ul class="cl"><li>${t('stat')}: ${S.stat.right} / ${S.stat.checks}</li><li>${t('stat2')}: ${S.stat.late}</li><li>${t('stat3')}: ${S.stat.false}</li><li>${t('stat4')}: ${r.max}</li></ul>
+ <div class="who"><img src="${b.id}.jpg" alt=""><p>${t('was')}<br><b>${x(b.n)}</b></p></div>
+ <div class="found"><h3 style="margin:0 0 4px">${t('real')}</h3>${x(REAL[fk])}</div><a href="https://scarecrowwatch.org" target="_blank" rel="noopener"><img src="logo-dark.svg" alt="Scarecrow" style="width:210px;margin:4px auto"></a><p style="font-size:14.5px">${t('realf')} <a href="https://scarecrowwatch.org" target="_blank" rel="noopener">${t('link')}</a></p>
+ <button class="c main" data-go="new" data-v="${S.level}">${t('again')}</button><button class="c" data-go="home">${t('home')}</button></div>`)}
+function howto(first){show(`<img class="art" src="early.jpg" alt=""><div class="in"><h2>${first?['You run the watch','คุณคือหัวหน้าทีมเฝ้าระวัง'][L]:t('how')}</h2>
+ <p>${['Ravari is a small, made-up country in ASEAN. The harvest vote is twelve weeks away, and someone is paying to turn people against the Nermok of the hills. You lead a small independent team. You have no army and no law on your side, only facts, friends and timing.','ราวารีเป็นประเทศสมมติเล็กๆ ในอาเซียน อีกสิบสองสัปดาห์จะถึงวันเลือกตั้งในฤดูเกี่ยวข้าว และมีคนจ้างวานให้ปลุกปั่นความเกลียดชังต่อชาวเนินหมอกบนภูเขา คุณนำทีมอิสระเล็กๆ ที่ไม่มีทั้งกองทัพและอำนาจตามกฎหมาย มีเพียงข้อเท็จจริง มิตรสหาย และการเลือกจังหวะให้ถูก'][L]}</p>
+ <ul class="cl"><li>${['<b>Read and check.</b> Some reports are false. The odd detail in each one points to the right way to check it.','<b>อ่านและตรวจสอบ</b> บางเรื่องที่แจ้งเข้ามาไม่ใช่เรื่องจริง จุดที่ดูผิดสังเกตจะบอกใบ้ว่าควรตรวจสอบด้วยวิธีไหน'][L]}</li><li>${['<b>Choose who to call.</b> Officials, villagers, the public or the neighbours. Please one and you may lose another.','<b>เลือกวิธีรับมือ</b> จะพึ่งเจ้าหน้าที่รัฐ ชาวบ้าน สาธารณชน หรือประเทศเพื่อนบ้าน เอาใจฝ่ายหนึ่ง อาจต้องเสียอีกฝ่าย'][L]}</li><li>${['<b>Solve the case.</b> Clues rule suspects out. Send the right name to slow everything down.','<b>ไขคดี</b> ใช้เบาะแสตัดผู้ต้องสงสัยออกทีละคน ถ้าส่งแฟ้มถูกคน ความเสี่ยงจะเพิ่มช้าลงทุกจังหวัด'][L]}</li><li>${['<b>Hold on.</b> You lose if a province reaches 100 risk, or if any of your three meters hits zero.','<b>ประคองสถานการณ์</b> คุณจะแพ้ทันที ถ้ามีจังหวัดใดความเสี่ยงถึง 100 หรือค่าใดค่าหนึ่งในสามค่าด้านบนเหลือศูนย์'][L]}</li></ul>
+ ${first==='daily'?`<p><b>${t('today')}</b></p>`:''}<button class="c main" data-go="close">${first?t('start'):t('close')}</button></div>`)}
+function enter(){$('title').hidden=true;$('game').hidden=false;lamp();draw()}
+function resume(d){G.S=d.S;busy=d.busy;enter();if(G.S.over)return endgame();if(busy&&busy.story){const s=STORY.find(q=>q.id===busy.story);if(s&&!G.S.seen.includes(s.id))story(s)}else if(busy&&busy.week)tell()}
+const note=d=>G.S.log.push(d.f);
+function go(a,v){const S=G.S;snd.tap();({
+ new(){G.start(v,Math.floor(Math.random()*1e9));busy=null;if(dlg.open)shut();enter();if(!mem.get('seen')){mem.set('seen',1);howto(true)}},
+ daily(){const d=new Date();G.start('tense',d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate(),'daily');busy=null;enter();howto('daily')},
+ cont(){resume(mem.get('save'))},how(){howto()},home(){if(dlg.open)shut();$('game').hidden=true;$('title').hidden=false;lang(L);mix()},
+ close(){if(S&&S.over&&!$('game').hidden)return endgame();shut();if(!$('game').hidden)draw()},
+ sig(){sel=+v;sigSheet()},
+ check(){const r=G.check(sel,v);if(!r)return;if(!r.ok){snd.bad();sigSheet(`<div class="found f"><b>${t('wrong')}</b></div>`)}else{r.real?snd.crow():snd.good();sigSheet(r.clue?`<ul class="fx"><li class="cl">${t('clue')}</li></ul><p>${x(CLUE[r.clue])}</p>`:'')}},
+ act(){const s=G.sig(sel),d=SIG[s.k],r=G.act(sel,v);if(!r)return;note(d);r.wrong?snd.bad():snd.good();const o=OUT[v][S.week%2];result(r.wrong?'lose.jpg':{quiet:'law.jpg',net:'early.jpg',pub:'press.jpg',asean:'obs.jpg'}[v],x(CH[v].n),r.wrong?`${t('fooled')} ${x(d.v)}`:x(o),r.fx)},
+ debunk(){const r=G.debunk(sel);snd.good();result('press.jpg',t('isfalse'),['You show how the story was made, step by step. The crowd that was gathering goes home for dinner.','คุณอธิบายทีละขั้นว่าเรื่องนี้ถูกปั้นขึ้นมาอย่างไร ฝูงชนที่เริ่มรวมตัวกันจึงแยกย้ายกลับบ้านไปกินข้าวเย็น'][L],r)},
+ drop(){G.drop(sel);go('close')},
+ prov(){sel=v;const on=S.mon.includes(v),r=S.risk[v];show(`<div class="in"><h2>${x(PROV[v].n)}</h2><p>${x(PROV[v].d)}</p><div><b>${t('risk')} ${r} / 100</b><i class="bar" style="background:#d9c596"><i style="width:${r}%;background:var(--red)"></i></i></div>${S.sig.filter(s=>s.p===v).map(s=>`<button class="c" data-go="sig" data-v="${s.id}">${x(SIG[s.k].t)}<small>${t(s.st)}</small></button>`).join('')}<button class="c ok" data-go="mon" ${!on&&(S.ap<1||S.mon.length>2)?'disabled':''}>${t(on?'unpost':'post')}<small>${!on&&S.mon.length>2?t('full'):t('postd')}</small></button><button class="c" data-go="close">${t('close')}</button></div>`)},
+ mon(){if(G.monitor(sel))snd.bell();go('close')},
+ team(){show(`<div class="in"><h2>${t('teamh')}</h2><button class="c" ${S.ap<1?'disabled':''} data-go="tie" data-v="access">${t('meet')}<small>${t('meetd')}</small></button><button class="c" ${S.ap<1?'disabled':''} data-go="tie" data-v="trust">${t('sit')}<small>${t('sitd')}</small></button><p>${t('teamp')}</p><p><b>${t('lev')}: ${S.lev}</b></p><button class="c" data-go="close">${t('close')}</button></div>`)},
+ tie(){const r=G.bridge(v);snd.good();result(v==='access'?'law.jpg':'win.jpg',t(v==='access'?'meet':'sit'),v==='access'?['Two hours in a corridor, five minutes in the room. It is a start.','นั่งรอหน้าห้องสองชั่วโมง ได้คุยแค่ห้านาที แต่ก็ถือเป็นจุดเริ่มต้นที่ดี'][L]:['You bring nothing and stay late. Someone’s aunt decides you are too thin.','คุณไปมือเปล่า แล้วนั่งคุยจนดึก ป้าคนหนึ่งบ่นว่าคุณผอมเกินไป แล้วตักข้าวเพิ่มให้'][L],r)},
+ book(){if(!SUS.some(s=>s.id===sel))sel=null;book()},pick(){sel=sel===v?null:v;const y=dlg.scrollTop;book();dlg.scrollTop=sel?dlg.scrollHeight:y},cross(){const i=S.out.indexOf(sel);i<0?S.out.push(sel):S.out.splice(i,1);sel=null;book();save()},
+ file(){const r=G.sendFile(sel);if(!r)return;r.ok?snd.good():snd.bad();result(r.ok?'safe.jpg':'lose.jpg',x(SUS.find(s=>s.id===sel).n),t(r.ok?'good':'bad'),r.fx)},
+ end(){const bf={...S.risk},r=G.endWeek();snd.crow();const ups=Object.keys(PROV).filter(p=>S.risk[p]!==bf[p]).map(p=>[p,S.risk[p]-bf[p]]);r.filter(e=>e.k==='late').forEach(e=>note(SIG[e.x.k]));busy={week:1};draw();
+  show(`<div class="in" data-hold><h2>${t('rep')}</h2>${r.length?r.map(e=>e.k==='boss'?`<div class="found f">${t('bossr')}</div>`:`<div class="sig"><img src="${im(SIG[e.x.k].i)}" alt=""><div><strong>${x(SIG[e.x.k].t)}</strong><small>${x(PROV[e.x.p].n)} · ${t(e.k)}</small></div></div>`).join(''):`<p>${t('quietw')}</p>`}${fxs(ups)}<button class="c main" data-go="week">${t('next')}</button></div>`)},
+ week(){if(S.over)return endgame();tell()},
+ choose(){const s=STORY.find(q=>q.id===busy.story),c=s.c[v],r=G.choose(s,+v);busy=null;save();show(`<div class="in" data-hold><div class="who"><img src="${s.who}.jpg" alt=""><h2 style="font-size:21px">${x(c.t)}</h2></div><p style="font-size:18px">${x(c.o)}</p>${fxs(r)}<button class="c main" data-go="close">${t('next')}</button></div>`)},
+ menu(){show(`<div class="in"><h2>${t('menu')}</h2><button class="c" data-go="how">${t('how')}</button><button class="c" data-go="craft">${t('craft')}</button><div class="two"><button class="c" data-go="mus">${t(mus?'muson':'musoff')}</button><button class="c" data-go="sfx">${t(sfx?'fxon':'fxoff')}</button></div><button class="c" data-go="home">${t('quit')}</button><div class="two"><button class="c" data-go="lang" data-v="0">English</button><button class="c" data-go="lang" data-v="1">ไทย</button></div><button class="c" data-go="close">${t('close')}</button></div>`)},
+ craft(){show(`<div class="in"><h2>${t('craft')}</h2><p>${t('craftd')}</p><ul class="pat">${CRAFT.map(c=>`<li><img src="m-${c[0]}.svg" alt=""><div><b>${x(c[1])}</b>${x(c[2])}<br>${x(c[3])}</div></li>`).join('')}</ul><button class="c main" data-go="close">${t('close')}</button></div>`)},
+ mus(){mus=!mus;if(mus)mute=false;mem.set('mus',mus);mem.set('mute',mute);mix();go('menu')},sfx(){sfx=!sfx;if(sfx)mute=false;mem.set('sfx',sfx);mem.set('mute',mute);go('menu')},
+ lang(){lang(+v);draw();go('menu')},snd(){mute=!mute;mem.set('mute',mute);mix();lamp()}
+ })[a]()}
+let was='';document.addEventListener('touchstart',()=>was=$('sndline').textContent,true);document.addEventListener('mousedown',()=>was=$('sndline').textContent,true);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b&&!b.disabled)return go(b.dataset.go,b.dataset.v);const l=e.target.closest('[data-l]');if(l)return lang(+l.dataset.l);const i=e.target.closest('button');if(i&&['daily','how','craft','team','book','end','menu','snd','cont'].includes(i.id))go(i.id);else if(i&&i.id==='sndline'&&was!==t('sndtap'))go('snd')});
+$('map').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.dataset.go){e.preventDefault();go(e.target.dataset.go,e.target.dataset.v)}});
+best=mem.get('best')||0;mute=!!mem.get('mute');mus=mem.get('mus')!==false;sfx=mem.get('sfx')!==false;const ml=mem.get('lang');lang(ml===0||ml===1?ml:L);
+const hot=window.claude&&window.claude.hot,boot=d=>{if(d&&d.S&&!$('game').hidden===false&&d.on)resume(d)};
+if(hot){hot.snapshot&&hot.snapshot(()=>({S:G.S,busy,on:!$('game').hidden}));hot.ready?hot.ready(boot):boot(hot.data)}
+
+// ---- install as an app + play offline ----
+{const b=$('inst'),alone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true,ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1;let ask=null;
+const T={b:['Install as an app','ติดตั้งเป็นแอป'],h:['Play it like an app','เล่นแบบแอปในเครื่อง'],o:['After the first visit it also works without internet.','เปิดครั้งแรกให้โหลดครบก่อน แล้วครั้งต่อไปเล่นได้แม้ไม่มีเน็ต'],
+i:[['Open this page in Safari.','Tap the Share button.','Choose “Add to Home Screen”, then “Add”.'],['เปิดหน้านี้ใน Safari','กดปุ่มแชร์','เลือก “เพิ่มไปยังหน้าจอโฮม” แล้วกด “เพิ่ม”']],
+a:[['Open this page in Chrome.','Tap the ⋮ menu.','Choose “Install app” or “Add to Home screen”.'],['เปิดหน้านี้ใน Chrome','กดเมนู ⋮','เลือก “ติดตั้งแอป” หรือ “เพิ่มลงในหน้าจอหลัก”']],c:['Close','ปิด']};
+const label=()=>{b.textContent=T.b[L];b.hidden=alone};label();new MutationObserver(label).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e});addEventListener('appinstalled',()=>{b.style.display='none'});
+b.addEventListener('click',()=>{if(ask){ask.prompt();ask=null;return}show(`<div class="in"><h2>${T.h[L]}</h2><ol style="padding-left:22px;margin:0;line-height:1.8">${T[ios?'i':'a'][L].map(q=>`<li>${q}</li>`).join('')}</ol><p>${T.o[L]}</p><button class="c" data-go="close">${T.c[L]}</button></div>`)});
+if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
+}
+</script>
+</body>
+</html>
