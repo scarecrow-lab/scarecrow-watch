@@ -2,6 +2,14 @@
   "note": "Lab-maintained log of what changed on scarecrowwatch.org. Herald reads this for the bulletin's platform paragraph. Newest first. Add an entry whenever a feature ships or a data change is worth telling readers about.",
   "updates": [
     {
+      "date": "2026-12-24",
+      "kind": "feature",
+      "title": "Learn page and the Before the Harvest training simulation",
+      "summary": "A new Learn page (scarecrowwatch.org/learn.html, also in the dashboard menu) gathers learning tools. First is Before the Harvest, a training simulation in English and Thai set in Ravari, a fictional ASEAN country: players check reports, some false, decide when and how to act, protect sources and keep trust. Real Southeast Asian cases appear only at the end. It is not a Scarecrow Watch assessment. The page also links the PREVENT guide.",
+      "url": "https://scarecrowwatch.org/learn.html",
+      "announce": "hold: soft launch for 1-2 weeks of feedback; do not mention in bulletins until the Lab changes this note"
+    },
+    {
       "date": "2026-12-19",
       "kind": "feature",
       "title": "Incitement & dehumanisation box on every country page",
