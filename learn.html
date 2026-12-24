@@ -80,14 +80,14 @@ a:focus-visible,button:focus-visible,select:focus-visible,[tabindex]:focus-visib
 .skip-link:focus{ left:0; }
 @media (prefers-reduced-motion: reduce){ *{ animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; scroll-behavior:auto !important; } }
 .lcard{ display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:0; background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden; box-shadow:var(--shadow); margin-bottom:16px; text-decoration:none; color:inherit; }
-.lcard img{ width:100%; height:100%; object-fit:cover; display:block; min-height:220px; }
+.lcard img{ width:100%; height:100%; object-fit:cover; object-position:50% 88%; display:block; min-height:220px; }
 .lcard .b{ padding:22px 24px; }
 .lcard h2{ font-family:var(--serif); font-size:22px; margin:6px 0 8px; color:var(--ink); }
 .lcard p{ color:var(--ink-dim); font-size:14px; margin:0 0 10px; }
 .lcard .go{ display:inline-block; margin-top:6px; background:var(--gold); color:#14181f; font:600 13px var(--sans); padding:9px 16px; border-radius:999px; }
 .lcard.small{ grid-template-columns:1fr; }
-.disc{ font-size:12.5px; color:var(--ink-faint); border-left:2px solid var(--line); padding-left:10px; margin:16px 0 0; }
-@media (max-width:700px){ .lcard{ grid-template-columns:1fr; } .lcard img{ min-height:180px; max-height:240px; } }
+.lcard .disc{ font-size:12.5px; color:var(--ink-faint); border-left:2px solid var(--line); padding-left:10px; margin:24px 0 0; }
+@media (max-width:700px){ .lcard{ grid-template-columns:1fr; } .lcard img{ min-height:260px; max-height:300px; } }
 </style>
 </head>
 <body>
