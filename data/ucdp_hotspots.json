@@ -1,37 +1,37 @@
 {
-  "generated": "2026-12-23T02:49:12+00:00",
-  "window_from": "2025-12-23",
+  "generated": "2026-12-24T00:48:07+00:00",
+  "window_from": "2025-12-24",
   "source": "UCDP Georeferenced Event Dataset (Candidate)",
   "note": "Recorded deaths by place over the last 12 months. Past events, not a forecast.",
   "countries": {
     "Myanmar": {
-      "deaths": 1729,
-      "events": 486,
+      "deaths": 1722,
+      "events": 485,
       "by_type": {
-        "state_based": 1591,
+        "state_based": 1584,
         "non_state": 5,
         "one_sided": 133
       },
       "areas": [
         {
           "area": "Sagaing",
-          "deaths": 365,
-          "share": 0.211
+          "deaths": 358,
+          "share": 0.208
         },
         {
           "area": "Rakhine",
           "deaths": 298,
-          "share": 0.172
+          "share": 0.173
         },
         {
           "area": "Magway",
           "deaths": 215,
-          "share": 0.124
+          "share": 0.125
         },
         {
           "area": "Mandalay",
           "deaths": 199,
-          "share": 0.115
+          "share": 0.116
         },
         {
           "area": "Bago",
@@ -51,7 +51,7 @@
         {
           "area": "Chin",
           "deaths": 89,
-          "share": 0.051
+          "share": 0.052
         }
       ],
       "cells": [
@@ -98,13 +98,6 @@
           "y": 248.2
         },
         {
-          "lat": 22.25,
-          "lon": 95.75,
-          "deaths": 54,
-          "x": 99.4,
-          "y": 155.7
-        },
-        {
           "lat": 24.25,
           "lon": 97.25,
           "deaths": 52,
@@ -117,6 +110,13 @@
           "deaths": 51,
           "x": 70.5,
           "y": 238.0
+        },
+        {
+          "lat": 22.25,
+          "lon": 95.75,
+          "deaths": 47,
+          "x": 99.4,
+          "y": 155.7
         },
         {
           "lat": 20.75,
@@ -478,10 +478,10 @@
       ]
     },
     "Thailand": {
-      "deaths": 52,
-      "events": 35,
+      "deaths": 49,
+      "events": 34,
       "by_type": {
-        "state_based": 52,
+        "state_based": 49,
         "non_state": 0,
         "one_sided": 0
       },
@@ -489,22 +489,17 @@
         {
           "area": "Narathiwat",
           "deaths": 23,
-          "share": 0.442
+          "share": 0.469
         },
         {
           "area": "Pattani",
           "deaths": 20,
-          "share": 0.385
+          "share": 0.408
         },
         {
           "area": "Yala",
           "deaths": 6,
-          "share": 0.115
-        },
-        {
-          "area": "Sa Kaeo",
-          "deaths": 3,
-          "share": 0.058
+          "share": 0.122
         }
       ],
       "cells": [
@@ -542,21 +537,14 @@
           "deaths": 3,
           "x": 215.2,
           "y": 485.3
-        },
-        {
-          "lat": 13.75,
-          "lon": 102.75,
-          "deaths": 3,
-          "x": 234.5,
-          "y": 328.4
         }
       ]
     },
     "Philippines": {
-      "deaths": 146,
-      "events": 44,
+      "deaths": 141,
+      "events": 43,
       "by_type": {
-        "state_based": 134,
+        "state_based": 129,
         "non_state": 7,
         "one_sided": 5
       },
@@ -564,42 +552,42 @@
         {
           "area": "Negros Occidental",
           "deaths": 31,
-          "share": 0.212
+          "share": 0.22
         },
         {
           "area": "Cotabato",
           "deaths": 24,
-          "share": 0.164
+          "share": 0.17
         },
         {
           "area": "Unknown area",
           "deaths": 20,
-          "share": 0.137
+          "share": 0.142
         },
         {
           "area": "Lanao del Sur",
           "deaths": 14,
-          "share": 0.096
+          "share": 0.099
         },
         {
           "area": "Maguindanao del Sur",
           "deaths": 11,
-          "share": 0.075
+          "share": 0.078
         },
         {
           "area": "Maguindanao del Norte",
           "deaths": 7,
-          "share": 0.048
-        },
-        {
-          "area": "Camarines Sur",
-          "deaths": 7,
-          "share": 0.048
+          "share": 0.05
         },
         {
           "area": "Surigao del Sur",
           "deaths": 6,
-          "share": 0.041
+          "share": 0.043
+        },
+        {
+          "area": "Agusan del Sur",
+          "deaths": 4,
+          "share": 0.028
         }
       ],
       "cells": [
@@ -658,13 +646,6 @@
           "deaths": 5,
           "x": 601.4,
           "y": 268.4
-        },
-        {
-          "lat": 13.75,
-          "lon": 123.75,
-          "deaths": 5,
-          "x": 640.0,
-          "y": 328.4
         },
         {
           "lat": 9.75,

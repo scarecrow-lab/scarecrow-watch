@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T02:49:12+00:00",
+  "generated": "2026-12-24T00:48:07+00:00",
   "started": "2026-12-19",
   "window_days": 28,
   "note": "Reports ABOUT hate speech, incitement and dehumanisation in each country, from monitors, UN bodies, rights groups and news. We do not collect or show the posts themselves and never name accounts. Narrative, target and severity tags are assigned automatically from titles and may be wrong. Articles on the same story share a 'story' id. Reports about hate-speech laws used to arrest or charge people are kept apart (bucket 'enforcement') and not counted as incitement. No trend claims before 8 weeks of data. This layer never changes risk scores.",
@@ -37,7 +37,7 @@
         "tier": 3,
         "bucket": "report",
         "via": "",
-        "story": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaXpnNzBydkE5RlQ0TWdaMnBXVV9ZdUlFX0FReUZ2OWpKVG1pYUNUUVRIRFhTanR4b0JvUko2WmdwendRQ1VLOEQzNThOS2dGV1BzVUtIRGQ3WVA3aVZZSk5Bd3RFYlhJSms2Ml93QUk4RUVmN0hpc3Z3NzcybkxQcTd4NVZLVGlSWE1xckpMNXRHbW9iNm11TmZEQTJlY2hrV1pWaFRNSlFSWExicFJOUHJDWDJqeWFVRHFnUEpHaVM3aUM1?oc=5"
+        "story": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3RYSnRKSTREZHF5MC1oa1NZTDVEN3MycldoWjc5ZFRpYnVFeExndENpaVM0VE9vZXpWSEt4cmFIa1ZDSTh3Rk5BeVVtT3Z2MTdNT01KaG9JMlJlbEJ2NDZKYXFwNVJTUjNGZTAtQjFGV0VJZVd3dThTTzFNWUkzUnkxenp5NjZOV1FOUjZldDdqRTV0NllpTV9va1pDelB5T2NJMEpIcDFhQQ?oc=5"
       },
       {
         "country": "Myanmar",
@@ -53,7 +53,7 @@
         "tier": 2,
         "bucket": "report",
         "via": "",
-        "story": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaXpnNzBydkE5RlQ0TWdaMnBXVV9ZdUlFX0FReUZ2OWpKVG1pYUNUUVRIRFhTanR4b0JvUko2WmdwendRQ1VLOEQzNThOS2dGV1BzVUtIRGQ3WVA3aVZZSk5Bd3RFYlhJSms2Ml93QUk4RUVmN0hpc3Z3NzcybkxQcTd4NVZLVGlSWE1xckpMNXRHbW9iNm11TmZEQTJlY2hrV1pWaFRNSlFSWExicFJOUHJDWDJqeWFVRHFnUEpHaVM3aUM1?oc=5"
+        "story": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3RYSnRKSTREZHF5MC1oa1NZTDVEN3MycldoWjc5ZFRpYnVFeExndENpaVM0VE9vZXpWSEt4cmFIa1ZDSTh3Rk5BeVVtT3Z2MTdNT01KaG9JMlJlbEJ2NDZKYXFwNVJTUjNGZTAtQjFGV0VJZVd3dThTTzFNWUkzUnkxenp5NjZOV1FOUjZldDdqRTV0NllpTV9va1pDelB5T2NJMEpIcDFhQQ?oc=5"
       },
       {
         "country": "Myanmar",
@@ -71,7 +71,41 @@
         "tier": 2,
         "bucket": "report",
         "via": "",
-        "story": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaXpnNzBydkE5RlQ0TWdaMnBXVV9ZdUlFX0FReUZ2OWpKVG1pYUNUUVRIRFhTanR4b0JvUko2WmdwendRQ1VLOEQzNThOS2dGV1BzVUtIRGQ3WVA3aVZZSk5Bd3RFYlhJSms2Ml93QUk4RUVmN0hpc3Z3NzcybkxQcTd4NVZLVGlSWE1xckpMNXRHbW9iNm11TmZEQTJlY2hrV1pWaFRNSlFSWExicFJOUHJDWDJqeWFVRHFnUEpHaVM3aUM1?oc=5"
+        "story": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3RYSnRKSTREZHF5MC1oa1NZTDVEN3MycldoWjc5ZFRpYnVFeExndENpaVM0VE9vZXpWSEt4cmFIa1ZDSTh3Rk5BeVVtT3Z2MTdNT01KaG9JMlJlbEJ2NDZKYXFwNVJTUjNGZTAtQjFGV0VJZVd3dThTTzFNWUkzUnkxenp5NjZOV1FOUjZldDdqRTV0NllpTV9va1pDelB5T2NJMEpIcDFhQQ?oc=5"
+      },
+      {
+        "country": "Myanmar",
+        "date": "2026-12-14",
+        "title": "UN probe detects hate speech spike since Myanmar genocide ruling",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3RYSnRKSTREZHF5MC1oa1NZTDVEN3MycldoWjc5ZFRpYnVFeExndENpaVM0VE9vZXpWSEt4cmFIa1ZDSTh3Rk5BeVVtT3Z2MTdNT01KaG9JMlJlbEJ2NDZKYXFwNVJTUjNGZTAtQjFGV0VJZVd3dThTTzFNWUkzUnkxenp5NjZOV1FOUjZldDdqRTV0NllpTV9va1pDelB5T2NJMEpIcDFhQQ?oc=5",
+        "source": "The Straits Times",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 2,
+        "bucket": "report",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3RYSnRKSTREZHF5MC1oa1NZTDVEN3MycldoWjc5ZFRpYnVFeExndENpaVM0VE9vZXpWSEt4cmFIa1ZDSTh3Rk5BeVVtT3Z2MTdNT01KaG9JMlJlbEJ2NDZKYXFwNVJTUjNGZTAtQjFGV0VJZVd3dThTTzFNWUkzUnkxenp5NjZOV1FOUjZldDdqRTV0NllpTV9va1pDelB5T2NJMEpIcDFhQQ?oc=5"
+      },
+      {
+        "country": "Myanmar",
+        "date": "2026-12-14",
+        "title": "Myanmar Mechanism warns of increase in hate speech inciting violence against Rohingya following the ICJ judgment [EN/MY]",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObXpiUF81WUlWTi05bVdnU3Q1Ml8tLThKYVVnUlRxZTRxRG1nVjlKVjhfX0p0ejNaek5RUmxCR1NJSXk2Nmh1NDNLOWc3cVU5NFU0TUtfdUFxbFZfMEx5am9BRlFnV29qVjVEWDVZWXVXYk92NWY5eUQ4R0xWVk1IRG5IaExsMWZneE1UUGpCRG5wVXdVc0MybTZQVTVfNFNyMUc2ZlRFYmdzYkRqNk10WDVwam8tNjNmVDNuZXRMN1ZLcjV0YnNQYkp6end4dEd6Vnk0TGwtcUhlSlBW?oc=5",
+        "source": "ReliefWeb",
+        "narratives": [
+          "violence"
+        ],
+        "targets": [
+          "rohingya"
+        ],
+        "severity": 3,
+        "tier": 3,
+        "bucket": "report",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObXpiUF81WUlWTi05bVdnU3Q1Ml8tLThKYVVnUlRxZTRxRG1nVjlKVjhfX0p0ejNaek5RUmxCR1NJSXk2Nmh1NDNLOWc3cVU5NFU0TUtfdUFxbFZfMEx5am9BRlFnV29qVjVEWDVZWXVXYk92NWY5eUQ4R0xWVk1IRG5IaExsMWZneE1UUGpCRG5wVXdVc0MybTZQVTVfNFNyMUc2ZlRFYmdzYkRqNk10WDVwam8tNjNmVDNuZXRMN1ZLcjV0YnNQYkp6end4dEd6Vnk0TGwtcUhlSlBW?oc=5"
       }
     ],
     "Philippines": [
@@ -150,6 +184,38 @@
     "Thailand": [],
     "Cambodia": [],
     "Indonesia": [
+      {
+        "country": "Indonesia",
+        "date": "2026-12-23",
+        "title": "Ditreskrimsus Polda Sumsel Tangkap Warga Palembang Penyebar Ujaran Kebencian dan Hasutan di Medsos",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNa1dTajJPWV8xQ3NyYXVTWld4RkFSVDlrS0lzdHRfTWk3RDF2d3JSQmZOYVFSN0Vlb0s1M08zUjlVcm51d3Z1X1kyOGdRaXRrekM5U2xWNGtBNjVya0lYcFY4Tk85RHI5aTJYQVNfUVFLSW9rWmR4NE1lU0lkVzQ2bk1fRVBxQnZBMUhObkpvVTFKTjdPYUpPQ25KejJjSDdGOU1zN3V3ZUZrdmNadzAxVk1vLVVLQUJfNnkyZ2EtT01JQ1E4SnFHVXhhX1MtSW9TeWtDMlln?oc=5",
+        "source": "Tribratanews",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "enforcement",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZkdxV2ZSNDJlV1F0M2ZPU1U1LXczMnpOYXFUUFpHMjhaSWRFcElyX0Q4c2pMUEpYb2EtMURxRXFIRzg2TlBodlNRbTN5LWJfLTk3LVd5eTQtbGFHQU0yOHEzY0p3TWdPdHpZSDVhNGJQeWNKQ1BSZGhPX1kzSVpPMXpJVmtiVE8yY3E0NFd3WFhpZzBnT094OFY4SjlUcl82TC1GVmVJRkxtdm44OFVHSEhTODl6RzQ5WEw4N0trRTRnNmM?oc=5"
+      },
+      {
+        "country": "Indonesia",
+        "date": "2026-12-23",
+        "title": "Polda Jabar Periksa Dua Orang Terkait Dugaan Ujaran Kebencian oleh Habib Bahar Smith",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdVlfV1hkcHdFdDlpNU5XQlMxSFg2WUhVNjBKT3VSdVpUcUZkWHVxcHd0MXlPRjlscVJqMjhWM1pUdmJEMkh1NjFqZUJRcjBoWjNrYnh6QTlMNXhSYzZHQlRjd0dxbC1UaGVfOHFiVU9nQTh0OUQwSzFMQmlySWFwUmhaQ3Y3NXAwX3pnYWMySTdDeFk4Y08tbzJ5bm9PRDJFOHhnMndONFdsRFlaV3VZcVY4QVpNTEw2TGtmby1nS29ZcVE?oc=5",
+        "source": "Tribratanews",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcnJyYXFIQkp1WFRhT2lOaElESy1lYVpOalRQenpKNXFBTWRCdEpBYTRRU3I4aUIwTy1yMEUwQktQR0VTNkEtRF9fMkM2bkxLbHRUUmNhblpYWHpRV3dtcHg3UTlZNDNDd1lFeXp4RllWWG9HQm9pendNNjF3ank1Y2F4Tm94Q1hnQzFlX2ZESXFtZFhfZ3ZmN2JNSmFyU093N3dvd2R4NlNfNkw3NklWY1RwRDFBSWtDazY0eTk3TnJnM0NkaTFSYVhva3NUelZNMTQ4S0FFbmVWQQ?oc=5"
+      },
       {
         "country": "Indonesia",
         "date": "2026-12-22",
@@ -346,6 +412,22 @@
     "Laos": [],
     "Vietnam": [],
     "Malaysia": [
+      {
+        "country": "Malaysia",
+        "date": "2026-12-23",
+        "title": "Rakyat Sabah Jangan Sesekali Biarkan Sentimen Perkauman dan Keagamaan Memecahbelahkan Masyarakat – TYT",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcUZqcjlSM294WnFUVmlLeFN2eDNFbUhKTzl4a2Zkb2R3NFhfMDNfR3Z6Wk00YXM1ZXRIcU1jSFBuSHp1Yl9yT1hrM2x6RjFGdWVRTDJTbGlJRVVRaHFUZ1VxcEw1bzNBQmZDcTdXOUFqMzlHYjAtYmlWczFWQ2toZmUyM3FnTnFGVm81aUFxTmFUaXFmUGFaMVB2TzM0Ylp3cWJFek5senZfX3VtLWJFTlBvaEQwdkhjMnJMSjNLWGUzT3dYMllrTG5zSGk1VklHWWEtMlRB0gHbAUFVX3lxTFB3YlpiRDNoYWxSVFNITk4tOC1XX3dXVXFlV0ZWSDhPSUZnOC01TmpPRDU4VmVHQllpSDZlLV9GdFZMMnJzQ3YyZDVNSk9fTmFVeFJiclJsenFiMk5nZnUtSVh1bW5FcEJiRXZuVlVXUk1WcmdyUngwbjZUbVctLWlORTVmX196LWxJLTBxWmI0XzJ1OC1MakdiNDY2dXp0N0w5NWc5VDFaY29fXzIwMEFreG1zbVMzNFhYOFlmemphazVtQVhTd2VQLVJLaUV1Rnd2U2FpRFR6aTJiZw?oc=5",
+        "source": "Jesselton Times",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcUZqcjlSM294WnFUVmlLeFN2eDNFbUhKTzl4a2Zkb2R3NFhfMDNfR3Z6Wk00YXM1ZXRIcU1jSFBuSHp1Yl9yT1hrM2x6RjFGdWVRTDJTbGlJRVVRaHFUZ1VxcEw1bzNBQmZDcTdXOUFqMzlHYjAtYmlWczFWQ2toZmUyM3FnTnFGVm81aUFxTmFUaXFmUGFaMVB2TzM0Ylp3cWJFek5senZfX3VtLWJFTlBvaEQwdkhjMnJMSjNLWGUzT3dYMllrTG5zSGk1VklHWWEtMlRB0gHbAUFVX3lxTFB3YlpiRDNoYWxSVFNITk4tOC1XX3dXVXFlV0ZWSDhPSUZnOC01TmpPRDU4VmVHQllpSDZlLV9GdFZMMnJzQ3YyZDVNSk9fTmFVeFJiclJsenFiMk5nZnUtSVh1bW5FcEJiRXZuVlVXUk1WcmdyUngwbjZUbVctLWlORTVmX196LWxJLTBxWmI0XzJ1OC1MakdiNDY2dXp0N0w5NWc5VDFaY29fXzIwMEFreG1zbVMzNFhYOFlmemphazVtQVhTd2VQLVJLaUV1Rnd2U2FpRFR6aTJiZw?oc=5"
+      },
       {
         "country": "Malaysia",
         "date": "2026-12-16",
