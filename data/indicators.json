@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T00:48:07+00:00",
+  "generated": "2026-12-25T00:45:28+00:00",
   "source": "World Bank WDI, V-Dem via OWID, UCDP",
   "indicators": {
     "infant_mortality": {
@@ -505,7 +505,7 @@
       ],
       "countries": {
         "Myanmar": {
-          "value": 1722,
+          "value": 1718,
           "year": "12 months to 2026-12"
         },
         "Thailand": {
@@ -583,7 +583,7 @@
           "year": "12 months to 2026-12"
         },
         "Thailand": {
-          "value": 411,
+          "value": 408,
           "year": "12 months to 2026-12"
         },
         "Cambodia": {
