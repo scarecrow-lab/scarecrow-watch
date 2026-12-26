@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T00:45:28+00:00",
+  "generated": "2026-12-26T00:34:20+00:00",
   "started": "2026-12-19",
   "window_days": 28,
   "note": "Reports ABOUT hate speech, incitement and dehumanisation in each country, from monitors, UN bodies, rights groups and news. We do not collect or show the posts themselves and never name accounts. Narrative, target and severity tags are assigned automatically from titles and may be wrong. Articles on the same story share a 'story' id. Reports about hate-speech laws used to arrest or charge people are kept apart (bucket 'enforcement') and not counted as incitement. No trend claims before 8 weeks of data. This layer never changes risk scores.",
@@ -184,6 +184,22 @@
     "Thailand": [],
     "Cambodia": [],
     "Indonesia": [
+      {
+        "country": "Indonesia",
+        "date": "2026-12-25",
+        "title": "Pesan Natal Uskup Agung Makassar: Waspadai Hoaks dan Ujaran Kebencian di Ruang Digital",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWW9jZXNfb2JMRnp6Vm5aOEFHNXJRaU4xYUtsSFJac0Z4RkJqLWdyYU9janYxcVpMd29qTTEwa2FrM09BT1lPaDk3Wl9TMjhDTmRCZFJSNjZUTWdZZDR0MHJIWlJRT3ZvNnVRNGJCY1A3NEZmYWJSa2syQ0JJVnMzd3ZESnBLOUNTTHV5NU01X2J2NXdiWXJEdlRSMU9JajVQVlhrYzZZbnZlb2M4NldxZ1N5STd6NkVFSmg5Qm9QQVZUanpJc3lraHdZemE1VDQ?oc=5",
+        "source": "Tribun-timur.com",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWW9jZXNfb2JMRnp6Vm5aOEFHNXJRaU4xYUtsSFJac0Z4RkJqLWdyYU9janYxcVpMd29qTTEwa2FrM09BT1lPaDk3Wl9TMjhDTmRCZFJSNjZUTWdZZDR0MHJIWlJRT3ZvNnVRNGJCY1A3NEZmYWJSa2syQ0JJVnMzd3ZESnBLOUNTTHV5NU01X2J2NXdiWXJEdlRSMU9JajVQVlhrYzZZbnZlb2M4NldxZ1N5STd6NkVFSmg5Qm9QQVZUanpJc3lraHdZemE1VDQ?oc=5"
+      },
       {
         "country": "Indonesia",
         "date": "2026-12-23",

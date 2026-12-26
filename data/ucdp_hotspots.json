@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-25T00:45:28+00:00",
-  "window_from": "2025-12-25",
+  "generated": "2026-12-26T00:34:20+00:00",
+  "window_from": "2025-12-26",
   "source": "UCDP Georeferenced Event Dataset (Candidate)",
   "note": "Recorded deaths by place over the last 12 months. Past events, not a forecast.",
   "countries": {
     "Myanmar": {
-      "deaths": 1718,
-      "events": 483,
+      "deaths": 1717,
+      "events": 482,
       "by_type": {
-        "state_based": 1580,
+        "state_based": 1579,
         "non_state": 5,
         "one_sided": 133
       },
@@ -20,7 +20,7 @@
         },
         {
           "area": "Rakhine",
-          "deaths": 298,
+          "deaths": 297,
           "share": 0.173
         },
         {
@@ -107,7 +107,7 @@
         {
           "lat": 18.25,
           "lon": 94.25,
-          "deaths": 51,
+          "deaths": 50,
           "x": 70.5,
           "y": 238.0
         },
@@ -755,38 +755,38 @@
       ]
     },
     "Indonesia": {
-      "deaths": 128,
-      "events": 58,
+      "deaths": 127,
+      "events": 57,
       "by_type": {
         "state_based": 79,
         "non_state": 13,
-        "one_sided": 36
+        "one_sided": 35
       },
       "areas": [
         {
           "area": "Papua Pegunungan",
-          "deaths": 61,
-          "share": 0.477
+          "deaths": 60,
+          "share": 0.472
         },
         {
           "area": "Papua Tengah",
           "deaths": 46,
-          "share": 0.359
+          "share": 0.362
         },
         {
           "area": "Papua Barat Daya",
           "deaths": 10,
-          "share": 0.078
+          "share": 0.079
         },
         {
           "area": "Papua Selatan",
           "deaths": 3,
-          "share": 0.023
+          "share": 0.024
         },
         {
           "area": "Unknown area",
           "deaths": 3,
-          "share": 0.023
+          "share": 0.024
         },
         {
           "area": "Aceh",
@@ -808,7 +808,7 @@
         {
           "lat": -4.75,
           "lon": 139.25,
-          "deaths": 16,
+          "deaths": 15,
           "x": 939.2,
           "y": 688.3
         },
