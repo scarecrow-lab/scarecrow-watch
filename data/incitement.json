@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T00:34:20+00:00",
+  "generated": "2026-12-27T00:01:58+00:00",
   "started": "2026-12-19",
   "window_days": 28,
   "note": "Reports ABOUT hate speech, incitement and dehumanisation in each country, from monitors, UN bodies, rights groups and news. We do not collect or show the posts themselves and never name accounts. Narrative, target and severity tags are assigned automatically from titles and may be wrong. Articles on the same story share a 'story' id. Reports about hate-speech laws used to arrest or charge people are kept apart (bucket 'enforcement') and not counted as incitement. No trend claims before 8 weeks of data. This layer never changes risk scores.",
@@ -184,6 +184,24 @@
     "Thailand": [],
     "Cambodia": [],
     "Indonesia": [
+      {
+        "country": "Indonesia",
+        "date": "2026-12-26",
+        "title": "Ditangkap karena Ujaran Kebencian, Gus Nur Langsung Diperiksa Penyidik",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN18yZlBhMWg3cXNkMW9oTVdxek0wTHVfZ0RoYVZHb0JSQ2kxVFRyT0d2NHp2NnpZMHFQLXEyRkhmOWo2d3lnX3ZZRVJLYmFWNHRha3dMX2hfc0pqazQxcDdOVmlpVmhmYWZhclNZVkhUZlJsZHFvc00wQUdzbUt5NTNLY0l0NUNBTm9aWVAzTVBpWm5FTDM0ODhVTFFSR2F0cGZLWXJEcnlZMlZkcXZ3?oc=5",
+        "source": "Tribratanews",
+        "narratives": [
+          "general"
+        ],
+        "targets": [
+          "ethnic"
+        ],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "enforcement",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN18yZlBhMWg3cXNkMW9oTVdxek0wTHVfZ0RoYVZHb0JSQ2kxVFRyT0d2NHp2NnpZMHFQLXEyRkhmOWo2d3lnX3ZZRVJLYmFWNHRha3dMX2hfc0pqazQxcDdOVmlpVmhmYWZhclNZVkhUZlJsZHFvc00wQUdzbUt5NTNLY0l0NUNBTm9aWVAzTVBpWm5FTDM0ODhVTFFSR2F0cGZLWXJEcnlZMlZkcXZ3?oc=5"
+      },
       {
         "country": "Indonesia",
         "date": "2026-12-25",

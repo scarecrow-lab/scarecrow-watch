@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-26T00:34:20+00:00",
-  "window_from": "2025-12-26",
+  "generated": "2026-12-27T00:01:58+00:00",
+  "window_from": "2025-12-27",
   "source": "UCDP Georeferenced Event Dataset (Candidate)",
   "note": "Recorded deaths by place over the last 12 months. Past events, not a forecast.",
   "countries": {
     "Myanmar": {
-      "deaths": 1717,
-      "events": 482,
+      "deaths": 1716,
+      "events": 481,
       "by_type": {
-        "state_based": 1579,
+        "state_based": 1578,
         "non_state": 5,
         "one_sided": 133
       },
@@ -30,8 +30,8 @@
         },
         {
           "area": "Mandalay",
-          "deaths": 199,
-          "share": 0.116
+          "deaths": 198,
+          "share": 0.115
         },
         {
           "area": "Bago",
@@ -41,7 +41,7 @@
         {
           "area": "Tanintharyi",
           "deaths": 97,
-          "share": 0.056
+          "share": 0.057
         },
         {
           "area": "Kachin",
@@ -72,7 +72,7 @@
         {
           "lat": 21.75,
           "lon": 95.25,
-          "deaths": 66,
+          "deaths": 65,
           "x": 89.8,
           "y": 166.1
         },
