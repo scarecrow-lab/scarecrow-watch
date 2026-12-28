@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-27T00:01:58+00:00",
-  "window_from": "2025-12-27",
+  "generated": "2026-12-28T00:15:40+00:00",
+  "window_from": "2025-12-28",
   "source": "UCDP Georeferenced Event Dataset (Candidate)",
   "note": "Recorded deaths by place over the last 12 months. Past events, not a forecast.",
   "countries": {
     "Myanmar": {
-      "deaths": 1716,
-      "events": 481,
+      "deaths": 1712,
+      "events": 479,
       "by_type": {
-        "state_based": 1578,
+        "state_based": 1574,
         "non_state": 5,
         "one_sided": 133
       },
       "areas": [
         {
           "area": "Sagaing",
-          "deaths": 357,
-          "share": 0.208
+          "deaths": 354,
+          "share": 0.207
         },
         {
           "area": "Rakhine",
@@ -26,15 +26,15 @@
         {
           "area": "Magway",
           "deaths": 215,
-          "share": 0.125
-        },
-        {
-          "area": "Mandalay",
-          "deaths": 198,
-          "share": 0.115
+          "share": 0.126
         },
         {
           "area": "Bago",
+          "deaths": 197,
+          "share": 0.115
+        },
+        {
+          "area": "Mandalay",
           "deaths": 197,
           "share": 0.115
         },
@@ -175,13 +175,6 @@
           "y": 328.4
         },
         {
-          "lat": 21.75,
-          "lon": 95.75,
-          "deaths": 30,
-          "x": 99.4,
-          "y": 166.1
-        },
-        {
           "lat": 22.75,
           "lon": 95.75,
           "deaths": 29,
@@ -194,6 +187,13 @@
           "deaths": 28,
           "x": 89.8,
           "y": 155.7
+        },
+        {
+          "lat": 21.75,
+          "lon": 95.75,
+          "deaths": 27,
+          "x": 99.4,
+          "y": 166.1
         },
         {
           "lat": 23.25,
@@ -448,13 +448,6 @@
           "y": 103.1
         },
         {
-          "lat": 22.25,
-          "lon": 96.25,
-          "deaths": 6,
-          "x": 109.1,
-          "y": 155.7
-        },
-        {
           "lat": 17.75,
           "lon": 95.25,
           "deaths": 6,
@@ -474,6 +467,13 @@
           "deaths": 6,
           "x": 80.1,
           "y": 248.2
+        },
+        {
+          "lat": 22.75,
+          "lon": 93.25,
+          "deaths": 6,
+          "x": 51.1,
+          "y": 145.3
         }
       ]
     },
