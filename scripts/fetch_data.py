@@ -1287,14 +1287,21 @@ INC_NOISE = re.compile(r"penyuluhan|sosialisasi|kampanye|gerakan jempol|bijak be
                        r"algorithm|artificial intelligence|\bAI\b|sepak ?bola|football|soccer|Persebaya|Persib|PSSI|\bliga\b|"
                        r"Akta Hasutan|Sedition Act|red[- ]tagged (apartment|building|home|house|business|restaurant|structure)|inspection|storm|"
                        r"how to|tips|explainer|opinion:|op-ed|column|\bbahas\b|membahas|tegaskan komitmen|komitmen menindak|melawan hoaks|bela negara|ingatkan bahaya|\bimbau\w*|BlackPink|Jennie|pantau konten|memantau konten|patroli siber|cyber patroli|linguistik|forensik|"
-                       r"perkauman sempit|menilai pada merit", re.I)
+                       r"perkauman sempit|menilai pada merit|waspadai|\btangkal\w*|lawan hoa(x|ks)|temu netizen|pesan natal|dai kamtibmas|jangan biarkan|memecah ?belah\w*", re.I)
+# Blogs and opinion outlets: commentary with no new incident.
+INC_NOISE_SRC = re.compile(r"Kompasiana|EJIL", re.I)
+# Speech "against" a minister, official or state body that the state prosecutes is a civic-space signal, not incitement.
+INC_OFFICIAL = re.compile(r"terhadap (menteri|menko\w*|presiden|wapres|kapolri|kapolda|pejabat|lembaga|polri|tni|pemerintah|gubernur|bupati|wali ?kota|dpr\w*)"
+                          r"|against (the )?(minister|president|government|police|officials?)", re.I)
+# Police news portals publish arrests and campaigns, not monitoring of incitement.
+INC_POLICE_SRC = re.compile(r"Tribratanews", re.I)
 HS_RE = re.compile(r"hate[- ]?speech|incit\w*|dehumani[sz]\w*|xenophob\w*|red[- ]tag\w*|anti-(rohingya|muslim|chinese|migrant|immigrant|refugee|foreigner)s?"
                    r"|hate campaign|hateful|racist|racism|genocidal rhetoric|real genocide|slur\w*"
                    r"|ujaran kebencian|hasutan|rasis\w*|ucapan kebencian|perkauman|ประทุษวาจา|เฮทสปีช|ปลุกปั่น|เกลียดชัง|เหยียด|ชังชาติ", re.I)
 INC_AWAY = re.compile(r"\b(Israel\w*|Gaza|Palestin\w*|Yerusalem|Jerusalem|Netanyahu|Eisenkot|Ukrain\w*|Russia\w*|Sudan\w*|Europe\w*|America\w*|Australia\w*|India\b|Indian (court|govt|government|police|politician|MP|BJP)|Delhi|BJP|Pakistan\w*|Bangladesh court|Milwaukee|Monaco|Ilhan|Trump|K-?pop|celebrity)\b|เนทันยาฮู|อิสราเอล|ยูเครน|รัสเซีย", re.I)
 INC_ENFORCE = re.compile(r"\b(arrest\w*|charged|charges? (filed|against)|detain\w*|sentenc\w*|jail\w*|convict\w*|summon\w*|acquit\w*|remand\w*|indict\w*"
                          r"|police report|lodged a report|sued|lawsuit|ITE law|Section 233|sedition|l[eè]se[- ]?maj\w*)"
-                         r"|ditangkap|\btangkap|menangkap|amankan|mengamankan|selidiki|penyelidikan|penyidikan|diperiksa|tersangka|dipenjara|didakwa|ditahan|จับกุม|แจ้งความ|ดำเนินคดี|ตั้งข้อหา|สั่งฟ้อง|พิพากษา", re.I)
+                         r"|ditangkap|\btangkap|\bperiksa|memeriksa|dilaporkan|melaporkan|\badukan|mengadukan|dipolisikan|polisikan|menangkap|amankan|mengamankan|selidiki|penyelidikan|penyidikan|diperiksa|tersangka|dipenjara|didakwa|ditahan|จับกุม|แจ้งความ|ดำเนินคดี|ตั้งข้อหา|สั่งฟ้อง|พิพากษา", re.I)
 INC_NARR = [  # (key, pattern) — a report can carry several
     ("violence", r"call\w* for (violence|killing|genocide|death)|incit\w* (to )?(violence|genocide|killing|hatred and violence)|real genocide|genocidal|kill (them|all|the)|exterminat\w*|wipe out|hasutan kekerasan|threat\w* to kill|death threat\w*|ปลุกปั่นความรุนแรง|ยุยงให้ใช้ความรุนแรง|ความรุนแรงต่อ"),
     ("dehuman", r"dehumani[sz]\w*|vermin|cockroach\w*|subhuman|infest\w*|\bpests?\b"),
@@ -1327,7 +1334,7 @@ def _inc_classify(it, country):
     sev = 3 if "violence" in narr else 2 if "dehuman" in narr else 1
     src = it.get("source", "")
     tier = 1 if INC_MONITOR.search(src) else 2 if INC_CITES.search(ti) else 3
-    enforce = bool(INC_ENFORCE.search(ti)) and "violence" not in narr
+    enforce = (bool(INC_ENFORCE.search(ti)) and "violence" not in narr) or bool(INC_OFFICIAL.search(ti)) or bool(INC_POLICE_SRC.search(it.get("source", "")))
     return {"country": country, "date": it.get("date") or NOW.strftime("%Y-%m-%d"), "title": ti[:300], "url": it["url"],
             "source": src[:80], "narratives": narr, "targets": tgt, "severity": sev, "tier": tier,
             "bucket": "enforcement" if enforce else "report"}
@@ -1430,7 +1437,7 @@ def incitement(fresh):
             ti = x.get("title", "")
             if not HS_RE.search(ti) and x.get("via") != CURATED:
                 continue
-            if INC_AWAY.search(ti) or INC_NOISE.search(ti):
+            if INC_AWAY.search(ti) or INC_NOISE.search(ti) or INC_NOISE_SRC.search(x.get("source", "")):
                 continue
             y = _inc_classify(x, c)
             y["date"], y["via"] = x["date"], x.get("via", "")
@@ -1439,7 +1446,7 @@ def incitement(fresh):
     oldest = (NOW - timedelta(days=INC_FRESH_DAYS)).strftime("%Y-%m-%d")
     for c, it in cand:
         ti = it.get("title", "")
-        if not ti or not HS_RE.search(ti + " " + it.get("text", "")[:300]) or INC_AWAY.search(ti) or INC_NOISE.search(ti):
+        if not ti or not HS_RE.search(ti + " " + it.get("text", "")[:300]) or INC_AWAY.search(ti) or INC_NOISE.search(ti) or INC_NOISE_SRC.search(it.get("source", "")):
             continue
         if not it.get("date") or it["date"] < oldest:
             continue

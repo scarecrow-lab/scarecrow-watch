@@ -34,7 +34,12 @@
     "People's Daily Online",
     "chinadailyhk",
     "Laodong",
-    "Tribratanews"
+    "Tribratanews",
+    "VOV5.VN",
+    "english.vov.vn",
+    "TRT World",
+    "DTiNews",
+    "Dan Tri"
   ],
   "deny": [
     "streamlinefeed.co.ke",
@@ -44,6 +49,12 @@
     "irishsun.com",
     "Wisevoter",
     "fundsforNGOs",
-    "UrduPoint"
+    "UrduPoint",
+    "Howl.link",
+    "poptvculture.com",
+    "MLQ.ai",
+    "Antigua News",
+    "Legacy | Obituary",
+    "NewsBreak"
   ]
 }
