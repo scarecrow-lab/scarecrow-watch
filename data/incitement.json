@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T03:12:45+00:00",
+  "generated": "2026-12-30T01:36:31+00:00",
   "started": "2026-12-19",
   "window_days": 28,
   "note": "Reports ABOUT hate speech, incitement and dehumanisation in each country, from monitors, UN bodies, rights groups and news. We do not collect or show the posts themselves and never name accounts. Narrative, target and severity tags are assigned automatically from titles and may be wrong. Articles on the same story share a 'story' id. Reports about hate-speech laws used to arrest or charge people are kept apart (bucket 'enforcement') and not counted as incitement. No trend claims before 8 weeks of data. This layer never changes risk scores.",
@@ -168,6 +168,22 @@
     "Thailand": [],
     "Cambodia": [],
     "Indonesia": [
+      {
+        "country": "Indonesia",
+        "date": "2026-12-28",
+        "title": "Polri : Twitter Jadi Media Sosial yang Paling Tinggi Sebar Ujaran Kebencian",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUNUSFVEUmZUSnNVMWs5SVctZUlaSWZHdkFVTkdLejBocWEtQkwxWEotREM2aGNjWkpzdjZmY25hbllfV2JQeFVVdDdGNzROTkxPTjNYSVdxMWFUMFZ4cmhid1dXZjcyaTJIbEFrS2ZsSVMzMWFQTmp2a3ZkS3lEcV9ZNXU1TVhRNEZCa01fN3ZpcG5jOGNwOVpMeUxqYWtqTkRzTHpRRi0zOVVTc2lld29mWHg?oc=5",
+        "source": "Tribratanews",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "enforcement",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUNUSFVEUmZUSnNVMWs5SVctZUlaSWZHdkFVTkdLejBocWEtQkwxWEotREM2aGNjWkpzdjZmY25hbllfV2JQeFVVdDdGNzROTkxPTjNYSVdxMWFUMFZ4cmhid1dXZjcyaTJIbEFrS2ZsSVMzMWFQTmp2a3ZkS3lEcV9ZNXU1TVhRNEZCa01fN3ZpcG5jOGNwOVpMeUxqYWtqTkRzTHpRRi0zOVVTc2lld29mWHg?oc=5"
+      },
       {
         "country": "Indonesia",
         "date": "2026-12-26",

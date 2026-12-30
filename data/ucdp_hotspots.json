@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-29T03:12:45+00:00",
-  "window_from": "2025-12-29",
+  "generated": "2026-12-30T01:36:31+00:00",
+  "window_from": "2025-12-30",
   "source": "UCDP Georeferenced Event Dataset (Candidate)",
   "note": "Recorded deaths by place over the last 12 months. Past events, not a forecast.",
   "countries": {
     "Myanmar": {
-      "deaths": 1712,
-      "events": 479,
+      "deaths": 1704,
+      "events": 477,
       "by_type": {
-        "state_based": 1574,
+        "state_based": 1566,
         "non_state": 5,
         "one_sided": 133
       },
@@ -16,12 +16,12 @@
         {
           "area": "Sagaing",
           "deaths": 354,
-          "share": 0.207
+          "share": 0.208
         },
         {
           "area": "Rakhine",
-          "deaths": 297,
-          "share": 0.173
+          "deaths": 289,
+          "share": 0.17
         },
         {
           "area": "Magway",
@@ -31,12 +31,12 @@
         {
           "area": "Bago",
           "deaths": 197,
-          "share": 0.115
+          "share": 0.116
         },
         {
           "area": "Mandalay",
           "deaths": 197,
-          "share": 0.115
+          "share": 0.116
         },
         {
           "area": "Tanintharyi",
@@ -105,13 +105,6 @@
           "y": 113.7
         },
         {
-          "lat": 18.25,
-          "lon": 94.25,
-          "deaths": 50,
-          "x": 70.5,
-          "y": 238.0
-        },
-        {
           "lat": 22.25,
           "lon": 95.75,
           "deaths": 47,
@@ -131,6 +124,13 @@
           "deaths": 44,
           "x": 128.4,
           "y": 207.4
+        },
+        {
+          "lat": 18.25,
+          "lon": 94.25,
+          "deaths": 42,
+          "x": 70.5,
+          "y": 238.0
         },
         {
           "lat": 21.75,
