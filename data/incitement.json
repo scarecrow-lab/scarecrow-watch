@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T01:36:31+00:00",
+  "generated": "2026-12-31T01:19:05+00:00",
   "started": "2026-12-19",
   "window_days": 28,
   "note": "Reports ABOUT hate speech, incitement and dehumanisation in each country, from monitors, UN bodies, rights groups and news. We do not collect or show the posts themselves and never name accounts. Narrative, target and severity tags are assigned automatically from titles and may be wrong. Articles on the same story share a 'story' id. Reports about hate-speech laws used to arrest or charge people are kept apart (bucket 'enforcement') and not counted as incitement. No trend claims before 8 weeks of data. This layer never changes risk scores.",
@@ -168,6 +168,22 @@
     "Thailand": [],
     "Cambodia": [],
     "Indonesia": [
+      {
+        "country": "Indonesia",
+        "date": "2026-12-29",
+        "title": "Tetapkan Tersangka Ujaran Kebencian, Polri Sita Akun Youtube Edy Mulyadi",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHpJeHBBaERMZ3pyekpPTDVILUZ1TEpMaFJhRGc4T0I0bE5fT3BfNzR6dUtweUg4SkViYlFwcGVKMWpfd3o3R0lCSURiSmpDUllMNDdYazlxQ01yTzRXTUpRd3pXVERCdUJYY3VxREJ3dUl3UU44X2I2d1F4amhsSnVRYXM2eVRBOHdoYzFZQ1o5dVllU2hseWdGQWJnRk1ZdTlpbGYyekFhTHljVzQwVWViaHE3RzhXcUE?oc=5",
+        "source": "Tribratanews",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "enforcement",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHpJeHBBaERMZ3pyekpPTDVILUZ1TEpMaFJhRGc4T0I0bE5fT3BfNzR6dUtweUg4SkViYlFwcGVKMWpfd3o3R0lCSURiSmpDUllMNDdYazlxQ01yTzRXTUpRd3pXVERCdUJYY3VxREJ3dUl3UU44X2I2d1F4amhsSnVRYXM2eVRBOHdoYzFZQ1o5dVllU2hseWdGQWJnRk1ZdTlpbGYyekFhTHljVzQwVWViaHE3RzhXcUE?oc=5"
+      },
       {
         "country": "Indonesia",
         "date": "2026-12-28",
