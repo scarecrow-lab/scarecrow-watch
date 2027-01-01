@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T01:19:05+00:00",
+  "generated": "2027-01-01T01:39:46+00:00",
   "source": "VIEWS (Violence & Impacts Early-Warning System)",
   "url": "https://viewsforecasting.org",
   "model": "fatalities — state-based armed conflict, country-month",
@@ -14,15 +14,10 @@
       "fatalities_peak_12m": 0.0,
       "trend": "flat",
       "window": {
-        "start": "2026-12",
-        "end": "2027-11"
+        "start": "2027-01",
+        "end": "2027-12"
       },
       "monthly": [
-        {
-          "date": "2026-12",
-          "prob": 0.0,
-          "fatalities": 0.0
-        },
         {
           "date": "2027-01",
           "prob": 0.0,
@@ -77,25 +72,25 @@
           "date": "2027-11",
           "prob": 0.0,
           "fatalities": 0.0
+        },
+        {
+          "date": "2027-12",
+          "prob": 0.0,
+          "fatalities": 0.0
         }
       ]
     },
     "Philippines": {
       "iso": "PHL",
       "prob_peak_12m": 0.9998,
-      "fatalities_sum_12m": 558,
+      "fatalities_sum_12m": 596,
       "fatalities_peak_12m": 75.7,
       "trend": "rising",
       "window": {
-        "start": "2026-12",
-        "end": "2027-11"
+        "start": "2027-01",
+        "end": "2027-12"
       },
       "monthly": [
-        {
-          "date": "2026-12",
-          "prob": 0.9018,
-          "fatalities": 32.4
-        },
         {
           "date": "2027-01",
           "prob": 0.0251,
@@ -150,6 +145,11 @@
           "date": "2027-11",
           "prob": 0.9995,
           "fatalities": 65.7
+        },
+        {
+          "date": "2027-12",
+          "prob": 0.9997,
+          "fatalities": 70.3
         }
       ]
     },
@@ -158,17 +158,12 @@
       "prob_peak_12m": 0.0036,
       "fatalities_sum_12m": 14,
       "fatalities_peak_12m": 11.3,
-      "trend": "rising",
+      "trend": "flat",
       "window": {
-        "start": "2026-12",
-        "end": "2027-11"
+        "start": "2027-01",
+        "end": "2027-12"
       },
       "monthly": [
-        {
-          "date": "2026-12",
-          "prob": 0.0,
-          "fatalities": 0.2
-        },
         {
           "date": "2027-01",
           "prob": 0.0,
@@ -223,6 +218,11 @@
           "date": "2027-11",
           "prob": 0.0,
           "fatalities": 0.2
+        },
+        {
+          "date": "2027-12",
+          "prob": 0.0,
+          "fatalities": 0.2
         }
       ]
     },
@@ -233,15 +233,10 @@
       "fatalities_peak_12m": 0.1,
       "trend": "flat",
       "window": {
-        "start": "2026-12",
-        "end": "2027-11"
+        "start": "2027-01",
+        "end": "2027-12"
       },
       "monthly": [
-        {
-          "date": "2026-12",
-          "prob": 0.0,
-          "fatalities": 0.0
-        },
         {
           "date": "2027-01",
           "prob": 0.0,
@@ -296,25 +291,25 @@
           "date": "2027-11",
           "prob": 0.0,
           "fatalities": 0.1
+        },
+        {
+          "date": "2027-12",
+          "prob": 0.0,
+          "fatalities": 0.1
         }
       ]
     },
     "Myanmar": {
       "iso": "MMR",
       "prob_peak_12m": 1.0,
-      "fatalities_sum_12m": 1066,
-      "fatalities_peak_12m": 112.4,
-      "trend": "falling",
+      "fatalities_sum_12m": 1104,
+      "fatalities_peak_12m": 146.8,
+      "trend": "flat",
       "window": {
-        "start": "2026-12",
-        "end": "2027-11"
+        "start": "2027-01",
+        "end": "2027-12"
       },
       "monthly": [
-        {
-          "date": "2026-12",
-          "prob": 1.0,
-          "fatalities": 108.6
-        },
         {
           "date": "2027-01",
           "prob": 1.0,
@@ -369,25 +364,25 @@
           "date": "2027-11",
           "prob": 1.0,
           "fatalities": 92.5
+        },
+        {
+          "date": "2027-12",
+          "prob": 1.0,
+          "fatalities": 146.8
         }
       ]
     },
     "Thailand": {
       "iso": "THA",
       "prob_peak_12m": 0.9996,
-      "fatalities_sum_12m": 322,
+      "fatalities_sum_12m": 354,
       "fatalities_peak_12m": 66.5,
       "trend": "rising",
       "window": {
-        "start": "2026-12",
-        "end": "2027-11"
+        "start": "2027-01",
+        "end": "2027-12"
       },
       "monthly": [
-        {
-          "date": "2026-12",
-          "prob": 0.0665,
-          "fatalities": 17.0
-        },
         {
           "date": "2027-01",
           "prob": 0.3332,
@@ -442,6 +437,11 @@
           "date": "2027-11",
           "prob": 0.9996,
           "fatalities": 66.5
+        },
+        {
+          "date": "2027-12",
+          "prob": 0.9952,
+          "fatalities": 48.5
         }
       ]
     },
@@ -452,15 +452,10 @@
       "fatalities_peak_12m": 0.1,
       "trend": "flat",
       "window": {
-        "start": "2026-12",
-        "end": "2027-11"
+        "start": "2027-01",
+        "end": "2027-12"
       },
       "monthly": [
-        {
-          "date": "2026-12",
-          "prob": 0.0,
-          "fatalities": 0.0
-        },
         {
           "date": "2027-01",
           "prob": 0.0,
@@ -513,6 +508,11 @@
         },
         {
           "date": "2027-11",
+          "prob": 0.0,
+          "fatalities": 0.1
+        },
+        {
+          "date": "2027-12",
           "prob": 0.0,
           "fatalities": 0.1
         }
@@ -525,15 +525,10 @@
       "fatalities_peak_12m": 0.0,
       "trend": "flat",
       "window": {
-        "start": "2026-12",
-        "end": "2027-11"
+        "start": "2027-01",
+        "end": "2027-12"
       },
       "monthly": [
-        {
-          "date": "2026-12",
-          "prob": 0.0,
-          "fatalities": 0.0
-        },
         {
           "date": "2027-01",
           "prob": 0.0,
@@ -586,6 +581,11 @@
         },
         {
           "date": "2027-11",
+          "prob": 0.0,
+          "fatalities": 0.0
+        },
+        {
+          "date": "2027-12",
           "prob": 0.0,
           "fatalities": 0.0
         }
@@ -598,15 +598,10 @@
       "fatalities_peak_12m": 0.0,
       "trend": "flat",
       "window": {
-        "start": "2026-12",
-        "end": "2027-11"
+        "start": "2027-01",
+        "end": "2027-12"
       },
       "monthly": [
-        {
-          "date": "2026-12",
-          "prob": 0.0,
-          "fatalities": 0.0
-        },
         {
           "date": "2027-01",
           "prob": 0.0,
@@ -659,6 +654,11 @@
         },
         {
           "date": "2027-11",
+          "prob": 0.0,
+          "fatalities": 0.0
+        },
+        {
+          "date": "2027-12",
           "prob": 0.0,
           "fatalities": 0.0
         }
@@ -671,15 +671,10 @@
       "fatalities_peak_12m": 0.1,
       "trend": "flat",
       "window": {
-        "start": "2026-12",
-        "end": "2027-11"
+        "start": "2027-01",
+        "end": "2027-12"
       },
       "monthly": [
-        {
-          "date": "2026-12",
-          "prob": 0.0,
-          "fatalities": 0.0
-        },
         {
           "date": "2027-01",
           "prob": 0.0,
@@ -734,25 +729,25 @@
           "date": "2027-11",
           "prob": 0.0,
           "fatalities": 0.1
+        },
+        {
+          "date": "2027-12",
+          "prob": 0.0,
+          "fatalities": 0.1
         }
       ]
     },
     "Indonesia": {
       "iso": "IDN",
       "prob_peak_12m": 0.9945,
-      "fatalities_sum_12m": 328,
+      "fatalities_sum_12m": 323,
       "fatalities_peak_12m": 47.7,
       "trend": "falling",
       "window": {
-        "start": "2026-12",
-        "end": "2027-11"
+        "start": "2027-01",
+        "end": "2027-12"
       },
       "monthly": [
-        {
-          "date": "2026-12",
-          "prob": 0.5481,
-          "fatalities": 24.8
-        },
         {
           "date": "2027-01",
           "prob": 0.9914,
@@ -807,6 +802,11 @@
           "date": "2027-11",
           "prob": 0.1488,
           "fatalities": 19.2
+        },
+        {
+          "date": "2027-12",
+          "prob": 0.2181,
+          "fatalities": 20.4
         }
       ]
     }

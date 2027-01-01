@@ -1,7 +1,637 @@
 {
-  "generated": "2026-12-31T01:19:05+00:00",
+  "generated": "2027-01-01T01:39:46+00:00",
   "window_days": 14,
   "items": [
+    {
+      "country": "Cambodia",
+      "date": "2027-01-01",
+      "title": "Thai-Cambodian border in 2026: the truce holds, the crossings stay shut",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Sb2RFYmN5a25ZWjdTZC12U0VnanVaS1RLVEo2RDk2YVI3bFEtamxzV1c1d0NrQ2RrcFRNRmt2U0RRVk96VW82aE0wSk5MY1M1WWNTWlFBdUo1d1pEVGxUQU5tSXJCSlE?oc=5",
+      "source": "Nation Thailand",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Cambodia",
+      "date": "2027-01-01",
+      "title": "Man of the Year 2026: Prak Sokhonn steers Cambodia through diplomatic storm",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSEp5dHZ4em5nc2VQWnA4cGs5QmRZcFQwYl82aEt2N0IxQUJpcXpOaFN6dUZIbW5LQjA1ZG5xVjQwMWNyLUtKUFlUMkJSclRWZGUzNTI3cXc2TFJGVmoySUJhMGE2cV9GbmJmZ2o3TEQzSk1YV3BNSXFaMTF6ZHNwSjREMkpGMzBtMmItLUREZjgtZEY3VDBoUVV3bDlpcWtpUTFGNl9vU0pNY2ZDblEtZVducmE?oc=5",
+      "source": "Khmer Times",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Cambodia",
+      "date": "2027-01-01",
+      "title": "Nation looks back on year of diplomatic gains, border friction",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM2Q4MXIxbmphVDNmSzRkYThuR3FMRDVHN09MME1zNmNIMFdCRGVQS1dqZC1vOExPclBScFRtWmRtRzlhNDhCSk91Q25XNVZzZ3FRTWpEWFd5RGtTZFNhLWtHZTgxZE9XR2VZNUpZVG9jT2hYRGd2YkVkVlNWWmJ4Zm9jQnROblNybTZRV2RENlZ2OXFYRFo5ckZrU3JwU0VYV2kw?oc=5",
+      "source": "Khmer Times",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Myanmar",
+      "date": "2026-12-31",
+      "title": "Myanmar’s Lost Decade and My Hopes for 2027",
+      "url": "https://www.irrawaddy.com/opinion/commentary/myanmars-lost-decade-and-my-hopes-for-2027.html",
+      "source": "The Irrawaddy",
+      "kind": "media",
+      "via": "Curated sources"
+    },
+    {
+      "country": "Philippines",
+      "date": "2026-12-31",
+      "title": "Protesters urge the Philippine government to join those seeking to impose sanctions on the US over what they call an illegal airstrike and imperialist aggression.",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbTdnNUkzRG5lMkRiYVIwdVFSY3lzWFdOaDJRUG9LV2ZpZjVUNl9QOG5TemJ4R0NId1hsbkhUVkprTDFHVXp5dlZPNFYtNC0xSlV1M0QyelVlbkZGRDdTT1QwbVRFWFA3Y3VsRHVXTkdTcHZid01hcTdHRm5vdVJpSEFvU1ktVjk1Y3FmdUJSNW05RDJVQlBCTUt5QlpaLUNlMFRONmFTWFBvTW5INi01NWxpUnc2c3ZudmhNVHpkaDFNRUpYN3NKRWxkRkZCV0RXQlo5M21pWDZCdjQ?oc=5",
+      "source": "Facebook",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Philippines",
+      "date": "2026-12-31",
+      "title": "EMERGENCE | The Fractured Indigenous Resistance (I)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQXzR1Yl9pX0tac25IcXVlSFR1NXp6SUVoNHFTdXhZNURBbUgtbndlWGNrcUpFVkk1cU1DQnZzNXZNdy1GNVlobEVyVFVNQWF4YW42SnFBXzgzMXMzeE5EbS05bHJuSjJpRWZlb2EwOFpubEVWcVpzUlhCX0JRR0tYQWZmN1l4NTRNMnFTZC1yaTFib28?oc=5",
+      "source": "MindaNews",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Philippines",
+      "date": "2026-12-31",
+      "title": "Duterte trial in The Hague exposes machinery of drug war killings",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11RjJjTDE2Wm5jNE96eUd4QUd4aWFPbjdpTVg5LTZGZlAySmRUUldGMGZlQTNGZ2g5Z21uWnFHVVljX2duUkVjZkpCUFFhZ3VmVHZNUUVWa2trUmpuVWFOYkxZUm1XcnhP?oc=5",
+      "source": "World Socialist Web Site",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Philippines",
+      "date": "2026-12-31",
+      "title": "2026 Yearender | Southern Tagalog perseveres amid human rights violations",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLW92MG5Qb3RzR29rM3oyd3VKcDNwM2hOb1ZwQWpzcUZfYXl3TDd1ZlVFUWE3Z1o2WTVfWkhBemQ2T1c2TW1qVEF5RGlVNTVTZFg0MTl2dTVXUlgtOWlSRE5sYTdQdkRhUlFNYVkwNGY3cDZYNnItcS1BRVZoeGk4LUtreWFUdVpKQkw4UGRTZWZmVzVKOEUtTA?oc=5",
+      "source": "Bulatlat",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Philippines",
+      "date": "2026-12-31",
+      "title": "Fair probe urged into crash that killed 75-year-old nun on Christmas Day",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbEt6R09sMHVSMWNmOS1zOU5LYmhnR3AtX0MzNWVWSEhkci01RUZ5aFVTelota0dMZVF5NW9lQWY2NGVtUmY2Y19XV2h2Tnhqa3ZLTDFoZ3NVbFFRNE9SblV3RWNzbFFIeUhRZmp2YXlWQV9yWnlqV1R6bTIyMzM1Rjh4WXNBMEcwSFdBVEJzQTYxejRwSTZWcERtb2hmVTdHMXRGb1lVVXJhdTRVLURJ0gG2AUFVX3lxTE8tUEtLYmVhNk5QMDF0RWxtb2g4LWpHUUI2UWtCc2R4bDdVY0gyQVotaEFpZUdvcjdjV1lqRnpOb3kyZmE2TXdlUVBuRGJTblFHcTJ2M0ZrWEhCSFlBcXFmRDIwMWJCWVZHX0stWmQ2NTJDd2QxQUNCYkx2c0s3ZnRSTlg0eUVuaGY2bWlEa1lzTmFVYTBfUEZJbl9MVzU4d09pRUN3SjBNYkUwUWdfTVRweEhrNnZB?oc=5",
+      "source": "Philstar.com",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Philippines",
+      "date": "2026-12-31",
+      "title": "Philippine Catholic groups question police procedures in nun’s Christmas Day death",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTXBmYTkzRGQ4RElKbHdOM2dKZGctWGZIdmUxR2hrNG11SFJtSmpRQklKSEdBYlg3ZkplZS1qN05XWTlzSE4yamJ6emYySFpOaWMxSGhaN0lNMmMtX0tyeHNqR1pFaGdnWHpfaFJ3eFRJZkNGMFZKalNBYUpXTGFILXF1Q244UmhQZ0xKb1FfbHMtS01keG5maXF5ZHpPQl82bFVmRWVEeGdENFViRWxpeXRsdXlQXzZudk5NbHFfcmxQamc?oc=5",
+      "source": "Herald Malaysia Online",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Philippines",
+      "date": "2026-12-31",
+      "title": "Religious group demand fair probe on road accident that killed nun",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT19hby03MlhSRF9xaEtnWDVNVjRHcTl3cTRUQ2t1cE8talZ3ejRBanlFTTh0dVN5VVVrcU1mZEZIem1zRjNZcjNjZVZIQkxudVJVYUV5c2lQcmJkelQtbGRqRV8ycFY0WmRuNW1sdTA2UjRqSVdIWXV2R1RCbE01TnoyUC1CMG5qVDcwNHRNWDQtblNwU0huU3BhZ3BYTUxP?oc=5",
+      "source": "Davao Today",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Philippines",
+      "date": "2026-12-31",
+      "title": "Nearly a decade after the siege: Displaced Marawi women are fighting a slow war",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa3NjdzQzU2VnSDc4enFsTGV4dDRudElnWHo4dk1MQk9qUDNtVFNGMXJFVzllSHptNDVGZU1MUzNMVVh1VXVnazFzSzZYeWVMN3FFRFo3emNwVjFvVnRZc0YtUVMzZ0tRMzhMdkxmT3JDX0lhd0R3SXRmMkNiZG9tN0xDd3p4NWJ1SjBMRkR4T1QxOTlmV3pxMHQtcTZRblkyVWt5VThieFpYejdSeW96ZA?oc=5",
+      "source": "Davao Today",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Philippines",
+      "date": "2026-12-31",
+      "title": "3 motorcycle riders killed in 2 South Cotabato road crashes",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQVo3bXcxb1lvR1pzUi1EWVVRNEFGLXBrZldvVXhnSnpuLWxDZDQzM1MzZ19FVEdlai1ORDhNVGVFcnRFWEZKbzV1czlEeEszZE1id2xpM0RSMF9JbjVnSzM1Y3lSQklNZkhXYUFGTU9SZ1BHRkpQYXBzaHE5MGJaYS1LNDY2cmFuMk93VTVSUWd4SUVrbDJodlBpbUZMOTNVNlNTX1BMbV80RmR2Tmc1cGJR0gGyAUFVX3lxTE5BWjdtdzFvWW9HWnNSLURZVVE0QUYtcGtmV29VeGdKem4tbENkNDMzUzNnX0VUR2VqLU5EOE1UZUVydEVYRkpvNXVzOUR4SzNkTWJ3bGkzRFIwX0luNWdLMzVjeVJCSU1mSFdhQUZNT1JnUEdGSlBhcHNocTkwYlphLUs0NjZyYW4yT3dVNVJRZ3hJRWtsMmh2UGltRkw5M1U2U1NfUExtXzRGZHZOZzVwYlE?oc=5",
+      "source": "Philstar.com",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Thailand",
+      "date": "2026-12-31",
+      "title": "US Says It Worked With Thailand to Ground Iranian Flights From Phuket",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yeVJia3dNLW9VQ0ZTY0ZvZDNveGdEYl8xZVZ2cFFvYm04Snk4LTd6bnVCdm5aUEZ1bURkYUtCZV9EWkVzNW1RMzRzNk8ybmRDZlAwdFNzeVl6ZERiM2Jva2xIVFFjbGEzVnpDeXpzS2VfaG8?oc=5",
+      "source": "The Defense Post",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Thailand",
+      "date": "2026-12-31",
+      "title": "Canadian tourist and Thai man killed in Koh Samui motorcycle crash",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkxZcURlRUZNRzg1U2JMRHRLMzRWMlk2NFF3LWt1VktOQU5DU1lTV0hDRlBfbEMzdmUxTnVBbUhsV1VTblNpT2RSS0h2cEExbzF0SVRNVkJ3aTZQOGQxaHZncDJJRkV1UFczckJURktpRU1oNEliWEZuMGRzMnZJWWhJTU9JZmlxSjVPaG1MVHo1TEkwd3l5LQ?oc=5",
+      "source": "Thaiger",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Thailand",
+      "date": "2026-12-31",
+      "title": "Thailand Defends Blocking Mahan Air Flights From Phuket",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12UUpwNDdzbnVtcEtNMWFrTkc0V1RDZTNiUXhEUXhzMmR1TVJOMWhvRzVPenVwTmZUN2ozbjRPbWp6Q0xuYmVaeVZtdmZ0MzVaSWRJWlVlR1llVzJmNlRTaDlzUXBhbjA?oc=5",
+      "source": "cwibc.co.id",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Thailand",
+      "date": "2026-12-31",
+      "title": "Road crashes kill 60 and injure 333 in two days across Thailand",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PRDlWaUtXbW5MNGtXcVk5SlZPMW03aTlYOXFObld1X2ItUVJ2YkZ3bjFreGR3Rks5SmZFYm53aVVmTlBKWmNPZ1pQMjg2bTlUa1o3YzZpeUw0NFdNUHZZZ3d3?oc=5",
+      "source": "Nation Thailand",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Cambodia",
+      "date": "2026-12-31",
+      "title": "Displaced Farmer Finds Hope as Government Prepares 100 Ha for Farming",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGNTcUhzLWJLblBWZ0ppTHN0RWdLRjdGQzhHekFiWl9faE5HNGFPY19ORVV2OERJZ1puWHFyY05GYVVTZi1oRUw1RnBnMWRLOVJuZDRwN25nck9sTS1lYmZ5bXBndUNfOXpCUW1nd1FWeC1jZ2JhVHdmeDFRUGUxVllGdzdDRGZJREtJbGZ0UmhPcFN1ME1odFJKT3JzaXl1REFOXw?oc=5",
+      "source": "Cambodianess",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Cambodia",
+      "date": "2026-12-31",
+      "title": "“Nothing is as important as our own lives”",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IXzR4cVNhODgzZmlaeWFDYW5VOUp6NzBXSlRQVnh1X0hkWE4wMzloUHlvVlhIdU9DbDFpWFFOeWdTZ1ZWLWg1OTdnME1ERnRURFIwR2FOY2N0VWQtdDZ4ZmlNd0xQbnRmNjZXNG5mOGZkX2t1U2VfTVFCSQ?oc=5",
+      "source": "Unicef",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Cambodia",
+      "date": "2026-12-31",
+      "title": "Holocaust Memorial Day Trust | New Year’s Honours 2027",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1KQ2M2SkhwbEd3R29KM3QwQTVmMkZ5Z1pNajlfNjJmeDRyeFJaREJJanFDSW5QcFhFVjBJ?oc=5",
+      "source": "Howl.Link",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Cambodia",
+      "date": "2026-12-31",
+      "title": "Cambodia records 1,631 road traffic deaths in 2026",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSy1rOG5kX3I3VzVrNmZ6LWJWbU40WE9PVm53WFdITHUwY2MxMm4xRWt6Z29WNkE4ZHh3WEI4eUNzNkNkcVVncy1GVnR6anJGaDhOaG0yQnRES291cXo3SHlxNFY3VnBjcWNpWlphQnBmcFRiSnRGYktVdTNIaE1ocEs4eGN4QlZMbHRyS3llOEJGV1J5cWg3eXhURU5vbUR4ajM0NW9GbzQ1d0NLSEpSdFlB?oc=5",
+      "source": "The Star",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Cambodia",
+      "date": "2026-12-31",
+      "title": "Student who went missing in Asia may have been 'bludgeoned with a shovel'",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSG05NWJxSVNLRTliclMzUDU1UkIwbVFRcFFrVnAzU3ltNVdNQnlKeE5XZk8ySkpBaUpIQUUyTVJGTnhmNU4wZE1zc2N5NHVBdWx6ZlpOWlVoX3RxNmI2RHQ0Q2RyYkV2eWNlTjFwSzIzcXpPUFhxb1o5RGw4R3RzSHF0alM2aEU30gGOAUFVX3lxTFBSRXUzWEVpMTlVSmVNamdZMFFjbTFtRzBtaUMzR09wOVNVb2lueXRaOElhalAyVGM2eFVIMnBvZHcyNUgxRklfdllMNE1mbERpVmdVbE5CYWNvYm96WFlMVThXUy1tSldRbVhGQzBqTkJoYl9rZE40cEI1UjNEV095eTFlLWdpc04weHpJakE?oc=5",
+      "source": "Wales Online",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Cambodia",
+      "date": "2026-12-31",
+      "title": "Thorng Chann and Chansareth Hong successfully make their case for pardons before Senate Judiciary",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45MmpPWWJkZmZNa2g0SktJcENQdXh5WXRYMGRxSFhrbE1sQTd3SlFSYlFjWlJ3RzFsenJOVG00QV8zaEtJRDl4UXAyV1ZCWmk5UUg2MFVfbTVoNl9nS2JRTTBMR1A3a01IcmlaUGwxSndiVDlfeUN3dg?oc=5",
+      "source": "SteveAhlquist.news",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Cambodia",
+      "date": "2026-12-31",
+      "title": "Chinese Ambassador visits Banteay Meanchey, extends New Year wishes to border residents",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRFYzNXdNYks3bDhsNEh5eFZQUE5UUHF5WGlVNnVIZ1habjVOdG9TcWNoeGdTWlMwMjM1WFdnQXY5RUlIclh2Wk1LeE0zTy1kZUQyY3VNVlotc2RiNFlQUTVPU01NNDVHZGNvaDMzVW9IRE9IWDF4eUVjTEMyZFNnanpvYlJkWWxUMHZEa0tkeWlFWXR2ZVF2SjVjMDVjREFrcVAySEJUTi04dG5uMWROZXRvZXgtNlBJVG1qSGVqZ0ZYN1pL?oc=5",
+      "source": "Khmer Times",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Cambodia",
+      "date": "2026-12-31",
+      "title": "Trapped in a Cambodian scam compound, he could think of only one place to turn for help: ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMW50MndaOGxwVEwwVXIzamVHd3ExLXlQc1Q2T3R6VTFEVWRGQlJpeTBTNXJycTZjWVQ4YzVvQ0VpQWlfeDNJUVB1RTRURzNLUlZKRmNtTGU0aGRxbUQ0QVRkVXNROVg2QmdqSXVUZE92WmZyekJ0T242RlhBelczY000Nm9QY2lna0VGbzI4T2ZEYzUxeDhuV0lySEJBZTJfSmxDVDJacHVJd3ZUalYxN3c4enFoWWRIanB0MXcxcTVPaW9VNldOUVhkbUxndnNhOEV3TmJJQUVOMlJQ0gHiAUFVX3lxTE1Ha3d4OHRsOFpaZnM3MWNWQjVoNGwwYXU1R29jNVJUZ3JvVl91NnZoNzJPWjJxbGZNRmM3Q3dXQ3VxbmtqQWpDLWE5RVRCWkZBQmw1TEFpYmVIWEFGenFObVVJX2dnUFRfb3BzbVJkOHAtb2N5SkswVlNuN0tobjB0MU5GdnlLcGVySXg1N1o2cFRoVVZoV24ydmlKWjU3SlpxSkU0RWUwMGg2QktacFBleGxTd1MyRGF3UHZsNTgtdWl0MGpBLUZtYnFhS3YxSTZiU3AwZzNWT3F5MWJWMmctVGc?oc=5",
+      "source": "myMotherLode.com",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Cambodia",
+      "date": "2026-12-31",
+      "title": "Cuba and the Dangerous Dilution of the Word “Genocide”",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSGczNzI0Y2NhakQwMHUxa3FfaDBXQTFyVjdVYWNPLUpXNU4yaUdGaWlPeGdWOVJWMTBQVllGRnhXd0ZzQTJhN2traklmMVVtd3paams3UnVucjBpRkVBd0E3NjlaOGxtSTQxUzNkZ1NvMkgyT3VqTG5MSGVLbFN4WlFscmctTHhv?oc=5",
+      "source": "HonestReporting",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Cambodia",
+      "date": "2026-12-31",
+      "title": "Thailand, Cambodia leave China talks with no date to mark their border",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWFduM3dpZ3RHbURaWTZ3WTFXUmJfNXlueTZjVHNKYzNsQ2phVkJ1ZWZHdXRKcFdvSWhWTEFRV1I5OFVlNzQtU281ampuRHV3Vl8yNFRGblB1STVjUFI2QTlzVlBwckZVd2N1b1g2ZThvV29UZ0szRWV6NGg0bUtVdHZlcDVPOVpzV2E4OG5nb3JKRzJJVzI2b3QxWERlNnc?oc=5",
+      "source": "IntelliNews",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Indonesia",
+      "date": "2026-12-31",
+      "title": "23 killed, 25 injured as tour bus plunges off cliff in eastern Türkiye",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd19sVTh4STZ3ek5rOC1EYVN6QjBiOFdCNGJsOTg0STR5bkV6cGVfY3Vicm1kaWVuY2xpMDBObFp0MEFfTFdWX1Y4NnQtNTNWLWNyV3gwYldfYW9vaGZweUNoS3lpZG90M0g2V0Q3clFkUm1ES1o2UVhwN1Noa2M3Ymk1dTVCSGxvSFNDbHc0N0RoN2FzTkVMSDBtdlEtS05H?oc=5",
+      "source": "Muslim Network TV",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Indonesia",
+      "date": "2026-12-31",
+      "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR24yb19nMzhQNndITk1YY3Zod1BjNktIVjJqR3hzYktVMDIzM0s3MElRV0E3M3BSVkxQNWtQbUF0TTNDa1J6cjU2THJkVjNfT2o4TlYwU1lweXFTS2pBVU95em9jdTdKOUhUdkF3SUlmbWJXLUFSYnVvYXI0WUtycHJNMVBFMFU5bU9Hc1VrczBkRmZZOEhlRHZwMGt4V0l4RDludk91UHR2eGhvRmVaSGZXemlxQdIBuwFBVV95cUxPOVJUaEZUbFAzcC1jc09KUmkwOFJhcGVQaTRHTjJ1am9vWGZ1a1RiamNJMTVQZzVsNGdseEdQWmJ3Wld2Z043WUlGTTlsbVd0TnR6Nk81X3lDS2ozR01YNzFTSnBteDU1WUw1amtiel9Za3NLRjZmOEVTNUQtYU1mdDhHTEpNSGR1eTJ2VG8xbkx3QTUyWlZySklkVVBLXzlSLVBSZjI4eEFsTE5UaXJKcVJNbTRZMkZBNVJR?oc=5",
+      "source": "Al Jazeera",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Indonesia",
+      "date": "2026-12-31",
+      "title": "Magnitude 6.8 earthquake strikes off Indonesia’s East Java coast, no tsunami threat",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMHJKUm8xTlFwb1RtbTZOSmdUUVEwbC1rb2VfWkp1WVhfMlpvMGVRMW9TLUtCMUFYZkxNNVFtRE1RUmRkVmg3dEhESVhjZWVyS2F5ZEZKd2wtMGdTOVBpRUlGNnU2dW5SQnl6SHVxTUVYMFZjVGFkX1h6ejMyeVlydmxmbHZqNW1UWE1VMlVqcVEwNGk1T0FWRldxWWJ5dWFWbFp2aHRZeVN3cXBLRGdYSUstd3JuYzZqTXVqZ1ozYWhZZUpRSU1qQTlsTmhjQ0FyczhQNnJQRXIxa0otY0FqR21MR0ZPc2wyRC1r?oc=5",
+      "source": "TRT World",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Indonesia",
+      "date": "2026-12-31",
+      "title": "Indonesia's East Java struck by strong earthquake",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXVvWE4zNkh4LUdYMUY3UjhwTGpkNU5VaVNuLWItWENCUzJYY1dDZFBZYnN1LXNjU3pXbnBzdVNvQkxpczBHaHI3ckthNDVZbmk5cnBwRVU5R2VmN291eU9PY3g0aF90dHM0NWdtbklxMG5EV2xXcHhzb1g1Z1o1SlNqZThCd0c4a29WeFBFeEkzeE9JU1E?oc=5",
+      "source": "Türkiye Today",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Indonesia",
+      "date": "2026-12-31",
+      "title": "Magnitude 6.0 quake strikes off Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWkpwRjNPYkhHdFBYc1JScXJkYmpPRWc0bmR2MmNsWVhyeTRYWTNPZkFSMldYV0U5OVdlclhzSkhQaEg3eWRlNnUwa3pObmN3QjFqNF9MSDMwbkxORXo5NjQ3elRSczlsVHpaam8tdzNJeW1kSzAwZnUzblk0QV9MTDUxUE83WjdY?oc=5",
+      "source": "Khmer Times",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Indonesia",
+      "date": "2026-12-31",
+      "title": "Magnitude 6.8 earthquake strikes off Indonesia’s East Java province",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUnp4RWpURnNpVVFuRlBLcHlibjI4X04ycnVlV2h6alIybFh5U0drUll2cy00SUZlVk1ORTM0UWhIOER0d3h1YXBnUkF4TDU2M3dOZGM4TlBlaV9xTS1lbmoyRzF4dnhzeEdORS1fWlNmNTg5US1aN0FNTkc0d3ItcGZTbU1MOENfMElWbVJiVEl3MVdwUVJxOGYxSGI?oc=5",
+      "source": "Muslim Network TV",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Indonesia",
+      "date": "2026-12-31",
+      "title": "MER-C provides winter aid to displaced Palestinians in Gaza",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQzc4elR6YUQtUDhYRkJHeDdxNHQybk83MEhxVFF2ZElnSjN2cEZkMm9naWtiMndnYlF0a2tJQlIyWUV4MDhhZDEyaFB5WFNCekRHZDI4SU83SjNFc0QtN2d1UE42NE9xSmxnS0tDajIyM0RFM005QnZnTTNMbzdmWC1UZ244NkRvRmxyNmVHem1ZQ1FjMmo5eS11cVlKSUtlMFk40gGjAUFVX3lxTE9DNzh6VHphRC1QOFhGQkd4N3E0dDJuTzcwSHFUUXZkSWdKM3ZwRmQyb2dpa2Iyd2diUXRra0lCUjJZRXgwOGFkMTJoUHlYU0J6REdkMjhJTzdKM0VzRC03Z3VQTjY0T3FKbGdLS0NqMjIzREUzTTlCdmdNM0xvN2ZYLVRnbjg2RG9GbHI2ZUd6bVlDUWMyajl5LXVxWUpJS2UwWTg?oc=5",
+      "source": "ANTARA News",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Indonesia",
+      "date": "2026-12-31",
+      "title": "Indonesia says has evacuated more than 5,100 from riot-hit Papua town",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmxNQjZLWkwzbkcwQU9SQ2pSM2d3bFdWbjVQM3dYRF8xVE1ibW9wd00xcG9VUm1tTXZkUmJPUDQ0dlN1Q01Gdm5mYkJMRnpSSWdLUmtnWXUwNlRwdGh1bFJlUkFjZzZ0Rlc3djI0SlBxM2MzUnEwVW1kWXpZSnNnaENYNHRrSS1EbTRMbzI0MC1UUGxlekxwblhpbUR3SU40TU9TRlBXazQtWHht?oc=5",
+      "source": "The Sun Malaysia",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Indonesia",
+      "date": "2026-12-31",
+      "title": "Fact Check: Did World Bank Accuse Prabowo of Lying at G20 Summit?",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONnMzbnlob19BUVlTd2xtbzY3Q1UzajhmdFNnLTB3WWIxNF9aVGlVeDlwSnF5dWpIRGdMOHJLMHdKaWFIUW1sY3Z5NWR4UE8xRE5reXZ3VnJhaWIxamo0RmJvWkxzdnVNNUVWTkFGaE1sZFdrMC1wYVpZaGdKSFlpX1oyTEo2WDdkZndTYzVfUlcyVnd5NnlQNWtXaG4?oc=5",
+      "source": "Tempo.co English",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Indonesia",
+      "date": "2026-12-31",
+      "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWVhIZWZTUlpybF9RQy03RFJ4UnQ2Q3dzWkZodTM0U2pNYTEwRFpmQkkxc3NQbUNHY2w4T3ZsRU56TDFXdWlmODAzVjZMcE1GTDVSLVo2czJfWHpBVUFnN2dhakJ4QTA5SFh0M2tWLUF6alE1dHE2ajlXcTBhWUl1RmU3V1Z6R1NBczNfeHllTG1RcG1mVEgyXzZGcXNOemFWSUUyZUNmUWdoS191eW1OVjF3U2hnQ2ZrdWstcVc4RmxoYmdWclRHRWltY2hhNURqNzlPYm1UcnVSamlORDR2bnl3?oc=5",
+      "source": "The Jakarta Post",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Indonesia",
+      "date": "2026-12-31",
+      "title": "East Java Earthquake: Damage Tally Emerges as Trains Are Halted for Safety Checks",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaUx0Qy1fV0NLdWNYeWwzNF9lRnZCQ3VhdkVmVEpuREVFdS1MVFhza3N6OXZONGpiWDNXWlpXR0QtNWd1LXVjZ2xPNjZYX0g2WTVCdk9fSENkalprYjdLbVVYLVRFUDlobGU5NHN3eWVzMlBLb3I2bFBiSHNIZHdmNm9iZW9Ja3RJMFlMUF9UY0RhV0o0OGF4aF9lS1NTUFJOaHh4eG1ObHdxZEJNZlVoVXZyUnhRakVFT3c?oc=5",
+      "source": "Around Prague",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Laos",
+      "date": "2026-12-31",
+      "title": "Can Myanmar persuade rebel armies to join peace talks with China’s backing?",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXJrY0lpSkNHMG15ckx0bWVfbV8zX2ItYldwX1RvQS01dGxCSXFMODdadWhrd3B1Z3o3djJDUzhDNWFibXhTVXFUMFlFajBLRDZ5bTQxMlBPWXRHcTFTR2RkX2dNTllKM0N6Z2VkZW9GOElHa1ZJWW9SY1Y2NVY0dGtGV3FaLTF5V0otdlFxcjY4VmhmMHMyX0tlb2RRRk5SNTAzMlJxVVJWX3hUZmdTLW1IckpOcmpQSWxUdVln0gG-AUFVX3lxTE03U2N4WWZ2MmJlWHdHaVlHZlFrcFVxYVdpcVFoQW0zaUhqSDhjUE5CVnVYOUJMT2VYQkVqWXBfdmljcUpBeHRHSWg4aHRWQTdoTUNseFZXM1FuVHdtZ0NTcmdOMDVSbVhLYTkzc3FlX3B2cmdscUFTNGRxS2NDeklmc2YxWTZrenk3SzNUYm1RTzdMMk5BS1RObUdNVlhjbnl6YXRGMm1QSzlYczYwc2ZlRGY1LV84cUNHZll4T0E?oc=5",
+      "source": "South China Morning Post",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Vietnam",
+      "date": "2026-12-31",
+      "title": "Cuba is ready for dialogue with the US but 'will not negotiate under pressure', Pope Leo XIV calls for de-escalation.",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMm9Ja1ZmR0hlcUZvUFF4S3dnMGtXT2xnRG9mQXN0TTNBLUw2a3BFWXU3d0o2SlJmaUs4STBCSmk3ZWlRNzNxZ2JxZEVVOUJ3MmdMN2Z3QjN6a3ZaS1hLNGpmV0lmcmZ1bWplcHdSYnZHZkRnbUxpOWd2MU8tTDFnWF93YkNXT2pZRXFyX0NHLWRhdXZRUFhNX05RSzI0X1VPcHBJWHJmTnNUcFhOLW5NVGVreFlXczJmSGVqM2M4a0FKVmpaVktsMEthSjI?oc=5",
+      "source": "Vietnam.vn",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Vietnam",
+      "date": "2026-12-31",
+      "title": "Zika Virus Confirmed in South Africa in Traveller Returning from Vietnam",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU3V1SnZ3SkNxZU8wM0l2QU4xbnByalhmc2RHWjhQVDJqenhUY1F1aFZDeWE4UEN2ZjlKSkpnZkE1MGZEcnNLLV9xQlRpQm9nREwzdWVpOXVNd0pvRzhmVC1LcjJVaVFYdGVUcm9DY2ROVlRhNkJaNDRYcjJGSEdzYURkLXM5M2lSZlpoTXdDMEVSNXM?oc=5",
+      "source": "UrduPoint",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Vietnam",
+      "date": "2026-12-31",
+      "title": "11 Killed, 3 Abducted Citizens Recovered in Security Operation in Khuzdar",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWmF4UWV1NmFxR2VPX2I3NlBXYUhEcnZPNWtYVEpTdU5rUlU4elNES09YdFR2UFpWLUV0LVdxdjVSMDFXbF95TUhnRFJfcmdUTkFJZEtMa2lNRUlGWkhTTlFfSTdObGxpa1QzUmE2TkZiLVkzSzJXcUZfa2s1d2NRWDJRMm9IYzNvVU9zeUxyMktJcE04dllSakphNA?oc=5",
+      "source": "UrduPoint",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Vietnam",
+      "date": "2026-12-31",
+      "title": "Abbasi Praises Security Forces After 11 Militants Killed in Khuzdar Operation",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSHBpOVBHZklmcko4cW9XQ2FHTTM3M0NpOURtX2xiU0ZaVkh4TXpJMWlQSFVZelI5NnZZbzhCajl4Z1Zkb0JVcmxBTWlOMHp4aTUwVktpT1c0eWhraEo5eTZsak83N2R4Y1BqSmdmOWhSWEJnMkJOVVZiS21Cc0laMkFwM3pQWXFZS29uOV9LdGUxLUp3TzZ0SWRhU20?oc=5",
+      "source": "UrduPoint",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Vietnam",
+      "date": "2026-12-31",
+      "title": "Six Killed, 11 Injured in Van Accident in Lower Chitral",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQemdyVV8tTzlSNlkzM1BjX1Q1cXYtZk1GcERVanNCVHgyU0tteWNyTlR4d1JXZFRreTNlWGZXSVJ3cnUyYy1SN01mSG8wTW50Nk1WLXpTa3dkelNTT25LNmM4WExZSWs1UVdkTWdRTlpleFh5N2gwS29RV05SQmJDVTRiRDEzNUN6dE9ES1FsaVhnaXlMUVNSUFZyMA?oc=5",
+      "source": "UrduPoint",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Vietnam",
+      "date": "2026-12-31",
+      "title": "Two suspects in constable’s killing killed in alleged police encounter in Vehari",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNEJnZkc2SnZNeEg1OXotemxIbXdpaS1vYU9hOEpQS2FDTTA5ZHZYdUtXY2EtNGtjOGJTLVhrYllNemFDNGF6Yi1YRXBHQm5wei1KTy1fYWljRm5FN0JvRUhER3dFYnRjMnJ6STh4VUF2bUdrWHVuN05CM3pBM3R0Xy1sdkY3amVTYV9LMmIweXJRU3U1RUJj?oc=5",
+      "source": "UrduPoint",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Malaysia",
+      "date": "2026-12-31",
+      "title": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwUFhKMHBkUlR3dVREaWlrR29ySUtEcHpSUkhiV2puclFUWmkwbTJyNHN3OE5ZeWVMelU0TzktNDZ1OHhSd1JtOElNczN5blViZ0diakZDVVNxWGlrY0Y4RFJVLWR4cno1SEJpdm9pM3k3ODc0bl9zdlpwdw?oc=5",
+      "source": "Yahoo",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Malaysia",
+      "date": "2026-12-31",
+      "title": "Avalanche buries Kashmir village, over 60 feared killed",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BZXZtX2dXSHhMR2psUlVNUnQ0R2FBYm5Wb3gxTEtDbU9UQzJhYWk2Y1drcWlpQmprakJ5dWpoTE9MLUM4SVNvNlRXSTBmajdFX2FXYmlqei1qNkJPWENXd0poUTRROEhjdloyMWZIM1pZanNGaURJaGxEWQ?oc=5",
+      "source": "The Sun Malaysia",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Malaysia",
+      "date": "2026-12-31",
+      "title": "Motorcyclist killed in collision with car on Jalan Bundusan in Penampang, police seek witnesses",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZHZqLUU4LXR1SEJxbDlsblpGbUM2c2dJeEpEQjhGZzIxTk4wZE56X1RHaFMxY3hiampOajdNWWg5b2ZMRzhUMW5qQnp4U24xMWE1cVduX2tGeVpWSVFDR0pGa2tkRWZ5dDNzc1JpRkJDWEsyYnZpYWdlQktGM0hfUnVzTVN1OHhpdC1WQnoyZlBEYWY4VUFDUzk3QUhpRGZWYnJibklkY3huUkVMb0Y5cGg1bkxISllNajBOWmM3dWhnek9PMTlMampuTUlmbDM5UVJaSnJ2bk53TE12QWo2a1lWWWFudmvSAewBQVVfeXFMUGNRV01FTzhDbG9OT0YtYnM2QU1fZkNfV25rZWRkUm5JUmliLU5samRVYVUzVktOTUpwNHZWTElleWd4dGlvaFFDdEtKSnJ1aGU4N0hKa2ZvT0RLbWJPNEZXR2N6YjIwalZKWkVXV01lOEtqeHdtMEZILXJIb242bUlvcUp3MGdiNW5KdnhlTlpVOTRDeFVXNTQwZ25aOEdBUC1pU1VuVUxBbl9YYzBPbVZ0b2tfVnRHdmtFT01qYXpCNEtVLXNCYmdkajlwR1l0bmFWVFAtSUdrZFpwdVN0Szh0bEpIMmVGZUxFUWI?oc=5",
+      "source": "Malay Mail",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Malaysia",
+      "date": "2026-12-31",
+      "title": "Cuba vows never to ‘kneel’ before US in wake of airstrike",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR0F6aE1GYmJMV3MzQlFVOXJySzlKN0dhVkFHZWZ4c2c0SkNMRU5DQmZ4bmVFQ0JtZDlvRkVpQ3VlbW9FOFpmZHFNVEhQRUl6cEYtT3M4enlWNVg1bV9jZFJTeVo3QkJtYXAxby1tcUNfeDQwYzFQN3ZoRkVuWkpGNEFyeDBYeUtMWlJaR3IyTmZNV3BpLWVMdWg0TW5YclZqMy15UXBpRDFfMExvaENlRlVNSVR1NnpP?oc=5",
+      "source": "Free Malaysia Today",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Malaysia",
+      "date": "2026-12-31",
+      "title": "Motorcyclist killed in Bundusan crash",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLTA3TUR2bDNnTTVuZ0l2RzFRcDBRSGRDaUx2b3RXc2xKQXJFMzRVd2tLaHpfcU9sLVQ1TUVuVzdwXzJUVTBKVmNfVGdKNHl0R1dQRmVRV2VrcWNjRVlxMTB2VVlYNGFWWGV3ZTZrYnk1aUNjMU03eTZKMklpdWRaVUJHSFJ1eWlZaWc?oc=5",
+      "source": "Daily Express Malaysia",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Malaysia",
+      "date": "2026-12-31",
+      "title": "47-year-old motorcyclist killed in Penampang crash",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObXhQLTNoV2tBU3FRNFppbVc3VWJvRGtpdUxya3ZqTU5UXzRRWlhUX3pCRWZ3Wm9CZ2lVOVE4Zk1ZT001Q2ZzVnhVWkZFY1ZGRGtOM1h0b1A3WC1nME53YXVCS05nNzIxeDNFV0FkMzkzQXEtTmkyYWpuVkZMRDYtMmZ4QTFsLVNMZVJfNVhkQVBaY1lmV0psMlo0MA?oc=5",
+      "source": "Daily Express Malaysia",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Malaysia",
+      "date": "2026-12-31",
+      "title": "Two-year-old boy killed in Kuala Langat hit-and-run accident",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd2FsS3VFcFNpR09oTFM4d211TG5mZTl6eXlMOThfQWVfcVNFZFlwLUJFQXp0WjBFTnAxaVRmSWx2WTNzLTd5OUVpQldFQS1ma0ZmVmloU2pLREJzZG5aUWJFdzJ1WVZzRm1tVVhpTzFGQVRTc1pLbDlsYnA2Vmt2bE9QVm5RbERnQ0JQTDhfN0dqZm5TYlI5S0FHa2ZOY2M?oc=5",
+      "source": "The Sun Malaysia",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Malaysia",
+      "date": "2026-12-31",
+      "title": "Latest Trending News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQelB1R05mOUp5TWJKRTNGQkk5MXJtV0pGeG4wT20wTldpNVlVaVRWeXIzaklJYUJPaktGQ2gybUI1T1pPemgyTXE4TV84c0NLR0lMZ3Nzb21CR2VmX2Z1eUFpb3pLQXhaTDExYjZUS1Q5TUVEUXY0dUhua2NNd2JZLWNmVWE?oc=5",
+      "source": "The Sun Malaysia",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Malaysia",
+      "date": "2026-12-31",
+      "title": "Kuala Krai reintegration centre officer killed in five-vehicle crash",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNclRobXlHLU5rTU5IT1pYV0lRb1Q4X0Q3cjIyakZzMFBFeWgyOVBpMm4yNWM1YmhUY3BrNnIxRVJPME84T09XWm4yVl9Qc0lWTFVkRkRZMUl1SnlaTVJBZFBUNndENVhkWEY3emtXZEpxUjhHVEo0X3U4QXA1WE92ZEhleE9fMjhuaW12aEZnOFo3MnR5QVpF?oc=5",
+      "source": "The Sun Malaysia",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Malaysia",
+      "date": "2026-12-31",
+      "title": "Latest Trending News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUlZRUGZCV2FxWm5hYkRFekV2NkZHZHNiR3YzQXRvYTgwb3VPZ0ZxVjdCdzUzTlM3MTE1OERTTUQzS2ZROXBIb1loWmxCcmRLU3BwX2FsVDktY19QYlVXY0R3cFcyOVB3d3RKS2VQSkNlVV96em5STzBUUndPalg2QTFFakpfVFJGQTdmZHBsNmxHeUx6VjI2OVFwVGlDRnN5bVBsOHNR?oc=5",
+      "source": "The Sun Malaysia",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Malaysia",
+      "date": "2026-12-31",
+      "title": "Latest Trending News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWjRsd25YaHFRNWc2czVUcjl1SF8tNzFsZUJSbHdpSVFiZG4yZGYzdGVQbEdQLUNiYWRrR0lSS3ExLXRKdEFQVUotUjZ2WEplWlBYUVZMaDcwanRzTExvN3RNRFgyWU9ENUhHNHQyZnFMZWNsWVVhVTdhUG9DbzFfMGpHZklNU3VBc2lkMGlGaVJsRkZSNDZBc0RJT08?oc=5",
+      "source": "The Sun Malaysia",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Malaysia",
+      "date": "2026-12-31",
+      "title": "Fides: 21 missionaries killed in 2026",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWhVUGZCUWZzVW1jaEQtMXZfd2hmSWgtZUptOXZaS2RQUGZmbTBRMnVvMjBYVjRDeWlkUFppaG9lYTJOZEtQRDduMFhWWWMwWjVjYlVXalpIb2NvUDJ0VW1jWnA2VThNSnI5MEhEbjBCRXltRnVwSld2Nzd0anZRZlVzWVhOaFE?oc=5",
+      "source": "Herald Malaysia Online",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Singapore",
+      "date": "2026-12-31",
+      "title": "Cuba releases dissident detained after US airstrike",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemx0a0xUcTE1SUs5eFNMTUhzejRGQ0ZyaW1KdE5hSjd6YzNZZUJTWUFTcEhib1BBUzhmd3YtVjBhcmJucWtsOTAzc0FtZnh6Y19kRUxxZ3JrQlFnSDdJWmhMMG55MjZnNmphekdDdXhiTEZZRTBaZlRnTFFGblVHaUt3?oc=5",
+      "source": "Yahoo News Singapore",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Singapore",
+      "date": "2026-12-31",
+      "title": "Site Of 1921 Tulsa Race Massacre Is Now A National Monument After Bill’s Signing",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SU3FQLU5nOTdfS2tkSDgzUzNTdHk5OXBCUWswTW5OLVN4YVRuOFFUdjBlTTBsV3I5SEpld09CYXhCbmdBTXRJbUlPRFZWdkxpWkdzbXpTdXBTRUtyUjRNY1o0Z2VpTFlCRDc5TXgwcmJ0SkZyblVXSg?oc=5",
+      "source": "Yahoo News Singapore",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Singapore",
+      "date": "2026-12-31",
+      "title": "Survivors, bereaved brace for 1st anniversary of Switzerland fire tragedy",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbFJtM2FVWDVSalhweTlCSkNiVGYzNDltMzd3WUNZVmRPbDVuVV91Y2lHQVdBSWNzLVQycGxiZVd6X2VNSnJ1TF9Fd1g5V05HVllLSUtuWll2dmxsbUlaN05uWEZmRW9sVDlBMnZqLVkwU09ITG9wTmxDeEFjODBEc3A1MXJMd3RrUDY1NWIyOFNhTXRRcmFHTXJPbm44WXUzc2hJTHVwZHVqZklJQ1ZsUHB1YmQ?oc=5",
+      "source": "The Straits Times",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Singapore",
+      "date": "2026-12-31",
+      "title": "Cuba vows it will never 'kneel' to US after airstrike",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR19NcmdmMkNXbmdkcnNmUm04MzQ3aG11ZmtmSUhHcHZpLWd3VnZLSWhXeDhuRGZZejlRdHZzdDlrNmIzZm9TMElxM0ZNbWZlS2NzOVRzS2luc3BlV0ZFSlA1a29sdDlkUnJtSEdQZ0tYMk8yenVmTUU3b1B5U3lhSWdB?oc=5",
+      "source": "Yahoo News Singapore",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Singapore",
+      "date": "2026-12-31",
+      "title": "Deadly avalanches in the Himalayas",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GbWlwY0lwcXlGM1o4bGRlMXNrRkhUT1NfcDE5SkFQOEk4dDZ4VXlyOTBNZnF6TWxoZUstc0JYTklSUkdxWHhKV01IQ0JocURqOWFwUVFfdWhHaURNS0pQTnFrVTNzUHhzRVVWeG11NDUyVVpBcWFF?oc=5",
+      "source": "The Straits Times",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Singapore",
+      "date": "2026-12-31",
+      "title": "Al Jazeera Cameraman Killed In Drone Strike On Sudan Hotel",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KVkdfU1o4OENsUlJMTWNfaHN5MU9kZ1Z5RURBa1dvQ2E2Q0JUcFFIU0d3ZktHYVpxX2Y0RWVueU9QYU44Q2FSSmtQbHkwRXU4UEQ1dU9EeW5lR2doTEpaYlBRVEgyRGI1cHhTTDVtR2JORzFSY0dOVm9JYUg3U0k?oc=5",
+      "source": "Yahoo News Singapore",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Singapore",
+      "date": "2026-12-31",
+      "title": "Russia-Ukraine New Year truce appears to hold",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPalhtSGNuNjFHVDZWWnZBXzBVbXR1UmFkcFZKcVYtZEpHc0NZMGVVMEZNc084VTNUVkFFNmhNWGxULVhzS1ZtMnV3ZUI0RGgxclVMQmY2TWxlejU2V1Q5dHFKeEp4VUVyX0paYjRSZm80Y2ljd0gteEw3MFoyUHItSQ?oc=5",
+      "source": "Yahoo News Singapore",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Singapore",
+      "date": "2026-12-31",
+      "title": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV19vZEhiSklqWkthNXJZckJ3d2R2TUJUbEtURERCUmVLVC1Bb0JQY1FVX2hhNjAxM0FhZ0xPTGVIZFp4T3NXdkV6YU9GeV9CelY2ek9wZFVrQW5oSzhpV2MxdE5oMnRXSi1OMjBScnh0ZE5vMmY4RENIY0RGZFl0XzZad216Uk1aTGxvMmlTSlA5TUVHbDZ6aXZ4VTlicEtXNVlSakFlUDhHOVRFcjZxWkRIcC1RTXdmOEVEWW93?oc=5",
+      "source": "The Straits Times",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Singapore",
+      "date": "2026-12-31",
+      "title": "Man shoots dead Roma girl aged 9 in Hungary, shocking nation",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjdXa1BmYTFvZ3gyNFZ2RE1QV2Fhb1RhdC1CNVA5SXlPMlJuVTJ0dG03ZEtPNmVqT2l6TUxGYU1uWU5hNnVaS19Rd3lqT2g1UHFoc256c2o2OFdESVdneGJkRGlUSXN5TmdXRzdLcDV3aWtoaU0wcnNxaFE2QXNtQ3g5dUZLa1p3LVVUU2F1MWdEZjVQTFJzX0d3?oc=5",
+      "source": "The Straits Times",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Singapore",
+      "date": "2026-12-31",
+      "title": "Avalanche in Indian Kashmir kills 28, nearly 60 missing",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZZEFpVURWWFhLbDFYT250eHp2TmZUSmFscUN3eHVxM3NETXIzNjZYMHFISGcxclNtWEt2WXhMYWJLTUdDOWRoNTQyb1NXb1hoVTlIS2pjbmVVdXdJUjlDdm1wWXZGeWt4el8zZ05wa1M0d1RzZ3VGOUZ2aGk?oc=5",
+      "source": "Yahoo News Singapore",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Singapore",
+      "date": "2026-12-31",
+      "title": "At least 60 feared killed by avalanche in Indian Kashmir, chief minister says",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yWHlrRDFUZkNDMmUwekMyX0JKdTFETWY3OHhjdGNZMDhfbnFoMmNjVGlhbE9QN1VlTFNVdXhsTDh2MUxsRnBqQjVrT2NNaWJnbWI2dFloRzFPNFpnM0oyYzFiaHRNMkhyRFlhWFhVbHhBVDA0aXJZOGZDbDVMdw?oc=5",
+      "source": "Yahoo News Singapore",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Singapore",
+      "date": "2026-12-31",
+      "title": "Survivors and bereaved brace for first anniversary of Swiss bar fire that killed 41",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU2NqX1pEMWQ2c0MybC04Y0VGOWhNdmE2VFc5X3hLUGdCWEpyeEtnWUxWUWtiVnJyemktSGF5TkQ4Nm8tZzVIbmxkWU9kbVZvQ1lXVkN0aFYyZWhpa0ZjX1hmZXYxOTlpcUlaV1JZVUUySnNCalg1Z3lyb3JVMDktT1piem5BcXJwUkNZ?oc=5",
+      "source": "Yahoo News Singapore",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Singapore",
+      "date": "2026-12-31",
+      "title": "Latest developments: World welcomes 2027",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWTFYNU1sTk5MVmc5djhVSGpObkcxOFgxTnN2WlE2U1lPWEdFTF81Ml91QkJzWkw1X1l5a05FWXdDWWp1ejF5cXU2YmItT3JNdEZDMzUtR2c3elZ3ZG9FZW1fdHVRUE5JSHJ5cGpjaG54WnBjRzFJREZBX1lmbEwxb3JJS245Rk0?oc=5",
+      "source": "Yahoo News Singapore",
+      "kind": "News",
+      "via": "Google News"
+    },
     {
       "country": "Philippines",
       "date": "2026-12-31",
@@ -17,15 +647,6 @@
       "title": "Cambodia to strengthen military capabilities following 2025 clashes with Thailand, says Tea Banh (VIDEO)",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2hWOFNCUV9qMm5Wal80ZGFacUR3M1d1SDE4eFFsWGRfOEl5d05CMk9ZN2FFLVVvRU81V0k3U1NvMGpDT2RxTDlQbVNBdmhMYmlVQWhhdGhuVFcySk9Nb1pGSDAyQldtRGdOTHBtNXhKanY5QnFNVzdxZVlMTXhwWUI1ZGUtZ0ZNWnlVWHNyS01rbTlBSENYTGg5Y1Q1Mm10R1ZjZkNQalVwdXBzU2ZMUXBSc1ZzcjkxWnFQUklvdE5FcFk1dFIwc3JTX1RFbkFh?oc=5",
       "source": "Khmer Times",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Cambodia",
-      "date": "2026-12-31",
-      "title": "Chatbot guides new year's resolution",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZDNBWXRETzVyeWtmRTBRTXhMOHRkekRpRzFuQXZMRE9JV2l0eHp1VTEzeVNvazZwTnh0V2tPMFVpdEY0ZnBKT05sZXdNVGJGUVIwR092ekhvcEJ4WHNCdDJ1SUJ2bXJwZXZmUFBodDFTX1VQM2l1N2NNSjNfN05fZlJTM1BMb3hoNTBoaG5NWWlCeE1ld2VGanFkb0QtTFpvOWRQR2pGLW9vRlRL0gGOAUFVX3lxTE9lRHNYWTNNY1I5QTQ1cDgzWW9jVHBRVFhJWVd0aXZ3MnN5eHZnQnRmZGwxNktaejVyaEF2cy1lQm9Sb2xldFhEN2wyUkZCeUlxN0JKUVByUWFUUW13YWI0RTZrMU5vaEdDbi0wQ3ZUQU8wWWFua3ZFdkdxUFR1RFJWblhyc3k5Tkhmc3dkcXc?oc=5",
-      "source": "The Korea Times",
       "kind": "News",
       "via": "Google News"
     },
@@ -95,15 +716,6 @@
     {
       "country": "Philippines",
       "date": "2026-12-30",
-      "title": "Philippines shuts down forced labor in cyberfraud compounds",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnVzZmNEQmV0R1ExcWRZWk5LUndpZVBFdHJ4cG1ncjdxalZXT29xd1hkR3p3NkdMQUdpM3RBbkVWeU5yQ3RLUFpPbHlRSWhwRkdaODdaLVBtZlIxTHlnSkR2ZHhZRDNlSTNIVzExY3I2UEtDalFnWWJZWWNXenJ4Yi1vQ2VsWjBrX1I1UkRQbzcxLUM2c05Z?oc=5",
-      "source": "DW.com",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Philippines",
-      "date": "2026-12-30",
       "title": "BACOLOD: Suspected rebel wanted for murder killed in Negros Oriental",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcHBGMFFaYktieGtBWlBJT3ljWEJ1ekN4THM2M1lNZmdWN2lzenNzWGhxS1JUTVVHQ2RuZ0lWOEYzb0cyenpxY05sR3VHUGNNenUycVFFSDlXTDdfd1kxVG5jRlZEZjRVOHRUWUlicGlTam5Pd3FhRTAza3hCMUMtLUxDS3FSb3N4VGJhNEtON2tIREE?oc=5",
       "source": "rpnradio.com",
@@ -113,9 +725,9 @@
     {
       "country": "Philippines",
       "date": "2026-12-30",
-      "title": "MANILA, Philippines — House Senior Deputy Minority Leader Leila de Lima on Wednesday urged Filipinos to speak out against abuses of the national budget, human rights violations and the selective enforcement of laws as the country marked the 130th anni",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNckRlaTJnekhncmg2OGNNcTZnaHZydWhUMDFEb2V5MHE1dkc4bzBUUGVRLUNRY2JRLVJEYUtwY0RqTHM0ZXlxQ2FOM0Jtd29lT2xCTDN0anVaOUVKM3RwWDFhc1U1VlMyTmVXVlZocjVadHEwTnN6SGFJcFBEWUhOc1dQemZCZjhNVHlmaWh3bjZQWEY5b0JGTDNBLWszZkVoanFoZVdxemI1TlBoN184RXRYVjByZDlDbnhIWg?oc=5",
-      "source": "LinkedIn",
+      "title": "China and Russia Accuse U.S. of Violating International Law Over Cuba Strike",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTTdxTUJzdld3Snctb0d1RExiMGJGeUI1VHpYSktfWFZGa1JFYWI1MEVEakFIVG93Tkl1enk0WFJuelQ5bEZOcWNKM2MybHJRdXg5bTNpdU5EcklQU3ZmeEt1a3lOaENVMWxSdXZiMWM2UWwwUllkbkdET0R6RE9sc3lXaW4?oc=5",
+      "source": "조선일보",
       "kind": "News",
       "via": "Google News"
     },
@@ -131,9 +743,9 @@
     {
       "country": "Philippines",
       "date": "2026-12-30",
-      "title": "Removing Filipino in college to lead to 'cultural genocide' - group",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTVhOR0h4dnpmSEREU1E2Z1lvNzFOcUY5Q1NtVm1meXFMZmlJdEJEVFJET2JkUko4dEFyaEJULVU4bUpiRXRnZlJONUJmMjNIeTB5bF9fa3hDYzZGSzlCSWt1T3B6ODNOUVZqMmxiUGc0YXR3eWo1MC0zVkdOQ29NN2hqMGZyWTNPZlNvNm1tU1RybDM2SEFTVDNWejJhNTRIZmVZ?oc=5",
-      "source": "ABS-CBN",
+      "title": "MANILA, Philippines — House Senior Deputy Minority Leader Leila de Lima on Wednesday urged Filipinos to speak out against abuses of the national budget, human rights violations and the selective enforcement of laws as the country marked the 130th anni",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNckRlaTJnekhncmg2OGNNcTZnaHZydWhUMDFEb2V5MHE1dkc4bzBUUGVRLUNRY2JRLVJEYUtwY0RqTHM0ZXlxQ2FOM0Jtd29lT2xCTDN0anVaOUVKM3RwWDFhc1U1VlMyTmVXVlZocjVadHEwTnN6SGFJcFBEWUhOc1dQemZCZjhNVHlmaWh3bjZQWEY5b0JGTDNBLWszZkVoanFoZVdxemI1TlBoN184RXRYVjByZDlDbnhIWg?oc=5",
+      "source": "LinkedIn",
       "kind": "News",
       "via": "Google News"
     },
@@ -149,9 +761,27 @@
     {
       "country": "Thailand",
       "date": "2026-12-30",
+      "title": "UNHCR and IOM commend Thai authorities' rescue efforts and underscore protection needs following Krabi incident",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSGhxOThSc2tDM0wzNUgxQ3pHTTRJNlhnMDhVcXBwY0lraFNVcUJyS1RZME50aHNDWGh2blkyNG1SbGttUUJNbUZyYlB3dGx3YW0yNkxULXR1M1VjNVNiRk1HU09KSUJDVW9ma3ZaNWxXUkVIMnczcXVsZ0FER1hSOVJpTDhLWV80XzE4Wng0VUVsNHdTMlViQjZ3V1J5OXZNeFliOExMU3cyM0w0NUxfWS0yTlpDMnNBa2kzc0N6bnR0N3py?oc=5",
+      "source": "UNHCR - The UN Refugee Agency",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Thailand",
+      "date": "2026-12-30",
       "title": "“Slow genocide” in Israeli prisons; U.S. grounds flights in Thailand, targeting Iranians abroad; Ivory Coast to deploy troops to Haiti",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNEdwUVRuTlpqS1d0eTh3MUdES1NsOFRLRWtjYU51OXNfV0czazdRZUxoWWVUanRtb1VKcHItbFFLdWdlZzJRVk5adEdNbEZWUnRtZS1zMnhBazBRQURQWnJhRVVOa29QWTZSRzZKT0xtaUZ0MnZFRGM1SFQtTG5uUW9vdHRURzA5bmJOUEgzVWRmVk9zVkE?oc=5",
       "source": "Drop Site News",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Thailand",
+      "date": "2026-12-30",
+      "title": "China Told Thailand To Block My Exit, Says Reporter Facing Extradition",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZkZIUEk0SWVOMFR2VmxBOWpQdHA2R1Fmd0d3dmIyT19PNTZQbUNUQ0FpWGp4a2N0QjRIM0h0X1pSUlQwcGRNS1JoV0hZaWEzSG1SSVhjYko2R21YVFZDZmNiTUtSbDRxeWhGS3U4Rm92ZkdURTZpenhNMEpybFFsM2VDLUtSWU81R0wwX01IUm52TFRsMm9MTU41bDI1N1RrWldLWTlHT2d1bmw4ZTZMTnJB?oc=5",
+      "source": "Cambodianess",
       "kind": "News",
       "via": "Google News"
     },
@@ -167,27 +797,9 @@
     {
       "country": "Thailand",
       "date": "2026-12-30",
-      "title": "Siam Legal International Marks 2026 With Major Client Cases and 2 Million YouTube Subscribers",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdW4wdElvdFQ3S05CMXpLMUY2OGM0bEliMUtBUUJTc0xHelctWXFkcUNjV3ZIYjMxSmw1aXNlV3hnZVJYOEYzSERiUnU2V2FkM0FSWDVnVXNQb2s2T3VROE1vcVE4ZzB2MU0xUmt1WEJHYTlqTXdKSjlTdkVITnFzbXFDaU9hMllRbHBjZzRFa0t1RGtKbDVFN2FJaUlkRll4eEFjOWFvSFZOMnhxQW5talZ3TTV1bmZ5Y3B5SVVZd0dfV1RNOUFucHd4cUhYTVYtUXBINV8yUk1NLUs4SDF1TnpGbw?oc=5",
-      "source": "The Detroit News",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Thailand",
-      "date": "2026-12-30",
       "title": "Traffic accidents killed 22 on first day of New Year road safety campaign",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMk1hczBIU2poc1NmanhpaUtnQ2J6RzVsUy1pM2dsd3gzcG1mNnJuXzN6QWNpUVRJeHB3RE0wQUZ3R3RfVXVjazc5TC1IYkFsbGFqYk1tc1VqTDJKZGdUSWlva1ZyYWllR0N3R1A3ekl2N2g4RkF6WW05MGpUcWdlLWJ2SDBQcTVaRjVIUXpsNEp4RFR4aHU4Z2xiVnFqX0l1NUFJTGVtMVFfNUV6WWRpTkIwZTY0Y1JNaThNUGZ5bmNCWS1T?oc=5",
       "source": "Bangkok Post",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Thailand",
-      "date": "2026-12-30",
-      "title": "Speeding top cause as 161 crashes on Thai roads kill 22 and injure 158",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJUHRwTFFmbUlTNFZOamtybVFKNDlGejFqSEc2NUZ3dWRaOWEyLXIyOUJEaDNpWjVYMXpfdUF4NlFzcF82SHI4SFZodndWNmFQTDBkaXJ3SnRsVXNtOFJvRldn?oc=5",
-      "source": "Nation Thailand",
       "kind": "News",
       "via": "Google News"
     },
@@ -203,6 +815,15 @@
     {
       "country": "Thailand",
       "date": "2026-12-30",
+      "title": "The scorchers hit 8 in China",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZUmhxY1NwUmxSWURsTnBYeXdLMUVRWkhyRjl0MG5LdnhqZ2t4ZzNBNHVLM0pmRlhnZlB5MWE2aTFuZWx2a3IwNkVPWHhBTjhWR2dSdmgycHRKOHBMREFB?oc=5",
+      "source": "Nation Online",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Thailand",
+      "date": "2026-12-30",
       "title": "Twenty-two killed on first day of New Year road safety campaign",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMDk0aGZwOXV3LW93VU9zQ1RCb0FFUnFjQkU3bXNuLWdHSmtXWlFrdERuWU9Kb3FuSGFmNXFhaG5XaWJMb3prT1BlWlk4Q0JLUlk5R2ZOZkM1dVlPS2ZRYlZmV0hiN1dzR1pzeXJ6ZlU0UGJTMERZTGkwMEZRWHo4eExNV0ZXR3JOQmJaTFRaa0daSzQ5LXlFRGZQcTREbTIwRy1oanNDQWYzY2I0MC1VUUVB?oc=5",
       "source": "Bangkok Post",
@@ -212,45 +833,9 @@
     {
       "country": "Thailand",
       "date": "2026-12-30",
-      "title": "Israeli Rabbi Says He Would Instigate a ‘Horrific Massacre of French People’ to Drive Out Islam",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ3E5NlV2UjVxZzRvQjh5bUZVN1ZTZDZlM3NGZk1CMGk0SUY1aXVSVkVtMHFqZ0dMOEZUZWtrc3hKT3IwNURqZjJWUUVDc2ozc3VqNW1kcDJReXdvbzdjTjFtVm1jcE5XVW5EMzBXQTRmSE81X1NaRnY1WVNiNmh0X2doM1JWcXdtc2tMSWtzT0Z4dzNEQWVHMldOR1Z0M2pkWndxd3F1M2Vxa01udXg0RFZlWTc2Z01aY1E?oc=5",
-      "source": "greatreporter",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Cambodia",
-      "date": "2026-12-30",
-      "title": "Rare pardons for two RI men facing deportation advance in RI Senate",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMmRtZTBjNlM0ZVBscndudzBuN1pCM25HSkdGX05Sb05GMkh6dEp3VF9oNnZ2R1hhLXVNa2N1TkxNSjBiUVh3eDNDWEtPWjVHX2R3LWpFTWtwRC1yUEFIanhnZ1IyVl95ZWNld0JuVm9RN29zNDB3R21rUWh0ZFhfWXJsVC15WUdzS3F4bThjT0dyMWNsX1k1UHAyRVNMV1JBUGU1NWphZW41NWhpTlVkMnFnZm5aSE10dGpFZHRZbkFLaW9TX3BtMFloanJVT21sSnQ4NFg2Z2Z6dHZubXUwUnFsckhzVUlzU3lyREZn?oc=5",
-      "source": "Newport Daily News",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Cambodia",
-      "date": "2026-12-30",
-      "title": "This Day in History: Remembering PFC Ellis Sanford Marlin, Killed in Vietnam 57 Years Ago",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeU9yd1RKMUVEeHM1U054VFRNbWlWalZOanU1aVd0ZVlTbW96TVFsZUFyU181ajE2ZjB3aXJSdkxWOG5mNXYyaWQ4N2pnVlNMcThoRmtDSDc2SnJHX1pXNFRhT1FxVkRsYWlKbzBNdldISnkzYzJ6VGVjcjZDYS02cmhlcHdzeG50UjFqSjRidUxBdDlrd0pxSHNZYW1TalpUeWhCekdYYTY0YXE4VmZoYnNneXRwaV9rS1NCbzh5OA?oc=5",
-      "source": "Ashland County Pictures",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Cambodia",
-      "date": "2026-12-30",
-      "title": "Cambodia records 1,631 road traffic deaths in 2026",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObnRPaVJxM0dIaUhsTTNJX2ZIdHFudVlhOGVYaU1pZ2hXamV1U2dtem52QW5aMVNfa2VmUWx2bzV6SVlSQmtNM2IxRTd0a3RTZkdENnJxMm55bUJxQ3hoSlRSZ3B4c1NDMm1lVDc4T3BDRzFWRXdPWjlpTS1VWkdPd2NsbE43SGlLSHJRY1hpMGJQb00?oc=5",
-      "source": "Khmer Times",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Cambodia",
-      "date": "2026-12-30",
-      "title": "Experience Salzburg through its Sound of Music legacy",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHRQRGpRVWV6Y2phbENHbXlBYlFXNlBpM0ZjVnVScUZYX3hVRFk5c21SbWtUQ2pBUGxzTXczR0FTNFVoQmZvMGhlcFN3SFR4bGI4LWNZYXVqZmVMVDcxQ3RQRFRMVGhieE9OUjVQRHVoMGtibFhYUVdCOXZ6NkpQdzRkNWpkNEhfRVRFV0RYWHJrRXJfeWdWVHRzSXJnMTZMeGxsNF9uWUdOVXhu?oc=5",
-      "source": "The Star",
+      "title": "Beijing told Thailand to block journalist’s exit",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xcHU4alBEeU9XWnZvOTQtN1Z4emxiVkxCTzdvS3JHV3RURVBjZ1VPS3pWdDc1a00xZHRTSWlQdWZRNmhlZ0tsYXlWR0pOS2dEaEhHckxrNV9YVjVuVDF3eXJUVXk4NXB3X2ljc1Y1UVk5NktMQngxRA?oc=5",
+      "source": "Taipei Times",
       "kind": "News",
       "via": "Google News"
     },
@@ -260,69 +845,6 @@
       "title": "Indonesia sees ‘year of human rights neglect’ in 2026: Amnesty",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRF85bzBfY3dhSGpXTEtyVTk3T2pfRXU1WXdVMUJsNVdOckFEYXlMU1RKVGVBTkRYaGFnbmdtV25JdmJsRzhZaDVyZWlWV1Z1SXkwSjAyRmM5WXN5RzFqREczNGtKUmdQakdOQWkwWTJRdDd4ZlhmYjdvbENVXzVrNG0zRzhJWTlYdjhyYWlLM0tFcGJuNjZ3U2xpS2ZJNzRvYm9GaWZHSGZ6UkJuTC04OA?oc=5",
       "source": "The Jakarta Post",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Indonesia",
-      "date": "2026-12-30",
-      "title": "Israel’s Soft Power in West Papua and Melanesia",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc0R3cFRFRlJlbGpXYUhrMXI2aU9Gc21xU19xa0dJZFM3c25jcWt2QUJmWG9QZjd4S0pVeVJNQWFmMUtXWnFNVTI2d0xId3BOVm8xWlo0eEhRTnVwY0h0N2M4Umt4RVh0QTdXTlAwcnU0LVRPcmU2aEJKMHg3a2MyME1ZZThFTndqTEhJ?oc=5",
-      "source": "Middle East Forum",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Indonesia",
-      "date": "2026-12-30",
-      "title": "A Year of Human Rights in Indonesia: Amnesty Highlights Negligence",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVVFvMXVFUUZTdmIzdTYtYWppcWZyVFpSeld4ay1lSzF4VzhrR1U0REhIMmZaTDZ3MlNNX2Q5ckNDbmtub1pRd0FhUlJRclFsNzlsaFJhYjh4ZlNxRUNDNUhrZjBDNFFBU09tOXM2bkJvUWJJTXN3al9yTEs4a2RBZnhCOUhzVXFkak8tVWQ2TG0yVEtzNjg3OXdjVmxQUVE?oc=5",
-      "source": "Tempo.co English",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Indonesia",
-      "date": "2026-12-30",
-      "title": "Three killed in Mount Dukono volcanic eruption in Indonesia",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2FoNjUyMG55cXVlYnNwdC1NRzNrd3RxV1dDN25pWUFpbXVRdzVkWTJRX0VYOUVKdjJsVU9lSHhvSTI3a1FTMGNsbmEyM0g1ODY0d1J2N2xJN0NnX3Q5QjA2TjJLZ3drRTVkRUZZaG5ZTHZNbVYxaTVWZGpDSFFJcnpQZ2pBQjJxWUNYT0F3?oc=5",
-      "source": "News On AIR",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Indonesia",
-      "date": "2026-12-30",
-      "title": "MER-C Delivers Winter Aid to Refugees in Gaza City",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVmg1RVNQZWlsNnJmTGJUeUtqTUhfU18wRVBpVGN3Zy1jcFBZcEd2LWJFU0dVTFBVb3U4UWQza1EtM2ZZRzdBdTBDdFhLeUFhTFdxRkhrcG1xbkphSnd5ZUN0Vl9KOWZOSmJMeGZrbEQ0OW84RjBlUFFUZHJFRmNSMFNyWlZrYlI5LVJj?oc=5",
-      "source": "Tempo.co English",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Indonesia",
-      "date": "2026-12-30",
-      "title": "Indonesia Eyes Two Potential Opponents for March 2027 FIFA Matchday",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlRkaVVod2c4WXR5d0lBbmtnSGlkV05FM1pVS0Rmd0Y2S1FvdGFWMkMzYkZjNV91VHp1TlBheHpGODlkal9TVzN1STB0MEtDSkdiUXVKcjF0b3AwWFpzVFhDa3M2TElCYWluVzFqVU5fZU1sQ1RKS1hQSERTaVloTFVBb3dMRTA0RzBMZGh6djBTNE1JcTZPbE4tMXVxTTR0?oc=5",
-      "source": "Tempo.co English",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Indonesia",
-      "date": "2026-12-30",
-      "title": "Fact Check: Was Anies Baswedan Involved in Prabowo's Wiretapping Case?",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaUQ3aUdwejRDR0tqRHFRWWNuRzlBeFA5ZGVLSTRpWjhkNFZQREppLXpraWtiVTBEak5oRmxETjF6UXV6NGNldDJSbUg4blF0eUNUWFRReUY3aVB2WWgxLWsweTNGc2F2a3FuNFd1SXI0RTNCOVJieTUwZEhkZWtzRGJzSmd1eFh3cy1yNGVTaDBCZlM1a3E5RUdfQ3FyNDh2dlE?oc=5",
-      "source": "Tempo.co English",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Indonesia",
-      "date": "2026-12-30",
-      "title": "Prabowo to Attend Indonesia's 2026 National Christmas",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPajd6V1lRVzVBWnpPV2gzRmxBOEluNU13YnRvNzZSQ3hOM0RPcV9jOGlhbDhtNHI5RVdCUVFpMW1sZ05qSWpZWjRHYkJGZTVTV2hHWkE5UmZ2WjZOLUhtSjU5WDIwbmhxMFZqejF6eDZWYzQ0RjR4LUFsTHRtRWVEdXl1OG03clExVnpKQklR?oc=5",
-      "source": "Tempo.co English",
       "kind": "News",
       "via": "Google News"
     },
@@ -338,9 +860,9 @@
     {
       "country": "Laos",
       "date": "2026-12-30",
-      "title": "Trump Cuba threat diverts from Epstein files",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHlzVDZWV19FTUQ1Wl9LMWJkODh0SW9OdC1jSXBNYlB3VVBZY0pMcXNndE1vMUMydy12ZXZVeFBYazBiOURlSlVyWEpEbU4yOHhUWV9QTXhnV051WUNxV1NiVk5EWDZhSC1LZFY1QkNUeGFTUEp0VVpHR2hyNVQtTXBQZUtoTkFFRmxJRW04emtjQXJz0gGaAUFVX3lxTFBSU3VaZFJLUWxHOUlnRjhSeWhvS3RKLTlZRF9tLUtHWjBIVnRzQURkcG1tM2RHYmNVdFVBM3hOamxtN3lGV2lmcXNBRmVaQXVvZW80MzNyMVFDSnVmenItNHhJRWpSNm0yaVl1dm01RWV2blR6MFFHSnUzcUhrU0QxMTZHeE9pZXRzSlJFRTlpR3pXcGdMQVlUUVE?oc=5",
-      "source": "The Korea Times",
+      "title": "Germany summons Turkish ambassador over arrests of human rights activists",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX1VqMmNVMXFVSEVVUG5EQUJ3QUZsM0NUQXJ3ZlhwdkxqQkJtVXdfT3h2Q1E2WFdrVF9neV9PRXRlbm10YVA0VG45LW4yQWR6TzRlS3Q4dTdzNks3cjRzX1N3Sms1ZUd6OHdXNHpQdDNIekRMRURrcTAzeDN1bDNNWXFmNDFyWEpYSk9lWTQxZDdYVDY5aDZDQkx0a3lKWFJuQXk5OFFvMFhvbU5XOGc?oc=5",
+      "source": "IntelliNews",
       "kind": "News",
       "via": "Google News"
     },
@@ -349,6 +871,24 @@
       "date": "2026-12-30",
       "title": "Klobuchar names next round of agency leaders ahead of Monday swearing-in",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNlM0a1V6QXl0Vnk4U3ZNaFE0dHUySzhsVlQyQ25sUnYwNk1PUVBad3hHSl95aHB5bHJ5c1kySDg2SWRYVmZYb1dZdUVVRWZHQ29PVDhyVXFIQUVFcHdNMmtESk5GUUEyWTBONlFrRlVxaGdFdUQxZmk5RU41ZE8yV3lZMlNJcW1VZUM1MDJ3M1lLM1l3RFB2RzRlNVU4SEZOZXVDbjhIQ2NERTVaWjhPX2ROSkZZdE55elZZYUNxUVdXUEdkQUdlVUJZblV0NDNmRy1Zbg?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Vietnam",
+      "date": "2026-12-30",
+      "title": "This Day in History: Remembering PFC Ellis Sanford Marlin, Killed in Vietnam 57 Years Ago",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeU9yd1RKMUVEeHM1U054VFRNbWlWalZOanU1aVd0ZVlTbW96TVFsZUFyU181ajE2ZjB3aXJSdkxWOG5mNXYyaWQ4N2pnVlNMcThoRmtDSDc2SnJHX1pXNFRhT1FxVkRsYWlKbzBNdldISnkzYzJ6VGVjcjZDYS02cmhlcHdzeG50UjFqSjRidUxBdDlrd0pxSHNZYW1TalpUeWhCekdYYTY0YXE4VmZoYnNneXRwaV9rS1NCbzh5OA?oc=5",
+      "source": "Ashland County Pictures",
+      "kind": "News",
+      "via": "Google News"
+    },
+    {
+      "country": "Vietnam",
+      "date": "2026-12-30",
+      "title": "Family of Idaho Marine killed in Vietnam seeks help solving 60-year mystery of brass memorial cross found in garage",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQNmdZSTdBbHNJdmFlT3FjUDVOYXFUOVVWYm92NUJlLWZsX2xHMTE2M2Q2Mmw0SWVRWXVrTFlUSy1Qby00VXpLU1lYLUpVM3F4aHdLYXotQW1JNHpDZElhVkdBYVJ2OFJma28tc1VpdDNtVEIyaFY1RC11QU1qUmdldmRKTHVTN29aZGtBdXpRRFdnbF9hWi02Rl9VaDFLUlkzYXpuMy1rUEhQVFVKbHBDMXp3N2ZjRTF6OGx1UFIzeV8xQkQ1Q1JXUHhRdkxYRjJUTGhSSDhrM18wVC1PRzdKS25FekxvbmFOU1U3V2lyLXRqVkY0OFdxTV9PSEJKVXBjT212RjhB?oc=5",
       "source": "NewsBreak: Local News & Alerts",
       "kind": "News",
       "via": "Google News"
@@ -365,8 +905,8 @@
     {
       "country": "Vietnam",
       "date": "2026-12-30",
-      "title": "Rediscovering the mass grave, welcoming our heroes home!: United in action, the whole nation awaits their return (Final part)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYVdoajUtQ0hsTUhSYVhISUlBMkhuR1RIdmtfOWRwdnVtczdOeUtUU3ZYSWhDUEhGcHdiZGRmX1FPQ0x6NHhTQTNTQmdJSGNmZHktQVdsSjdkamxLNTEtYkt5VEdvbG84enJBa1BnOWZKal9RNkVBdUppU0kxalBZemR6c2tJNEFBTE9xTnBpaDZwbThuRzh6UnBWZkJicUc4MEhmRkttQ3hINnNVMF9iVmtGRU5yZXhoek44?oc=5",
+      "title": "Rediscovering the mass grave, bringing our comrades home!: Unearthing the earth, searching for our fellow soldiers (Part 2)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdWFXbnVnU3ZwemtuUlNNeVVJRVIzaXdBV3BDS184TWFQTWlGVmo5U05vbGtoZV8zTWcxX19lRGF2d2FMX0pORlBaV1VuVm9zU1k1TWhhbjViMHhrTnRuWlVCQV9CMThzVEl6U0JmWlNGXzQ1T0hYVnp3VHpMQmhpenRBc2NBOF9wRi14WHNzUEVlX0xDWm5CMXB0X1lxYXc?oc=5",
       "source": "Vietnam.vn",
       "kind": "News",
       "via": "Google News"
@@ -374,8 +914,8 @@
     {
       "country": "Vietnam",
       "date": "2026-12-30",
-      "title": "Rediscovering the mass grave, bringing our comrades home!: Unearthing the earth, searching for our fellow soldiers (Part 2)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdWFXbnVnU3ZwemtuUlNNeVVJRVIzaXdBV3BDS184TWFQTWlGVmo5U05vbGtoZV8zTWcxX19lRGF2d2FMX0pORlBaV1VuVm9zU1k1TWhhbjViMHhrTnRuWlVCQV9CMThzVEl6U0JmWlNGXzQ1T0hYVnp3VHpMQmhpenRBc2NBOF9wRi14WHNzUEVlX0xDWm5CMXB0X1lxYXc?oc=5",
+      "title": "Rediscovering the mass grave, welcoming our heroes home!: United in action, the whole nation awaits their return (Final part)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYVdoajUtQ0hsTUhSYVhISUlBMkhuR1RIdmtfOWRwdnVtczdOeUtUU3ZYSWhDUEhGcHdiZGRmX1FPQ0x6NHhTQTNTQmdJSGNmZHktQVdsSjdkamxLNTEtYkt5VEdvbG84enJBa1BnOWZKal9RNkVBdUppU0kxalBZemR6c2tJNEFBTE9xTnBpaDZwbThuRzh6UnBWZkJicUc4MEhmRkttQ3hINnNVMF9iVmtGRU5yZXhoek44?oc=5",
       "source": "Vietnam.vn",
       "kind": "News",
       "via": "Google News"
@@ -392,17 +932,8 @@
     {
       "country": "Vietnam",
       "date": "2026-12-30",
-      "title": "The death toll in the Gaza war has reached 75,000 people.",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzE5SG9HelBrR1NoZmlGSENDc0tpTzJjcUR4OHJLUkJvS0tSUjFJMWJ3UUc4VTJDWXdkdkZySFpYT2pZRHFuckQzQ1g2T281X1NKaXJ5TkJtRmx4RTUwQVNMVGxnZVRTLXhJTjlCYW96eHlCX1ZMXzlneWk2SDNJRVhfRFVpeHBJZ0dn?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Vietnam",
-      "date": "2026-12-30",
-      "title": "The Cuban president welcomed the spirit of solidarity at the emergency meeting of the United Nations Security Council.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzR1a1d0Qm4yX29kWkw2TkZxRE5yNEJENDJJNFl2XzFCMFVTbU1lMm9XRGduVVZLMHk1WVRCY2RmcjlfRnhhcktPbXdmRWN1NXZJcWtkSUVmTHRaNlk5ZTh1T2l0ZnJhOWhLaUp0QWxUdjVaYnVNdjY4YVlQdkp0cGN5by0ybEpQUWtBNFFZS3FwVHVIM2t4RTZnSzNKTm1TdWFxams1d2N2MzZQRThYOGdPZ3BtRG00WHc?oc=5",
+      "title": "The UN Security Council held an emergency meeting, with many conflicting opinions regarding the US airstrike on Cuba.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWXdqdUFOWTlmNHFvamM0bDgyVGU3ekhlVEFlS0VPNE1JYi05Z291dnczMThveDRhTWdUNVlTQURMZ0dGM21kZmZNQnFIQkZZMlVvQUk2RV81YW5aWFBMRl84Tjl3WlQ5bFN2VEZEWTFtUnFRcFAzRDdsejhoS0FDUUR2VERpV0Zld3RoeXNvUDlUX3F4LS13dktlaXMyc3BQek1FZEg5SGhlU2lmcmc4?oc=5",
       "source": "Vietnam.vn",
       "kind": "News",
       "via": "Google News"
@@ -410,189 +941,36 @@
     {
       "country": "Malaysia",
       "date": "2026-12-30",
-      "title": "Santos goalkeeper Diogenes dies aged 25 in boating tragedy that also killed his mother, baby son and nanny",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcm9WdlpFWVJjdzFNNlFGTXRLZ1Z3MC1lUGk1VGt6bHl4SGMxZkNudEhJRTlIWVljUzBVblItQU1ENVREMW1xMmNJVnRsLTRjSWFNVkp2MWVDbF9wRFplbDMyaTJmMkpZNDhZUzRPcUtqY1ZURV9lWHdqSGtQYmJqYm9COGFpMlphYkZ1UFhsRnozMWhBUHZsR0JoWVhHUU9CMmFoMlY2bVZkTkFLWG50dGFPdlJGb00yZXlPMHNBOVJtUGN0RkZERzhUZ0NJMW9McHBGVmE4dE94WWVqc1Y1dWVCeFBUdDVuSFZvYV9EMmE4VVXSAfgBQVVfeXFMTTVfa2NxVjdPZC1LMGRhTFFqUXN0MUZ0T0NSRDlFZk4wWXM4aXlPQXBOSkdhZUJQTWZYQjc3Q3hTY1RfZTh4cHZITnBlNWtGYnNiQk9wLWtadnFCamJkaTA4YW5HbHAxcnV6aXBFZWFMV3N0QXR1Z0ZuY2V2OXR1c3VjcER4dXAwdHB3R1lESVFxZEtyajJsNlh5elE2NE4yQ2VHMGo1ZHNYdlZiOC0xSHdMVFVYOExKYkUtVWlYNHlESTdpcnlkX1dHbURVYjhsTzI4U0xiY1BXdjhaeTRrcVBidkJJMHE4a2p1MXE0ektqYjV3VDhDSXI?oc=5",
-      "source": "Malay Mail",
+      "title": "Brazilian goalkeeper and young family killed in speedboat accident",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPblhqNC01WTkzNF8xeUdiV2FuR0I2M2hkNjRxOElTbTBnWmtRMm83ZEY4NEYtbTBXRURvamdTUlJ4MnVzLWlwbGhSSlUxamJMcFhYVGt6Y0VfYVRqcWlzSUdqY2lScmgzTURlLXE0UjcteFQ1VktVY1BBNFg1TUJ2dm1jOXhYNS1YTnRsR0VyeW4?oc=5",
+      "source": "Yahoo",
       "kind": "News",
       "via": "Google News"
     },
     {
-      "country": "Malaysia",
+      "country": "Timor-Leste",
       "date": "2026-12-30",
-      "title": "Why Malaysia needs hard data to end female genital cutting",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZTJQVWJoTGtLR1hvRl9YRGFIa0d2SUxXS0pwb0pMcU5jaTlfYXFsVmZhVGY5WE1lWVVJZWJnV3ZHcjZSNWszZG1mTlQtX0V6cVBOZ05HbjJxTlJkd1JCSGhrNzhTUWZVMGpJcHlNdTdnMENlSVRHa0pkZ3RyY29nSkdMdmY2dEhfNThMdHlMcFAyUHo5THpQUjRzVUdGaEk?oc=5",
-      "source": "Aliran",
+      "title": "Fijians asked to avoid essential reserves for New Year water splashing tradition",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HN2E4VndZOHkzbjg3MDN5UEFlekF5Yk9wSURvY3JaY3lyVGJZMnFLZW9TVU9tMmk2SVFjUjB1VHQ2a3Vqa3Z1SFFQelJ6MGEzOXBjQzJxUllBRVRFRk9hZ3l0c3E3dVBPQ01OTU9BR0RXdTJZeGg5WmtFQWlqbDg?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
       "kind": "News",
       "via": "Google News"
     },
     {
-      "country": "Malaysia",
+      "country": "Philippines",
       "date": "2026-12-30",
-      "title": "Malaysia expels boats ferrying 300 Myanmar migrants",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wYXFiOFBtTnk5bmt1QWduQmUwYUxiZm1fUFQ3dUk0NENzZDZXZmd4ZDJlTjl6MmlEM1UxbHBVelVFYWd1bXFYNlRiR0pGLXdoVXlUV2F1eFBDLTZtWncyM29LWXlRLVlEX3RMNnhGSDB6aEUxLTRWNA?oc=5",
-      "source": "New Age BD",
+      "title": "Philippines shuts down forced labor in cyberfraud compounds",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnVzZmNEQmV0R1ExcWRZWk5LUndpZVBFdHJ4cG1ncjdxalZXT29xd1hkR3p3NkdMQUdpM3RBbkVWeU5yQ3RLUFpPbHlRSWhwRkdaODdaLVBtZlIxTHlnSkR2ZHhZRDNlSTNIVzExY3I2UEtDalFnWWJZWWNXenJ4Yi1vQ2VsWjBrX1I1UkRQbzcxLUM2c05Z?oc=5",
+      "source": "DW.com",
       "kind": "News",
       "via": "Google News"
     },
     {
-      "country": "Malaysia",
+      "country": "Laos",
       "date": "2026-12-30",
-      "title": "Israel behind assassination of scientist near Tehran",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDFJRVJRN3VuRmlxNF8xVkhfeU1Mc3psVDQ0a0otc1BhZUVjOUlnTVNEcGR1ME1YdVBqb0M5eHJLbDRvZmxpSFFTR2c4QWh6RVFhdXppV29nTnBwNEVMWDVldldzVUpEMlhjeG9pcTh6cEdROTdNbDZWdF9nR3NaN01Fc1hOYWxRYmc0eVVpbUczWTc5OWQ2TVhqTGlKaWQtWGt4amYtWFdBRFJ1Q0IxeVN3?oc=5",
-      "source": "Free Malaysia Today",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Malaysia",
-      "date": "2026-12-30",
-      "title": "Mother killed, three-year-old daughter seriously injured after lorry driven by husband overturns in Rembau",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQanBwZncyT2NhRlRmYy1BU0w3QjI1TkZBRkVlT05nVUstTmJmMjlVdkJYMERPNjZlUjNRZUpQV0ZJSHJEbTBtaWlaS2VIUVlpeXNBR2p4OGxpeTdOS1BEVTN2S1BYUFRJZ05ua09rSVVWaElOSFNPMmxwbWVKa1h1aXAzbWpBOGR5MDZaTnZ4NzBoVXFVX1RqUFJqQnYwTDctMUM2SFhreWlORFVoTXBybUx2OVpnWjN1clRrYU1ydkF6M2FiWF9EUFhYOHN6RjFmNmdXdl92UlZLcTl6dDJvZkhvSEYweGVrbFZpb1BSN0ZValZSTGfSAfsBQVVfeXFMTnhrNlVoejBVUEFEdkhxR2RkOXoxcnFaU08yRnlEZlNzVDltWDlhMWVnRndUbE9tNi1fNWZ1UUl2VU9MdEN5VndkSWtFYVc0NWllY09zUjRENVZ6Ti1mRXVtQTNtODNKRlJVUl9KeEN2czh1NzlwNl9uc1p0VzB6MURhZW8xNW55S29TV0ZRVWY3LUU4ZC00V19kQWt6enJ2cjc5UG1Nc3dBQXdfVHZUZzFVMi1GOUFJNElHZkRhTm9hZDB2R1FhUWZfX1A1Zy1EZ3pGM1padVRxTkp6bjhQaG91c2tOa1loRXlEVkZpTlQ3OUc2amZGY2s4SmM?oc=5",
-      "source": "Malay Mail",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Malaysia",
-      "date": "2026-12-30",
-      "title": "Cuba vows never to ‘kneel’ before US in wake of airstrike",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWjd4NF9KUTNDeUdDelU5dlo3X2RLVkFUVzBHNDE4MFVKMjBaMV9xQTlmSVByelZtZm1hMy1IWERPNWlDWGRaNjd6ODdrNWdpekNSMHhxSjgyZkhzVjlZMkZjZ0JHMWV3Q0xoVDk4TUZhN3h4VDd2ZGZnSmlmbDFqLWpTWllPWXhtaHhwVFloSU84cmNzS2NkYi1YcjA2aWN5MHBucEY3UjBKRUx5M1h2QkpzMW9MUQ?oc=5",
-      "source": "Free Malaysia Today",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Malaysia",
-      "date": "2026-12-30",
-      "title": "19-year-old pedestrian killed after courier van loses control near Jitra",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa21TVmhjZ2VHQnVtclpDUjlFOW5CaTJ2YjE1S0pkZnpXeXAyRy1nNndvWGR0b19HdWJzZUlVRDdYWGhIMW9rTlcwS3RjU3l6c0QtdHlGYXJBb3pmdnVqOVlnMjdCMndENEdTX2d3dFJILU84bGp3NlNPSnRiTE9YUy1wTThTZGhRWFVIYzJZdHhKcjNiR2JJMTNFbndHWmxpM1lIZ2NwcWxGeHdWS2pJ?oc=5",
-      "source": "The Sun Malaysia",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Malaysia",
-      "date": "2026-12-30",
-      "title": "Santos goalkeeper Diogenes and baby son among four killed in speedboat accident",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWWRvVnBaMm5OZXRzRTkxNXIzbmMwNWMtTUcxQ1p1LS1vMnRqbDhHSWZ6cERSTzRGY1AwRG04bDZKWjgwWUJaMmZSeDVRMC0ta3dIX1VXaERzU0RRMVN0NlNLRURZNWtwQXNrenJrM0pINUlRZFNzNlZpaUFFNnIxTHpkUDJzV2dmT0V6SzU1dDExM25Tbl9UeUZaYnBKbGhOUy1WUUZLVGtONDdadGRwZnZ4RjN3NmZPSUJad05XbWlxTUJWcGphSGlIZ3Z0ejBqajZpSlJGWQ?oc=5",
-      "source": "Free Malaysia Today",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Malaysia",
-      "date": "2026-12-30",
-      "title": "Driver trapped, killed as Proton Saga bursts into flames after Bintulu crash",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNXNMTG5TN0JvbGxMUFJmNjVLeG5xajdCV1hrdWdzeUxlRGNtYlM0Qzg2MTZVM2h2MEhXbGF6MGJ3STZrR1p3REVNUTZtTHRmeF9wakRiZk52WjdLejFwcFlxRE5XWTRHZnRMUEllTHZsNzNaY05UcFhPRzlZZU5GUFZkUnYweV94bDI5OFRoazB3aFVOZmViRGZRUlZBTWJPVXAzc2d4VHhFUExhMzNUSlZkdi1obTVRdXB5VVVB?oc=5",
-      "source": "The Vibes",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Malaysia",
-      "date": "2026-12-30",
-      "title": "15-year-old killed in crash",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ocUtZLUdsVExNS1FXWXgxR0FHYUJJcmtoU0xQRUxjMFF0MVJBczNIcnVaYjdwUkZIRU9aLWk4OXQ2RjJQMmlrZVZBTnI5QkhwS3NIblpQblA4V19wYTVnYzV6THRrcmhWQjNLTEViY2g0aXZyaGZiT3Z0OXA?oc=5",
-      "source": "Daily Express Malaysia",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Malaysia",
-      "date": "2026-12-30",
-      "title": "For refugee children, escape from traffickers is only the beginning",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGhmdnFGMVoyVS13cHVudUludFY3QktPVndpdlU0WXMzQ3daUmE5UnV3eDZySFEwMk9tRWUtVHpGZWhPZ3Fib19Da2dUMW9ZcHMta0t6MXBkeVRBNTlta2tFQkg4S2IzUkFZcUlIYV9xdTZlWGZOamFLTXVlRmtRblBqSXpzbFhuVmVvTFpINmpRbXR1b0VSZFlBMG5zSWdta0pNTlZZQWxvVzBUOElIN082QkxlZw?oc=5",
-      "source": "NST Online",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Singapore",
-      "date": "2026-12-30",
-      "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR19NcmdmMkNXbmdkcnNmUm04MzQ3aG11ZmtmSUhHcHZpLWd3VnZLSWhXeDhuRGZZejlRdHZzdDlrNmIzZm9TMElxM0ZNbWZlS2NzOVRzS2luc3BlV0ZFSlA1a29sdDlkUnJtSEdQZ0tYMk8yenVmTUU3b1B5U3lhSWdB?oc=5",
-      "source": "Yahoo News Singapore",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Singapore",
-      "date": "2026-12-30",
-      "title": "Police charge man with murder after 8 die in Germany building blast",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGZla0RJQzVVNU0zSHdnVG5DNEdRSHhudTVYYWNIaXFiaG5UU3c5dlJPYzFST1FBRUVlS281WTI5ZWtLbVBmMU9jWVY2M0pnMTJXc3pBUHVFalJSdU9IMDhBemJiTllKc2d0bWpBczA3TXhDaldXekh0LTRKWHVZUmZQZVNXNG9TcUhjX1M5UXp3d2ZKUHNYTWtTaGptS0FRa2laSGR5X3I5NjFuLUZjQjlEYm51a2NmR19FbVVYVV85b2x0ZDlVcWJBSEI?oc=5",
-      "source": "The Straits Times",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Singapore",
-      "date": "2026-12-30",
-      "title": "UN Experts Condemn U.S. Military Strikes On Cuba",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FMGlZWlJhXy14R04zbEpIVlV0SmxuNGE3MGRpRTJHZmVyT21CRGozdVJYZ2lwU2twMDVtOGl5Q1JrTDk5TW5JSTNUXzJaU1lhWXBsT1l3UmZMSjMwNXVTZFRfRXVCdkQ2LU9MZHpuekZJdEFWRnBhNjJR?oc=5",
-      "source": "Yahoo News Singapore",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Singapore",
-      "date": "2026-12-30",
-      "title": "Singapore Cardinal Urges Catholics to Defend Unborn Children",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbEVGTENWOTlZTjJLYmlUNjlpalV5Vlc2Z1dtTXZzcFVlMWtWcUVaLWZub2hyWENjZlQtbHRWazUxMk9oLTJPR1ZTb1RNcGRYbjRlWG5FWW5RSVhEQnpYS0pvWE5TYzB0eDF6WjJoWHFJUEJUMGJZUXFFcmZUWUM4WDIxaXU3cUxqcjFWbXUxU0FTQ2g3ckE?oc=5",
-      "source": "Radio Veritas Asia",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Singapore",
-      "date": "2026-12-30",
-      "title": "Soccer Star Diógenes Vinicius and His 11-Month-Old Son Among Victims Killed in Speedboat Accident",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3eHJqN0hYbE5HX2VqNk55VFNaUlJWUWZqaUdkdktZa25PTXh1Yk5QX3JyLURQUTVKTGFkYWZwUlJOeW1SNVB1ak9VNENOS3dtb2QzZEtfNndjMXZVN05vc3dJTDQyTS03OG5ZanEzdFNkd29HMDhnT2pR?oc=5",
-      "source": "Yahoo News Singapore",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Singapore",
-      "date": "2026-12-30",
-      "title": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbU9KUGNKbGF6QVM0ak14V0NIcEVFMVdsOWtZYnRhTDdRYWhEeGxYblBwTEV3djIzSThLQTRPNHlxWlFjTFFuQVBoUW1KUzhuV2JGamFaUkJ2NGc4Sjkwc3B4VGo5c3lpbTlwdDgyZXR3UDhRRXhjSDFDZXFtVGRmMEJjSjlKVVFOdHRPRVYwMFVvdWpIbHZ6QlVGYjdqajhzajVmWmN0TzNIOWFlZVFHT1lVVWg2ZmE5cGpNRU10VWhxZjVYVVR0YVVlN0RLbE9ndE9LXy1R?oc=5",
-      "source": "The Straits Times",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Singapore",
-      "date": "2026-12-30",
-      "title": "Teen who murdered ex-girlfriend with rock in woodland set for parole hearing",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmhNVEJ3WWFYQ25GYjJtRmFvRFI2MnFmYVZndjVJdVJkenFzRWc0dXUzZDI0N1ZWd0k2ZFhXSUhGMmx3WG12VVZrbkEyT0h3YmRELUIzaG14TVk5aEtYamRNX2oteG9HQXFHV041Y2VuRFhCd3BCbTRHa1RfUWNMV0V3?oc=5",
-      "source": "Yahoo News Singapore",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Singapore",
-      "date": "2026-12-30",
-      "title": "Nearly 90 people a week died or went missing from dangerous sea crossings in 2026: UN refugee agency",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM01SZDdmVnBJSTFwajF2YWRLbnNnd01wRllhWXhtbmZQRElueGFVamw5a2VpelgyX3hoSnlTOTQtRE93Z0tlUGxPMU5JZU1Eb1AzZVQxNmUtdndpdmtVUXNkVFJ5WkdyalFkZHFETFN4cXJfX2hfb1BnZ0ZRWUQ0VUU4RjM5TTN1Nl9PcjF1d3ExaVhRcWNhV1JoZ0tBRk9PYXBzR1J3RW9WYlFaV2RmQ05LdWFMd1ZmZVVTZUZFQ2V4NDUwSWEwZlJzZk5WMF82eGlqcjlySGs?oc=5",
-      "source": "The Straits Times",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Singapore",
-      "date": "2026-12-30",
-      "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNUFZeVIxSWtPZ0x6NjZ2b0MySTJwVHZ2VXBLZjZYMXVzSUpNNTBMeVlxSW81ZGtPYnlHS3JicjdFUFJRajYwOW0tbmRpcGttQVR3UFJnQXZKUmJhMDNPMk1wWWtrbkpCaW1rX3VsUFd0RTZQNWFtd3FHaklLeEV3aXVYSmkwcDJIZEFxYi1yazBhbHVVdmFKd0xMUHpJTEN5LU9sTmt6bVdmWXhVSkdvMWhCd1VCZw?oc=5",
-      "source": "The Straits Times",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Singapore",
-      "date": "2026-12-30",
-      "title": "Russia, Ukraine swop more prisoners before brief New Year ceasefire begins",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcVBkb0Z6aFVXUEtXNS1qdDJWaUxIdVZ1QksyU0w1VDVHcEFnR3diTkhsejAwa2JhUXF1azNXV2FDWUFPQ2p2UVl4TU1OcGQwcXJwRG1fcnREczc5NjU1ZzlWODA4eGFPOVpaUHlmZkJnV3FmYmdobjVWcGRmTnNhWDdKUXV6eWtFblFleWVicDEzOGx6YnVrNnQ3d2hpNWQ3Tk9vSDJTZG9IOUVKN1REQTFPWDhXamc?oc=5",
-      "source": "The Straits Times",
+      "title": "Trump Cuba threat diverts from Epstein files",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHlzVDZWV19FTUQ1Wl9LMWJkODh0SW9OdC1jSXBNYlB3VVBZY0pMcXNndE1vMUMydy12ZXZVeFBYazBiOURlSlVyWEpEbU4yOHhUWV9QTXhnV051WUNxV1NiVk5EWDZhSC1LZFY1QkNUeGFTUEp0VVpHR2hyNVQtTXBQZUtoTkFFRmxJRW04emtjQXJz0gGaAUFVX3lxTFBSU3VaZFJLUWxHOUlnRjhSeWhvS3RKLTlZRF9tLUtHWjBIVnRzQURkcG1tM2RHYmNVdFVBM3hOamxtN3lGV2lmcXNBRmVaQXVvZW80MzNyMVFDSnVmenItNHhJRWpSNm0yaVl1dm01RWV2blR6MFFHSnUzcUhrU0QxMTZHeE9pZXRzSlJFRTlpR3pXcGdMQVlUUVE?oc=5",
+      "source": "The Korea Times",
       "kind": "News",
       "via": "Google News"
     },
@@ -602,24 +980,6 @@
       "title": "Samoan MP says RFK Jr discouraged vaccine use before 2019 measles outbreak",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zNDVsNHJGY0x2OVYwRmNnZGlaSjVVMEVySC15SjBZZVJzNmpEZmQ3VFlVa0lRVVNNLUdNNERTUkt6aHBfWXNGUW9iWkhFYldMSHloYmpUQ1FfYWU2ck96WmxKdW5JaW9kLVF5UWVFel9ZeVR5NDI5RGYwN1AwUQ?oc=5",
       "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Thailand",
-      "date": "2026-12-30",
-      "title": "THIS WEEK\n\nThailand in Conversations EP. 6\n\n• Siamnat Panassorn\nChief Executive Officer Sun-up Recycling Co., Ltd.\n• Atsushi Sugiyama\nDirector of Sun-up Recycling Co., Ltd\n\n• “Thailand’s Recycling Revolution: Closing the Loop on Industrial Waste”\n\n• 2 January 2027\n\n• YouTube: @MFAThailandChannel\nhtt",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdnBmbUtyY0hSaE5NTzJrU2hTbzZTZGtuQWo4UVJZQnlHUEJNQVR0TEhTZ0xmZUVwdmd2SkhKRVE2SGJVcW1Hdl9seUwwekUyRFJwU2taeG51YnJWNURSaFg1cUdyMHI1WUpGY2pwWHlyWkRjZENWX2tOWjdBWU1LV2RkdGVKdDNFdmNySlRHU0RjTlloaVplOXJLbkhVZW4xdmFyWDdkZkN4bXl5cUVXcGxiNUFhSmkxZ0ZOdXk1ZlR6WGN4S05LaV8tMHBZMWt6clJ5RA?oc=5",
-      "source": "Facebook",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Cambodia",
-      "date": "2026-12-30",
-      "title": "Trump eyes manger for presidential library",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX2I4YV9DVFFMbm5FaWxBNE1WZDdFTmhNbmxzRllNa1BUR3pjUkdBQzY2eExzSmlGZTlOQmhYWHM0TTBTanVZakN0ZjIwcXB5ZU5fdVdud1ZBWTZDYUlNUXZuZkxqLUp5VGhkVlYxUElNWTFNMkw3MVNZczg2ZXVhZmNGaWJhdkpvaTBFNkFCbVpQZ9IBlwFBVV95cUxNMVlzMzBxUkhsZldmSk4xbEVHeHZPWUNQdTFMUkNnd1N2TDVWYTltSUlMM2ZOUkZWM2ZDWVhETlZubFJ0T3AxU01LRFZzdzFGSUhGTFg5UGl6TjNRYVRTMUQ1Z0VxMHFlS0F2dGlLbGRQaGdEaXpkME5jUG1XUkZ6ZGJ3SmVZMDgxUkZ0T2JZenUxcFlJUGIw?oc=5",
-      "source": "The Korea Times",
       "kind": "News",
       "via": "Google News"
     },
@@ -660,186 +1020,6 @@
       "via": "Curated sources"
     },
     {
-      "country": "Philippines",
-      "date": "2026-12-29",
-      "title": "Atom Araullo Shines a Light on Communities at Risk of Statelessness",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa052QjhXN2Q5Z3p0Qm9Rd092bGZ0aDBBc2lVZ0MyaFQzNW9jeEFKMld3TmowTUtpU2lpWUtidGVrbHhHblBUYVZYcHlrWExUU3VpRVZrNnVWeGZSdGpRYXpiN1BidDFRZDdtTklNLVN4V1RkTEF5QlZucXU5VXdQelhhLVRXUWFxRGdDUmdFMS0zS2J1czQ2QmJ3?oc=5",
-      "source": "UNHCR - The UN Refugee Agency",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Philippines",
-      "date": "2026-12-29",
-      "title": "The ICRC in 2026: Our work alongside people living through conflict",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaHhRaXhGMFR2dEI0Q2FSclo5Y2N5SmMzbjdTbTN1VW9UYkZZa3pvTGR2LXNKSWNlZDdzM0hSMEs1cE9CVF9Fb0ZzbTVGS1MtcFhiN2hsMkhOYVpWQjNuTFVrWW5kNk5LTHhVOUNvVkUzeU5nNWt3eTBveU91S0RyMUU0ZjNmQy1oTVlQWkxxT3Rjd2c0THc?oc=5",
-      "source": "ICRC",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Philippines",
-      "date": "2026-12-29",
-      "title": "Call for Proposals: Democracy and Human Rights for Actions in the Philippines",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkRYYkVPZktadk50bFppbklwbUZUaXktY0Q2SjNDdXhFYTBfWFFiMmZySEEtRWdfVkdmOUhjZXY5MHJlVE8zZjNreDZYNU1oM1RpT1JGNnQxSTk4cmpQbDRMRXozT2Q3SUlseTdpYVJVQVNITGNQRVhoWlhucEExNHZRYnAwLWxZRGtjcWlzc3lNNHJLSTVlQlBXd2hOYmJUeDFxYlVLLTdwRkpNcXU4NlM0c3I2TTVrT0FV0gHAAUFVX3lxTE5KRnJ4LVFCSVljZ1haZlIzOFJkNm9TcnE3TTRzN1A1akhITmljamVaSVdlTEs2c0VtSGlIZlFESUEtUDVxczF2aExzX09NUWl4OERqRllOeVY5TGtnektEQl9VR29ySXQta243VzRCdE1vYS1LVHNMOTFmSHJ1dkdtR2c5RlgxeUhpc0tISmhqVVIxYkFfYjFKLXZ1c1FQNDA0RG9GZlR0cjM5cXNuY3dWTlE1RWUxMkRCZGRSQVhEbA?oc=5",
-      "source": "fundsforNGOs",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Philippines",
-      "date": "2026-12-29",
-      "title": "Family of Baltimore woman detained in the Philippines calls on elected officials to bring her home",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRG42QXcxYWlicEJMb2MxX3JJSExpQzJ6VVMyOG5JQkZFMTJxRU1DU1BSRjVPMkl3RDVCS2k0TktuRW5ZSThNeVoydkRWbDZDYlFENGI1Zi1ZSUxxNlE5SjY3emRUMmxHM1I5ZkFydTJsR1Iya3RCVHJBbHN2RHVkeGhEbmJBVXZkU0t1SW8yeEpoNXkwTlNtNzVSWTQ?oc=5",
-      "source": "CBS News",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Philippines",
-      "date": "2026-12-29",
-      "title": "Green turtle survives die-off that killed 247 others in the Philippines, then swims free",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON1ljaXhXNkJRbmJiOVE1TVFsaWFwdEFLV3FROXBpVmxWWjB0dlYxWG5GNDJUNW9aNEZlRVJxTC1fb3dpYzgwZVk4YzFlSTFWODVISVdCbDBEUTVScmFBQWJ0TUlPYTV6TTFMVVFFcHJucnltY2gySkx4SjVKZFJjbnNqckZ5X2NqOVJIaG9NNDdSUQ?oc=5",
-      "source": "The Cool Down",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Philippines",
-      "date": "2026-12-29",
-      "title": "New Magen David Adom Training Center Honors Paramedic Killed on Oct. 7",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORkxreEZWaWJHdHR0N1E4dEV1Q0dXdlVDa0g0LUNmOU9PMDVLYl8yMEVET3FISzM3ajFycWJYUllMcDdTdFlwSmpKVmdzaFk4dUhOLW4xUlFvTW5jR2hLcV9QZ2xTMmdvS21xb2RaUGlwUGphN3lGVWpfNUMxejNuR08wWExJTVRmVFI4SWlkWWVkc2dEa204M3lsa3I2QQ?oc=5",
-      "source": "Philadelphia Jewish Exponent",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Philippines",
-      "date": "2026-12-29",
-      "title": "Philippines Extends Pork Import Ban, Putting Brazil and U.S. Sales at Risk",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOElOU1JlQWdETzNqdjhZT0NxdWJrRlhWaUJwYWNnVW9ZSXRVTEJGekpGb1hZb0tsOUR6dml4ZTZGQnlEb3YtLUU2SV9ZMjNRN2UyRm14ZERZVUl0WTliZFYtbTV0dnFNU2xxdWdpOFFCelpqV0RQdnlBRWk2QkZVRHAwMkU3YjhDY09lclREdkU5dHJKZ1ZMaWlmcy0?oc=5",
-      "source": "Ag Bull Trading",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Philippines",
-      "date": "2026-12-29",
-      "title": "Bagong Alyansang Makabayan called the attack an \"unprovoked violation of international law\" and one justified by a \"fabrication.\" | via ANC 24/7\n\nLink to the full story in the comments section.",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa3ZOUmJKTnpLYjVBVmNWcXpjaGt4WGdMVkpMWVUxX2hVOTZQX3BQTmJTYm1NNXJqSmxNbnBpdU5uM1ZGVlNSQkJ3bTh2NWNfVGd5aWIyeEs2LTVabGcwVkk4aHNfVDB3ZlZKUU40Ri1TOWZTOEdPUnZ4VzM1NGVKLTVSLUxJaXZuX1F6b2p3bV9uRnFwZm1YME1uYjhBc2hYR29KcmJVQV9LcmhYUUVhUjY5RnYzYjFBVVVscmFoREVfbkFENWlPdVZublRhdlNtX0lFTE0yTzU?oc=5",
-      "source": "Facebook",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Philippines",
-      "date": "2026-12-29",
-      "title": "Shell faces climate liability tests in courts across continents",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa1VEdmVnTTMxcWZLeW56VUFjdHFkX29acVVXSm5LaXZRQTlNbkIwVEJ6Mi1JdUt2WUJqRDlWVnZjWi0xMU9vWWdfSlNJUFVjVTBaeG1IT0RNQ3lDY09nZUx3aWxMTjdVSWp4Mk51aUxMdFZFdG9JQUNfYjBGMjNqaDZwLWVvUVVW?oc=5",
-      "source": "PRESS Insider",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Thailand",
-      "date": "2026-12-29",
-      "title": "Refugee Student Shin is Engineering a Brighter Future in Thailand",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX2RrakpqWkZNRjV1VGl3dTVESlJTakhXR2ZyT0xKM0tUbGRPVWloWG9KTlllQkxkc0Yxb3BJWmoyRnU1VHREMndGNkhRWGhuZTJ3WUZGd3RITE1rUVJ1cWVuNUZJYUNRZVNmcVktSVEwV3BXZG9zOWhuRkNOTDhSX0J1UUdHSkltRmZ6d2JMaDZXRkVTbXFVLTVYdGF4ZlltbDNtSXYxT21JUQ?oc=5",
-      "source": "USA for UNHCR",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Thailand",
-      "date": "2026-12-29",
-      "title": "Trump calls Thailand, Cambodia after new clashes",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FWDdVSXZST3ZmQWlCOGRSWW9zYVl2aFVNUzUwMVc3dWpSelhCaUZKOGdoRTZjRFhhYThrd0VrdkpjN01GRDRCRHdjOXZXVjgyUlZWeTRpMzJxMHFJT3hyVWZEN3hLZ2pxcEQyNFdUNEk4TFA1elJfMQ?oc=5",
-      "source": "New Age BD",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Thailand",
-      "date": "2026-12-29",
-      "title": "Call for Nominations Open for Human Rights Press Awards",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHBYU1pHSjQ1TV9feGpjR01ZelRIM2pyR1dGVzFTeUVBSTA0ck15dnFCYVFsdnQ3ZEhpRHJEaDV2bndDT0ZsWXdyVzdGZVN1STM2RVdaZ3lkVWNiSkRpX3RWOTZkeVJCZDVRR0pDU2d3bV95Y2dmVXprckpaNmpELVR4Z05pTDhFaWlHRXJ1T3JETWkyQXFyNXRqYkRKTjjSAaQBQVVfeXFMTlF6TEpDX25HMk9aUUlnSWEyS0FranZCMkFqMUxnbUUwelU2UnQ0aUZHR3UyVUFVenZ1bWFNanJpQ0F6YW5lTjN1ejFpQ29wekM1Z1lPWHZFRVRsQTViU04ycXhkNGFPaFpoeEd6eExQb1dkd0VYRFJRVVJkTkFZYWxOYndJTjFEQlNQVzUtczNkR0dkWHdCQ3E1RTNtOFJicEJ1RnQ?oc=5",
-      "source": "fundsforNGOs",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Thailand",
-      "date": "2026-12-29",
-      "title": "After graphic Facebook Live videos, Mark Zuckerberg finally admits humans are necessary",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OQXB0VXhhUnZPTTAwUXV4bFUxaDROcTBOM09LR0pId3BCdWpIc1Rzb3dVZnZaOWhncUNZVlJHVk1aekFJNVoyaVR2QWQ2ellvckpYZVlNSjNyN0JkcXh2ZUtEZ1dNb0F3c1NEV0JZdHJUYzAx?oc=5",
-      "source": "Mashable",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Cambodia",
-      "date": "2026-12-29",
-      "title": "Thailand, Cambodia pledge to ‘consolidate’ ceasefire at China-hosted talks",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaGdBYy1uZll2LUFiSUJCdndEYWtzakFTSHVwRzlrLU9SNWxsZlFhZE1KMnFwb1d3VXN3cS11X1dSM0NJR1pOeHpEOUg1ZzlmdG5iaTU3ZFQ5SE9JcHJ4WWNqY1pLeTQ5X3Z5U25YeEUtanY0WG40YnAyVDg4ZlFSQVFEQktUNHNzS2RsSU80UEZPSGN4eW9ZdjQ5ZjgwdkFURG5rbl9qWTltQmI0YkxjZExUZXhyRTJI?oc=5",
-      "source": "Anadolu Ajansı",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Cambodia",
-      "date": "2026-12-29",
-      "title": "Cambodia calls for renewed border talks as 20,000 remain displaced",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0drOHFqTG1tUlRRLWY5V2FlX2NGWGlrSEstQ2tJeDlucWdPV0ZQa25fQkF0TzhZZWtPSmlsY2RDbVhBNnY1cjA2bWtfWVo2ZDB3eEI0cmNCeVd1VG1kbFBFOWV1RXg1NS1SV3R0YVUwYUphMGhhT204REpMVF9HTkllSm12VUFKUkVLX1NNTVdVRjh0cS1uYzR1Q0I?oc=5",
-      "source": "Borneo Bulletin",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Indonesia",
-      "date": "2026-12-29",
-      "title": "Six killed in military helicopter crash in Indonesia",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sN2g2TDNCaXB0R1V2MnFvTnMzSmtZVHZueVZQWGJtbkhZQ3lUZnBWTDB5WkRWZTZISFR4RVlsVnUtR1pWV3VMNUlrZndzV2RGdjk2YTVrS0xXbjgzTG9ZdlBtaEZsaVHSAVxBVV95cUxNTk5yVGotaVMzTm8tempSeEd2b0FhZjRhcnZNVUNIMXp2bDdMS3FjOEVrMFFHQjl3dDRRa1l0MU81YmpZWlQ2V2lrWWFSUWdRUVgyYTN3UXFQRXlQag?oc=5",
-      "source": "Modern Ghana",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Indonesia",
-      "date": "2026-12-29",
-      "title": "Indonesia Calls for De-escalation Following US Strikes on Cuba",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU3JOaE9Oa0VTM3ZHZ3FzZ0Zscmlyejd5b2liMGNwWjhnVEVnbDlSV2loTEZRYlphZWppSy1YYUcydFBLVjBrVThWQ2dleTNpNXQzdEFWb1ZNTDI2V2I3WXV0QlVXWGlZSlBaQXpLWlNsY1NURU1lQThXUnJKYV80akFVZHhpcHMzWW5jenMxdEczQ0EyVzF1bmhB?oc=5",
-      "source": "Tempo.co English",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Indonesia",
-      "date": "2026-12-29",
-      "title": "UN Rights Chief Says US Strikes on Cuba Violate International Law",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSXNNQmFRdnBaeDU2VENITnBQU3ZPS3NBVldNTW11UjhlOUhQRWNIeFVQTWU2NHFqSV9DWXl6ajNsS3l2UkcxbThRdUtoRE5sZ1N4QXVnc1loTGdoMkNBYktfZzVzMHZfaktuN29QcTBGeGU3MGxjYjcyeHhQSVRFR3VFUGpnSmxoYXE3QWxpeFZfRTdEclhfQldMeGNRdw?oc=5",
-      "source": "Tempo.co English",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Indonesia",
-      "date": "2026-12-29",
-      "title": "Fact Check: Did Indonesia's Military Use Missiles to Attack a Rebel Base in Papua?",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY0FyRnVoa1k3SHQzZVJmWmFsclNxWXdSaHJFSHpOQ2RkZEJMQ0NzWTVhUGNGRnRzTFRUTkNELS1aZF9fWkZRV2kxTGl0ZGNrSVliWFNXMVZ0RU9TOGxsbHE0SzhxeGNVa0NQSk9BOWFlcVFFMWxJYjkzU3N1OFVIUjVlZDRXWE5KTV9xQkJnblNnRFZ1UGt3a010ZXExcFktXzR6ODdaUTFRbjdzdjBua3h3?oc=5",
-      "source": "Tempo.co English",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Laos",
-      "date": "2026-12-29",
-      "title": "Foreign student killed in Ctg road accident",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Td0d2OUNzWnlCSGJFMTZkUlRwX1pqeEI2TmxXLWlvUlpUakplZHFTc3FtYklHdEQwR25xWE1jVk9COV9HWWU3MUtoMHczQkhZU0NwdFp2X0ljVnVfcUZKSjJvTHRoU0VNdWZFRVFKN2wwcDRM?oc=5",
-      "source": "New Age BD",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
       "country": "Laos",
       "date": "2026-12-29",
       "title": "WEDNESDAY, Dec. 30, 2026",
@@ -849,110 +1029,11 @@
       "via": "Google News"
     },
     {
-      "country": "Vietnam",
+      "country": "Laos",
       "date": "2026-12-29",
-      "title": "How the children of Vietnamese refugees in Boston see their parents' sacrifices — and America — today",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQlI0NnZOWFZZTVdUS0RkUmtpUXhLOHNsanowTFRLX2lvM2gtMHlDTzlpclp6YVNYSXIwbEZCRDJJcTBqN2FrRkFveHRyNUNhWXVXRkJlVDVQdFpDZk1jUklreU9FSGlLQVp1MmhnSjdVNWdvNGVOQWRsR3RBUmFHYlN4UXZVMWhWWjVhS2liZ3AwU1pTZnowbHFR?oc=5",
-      "source": "WBUR",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Vietnam",
-      "date": "2026-12-29",
-      "title": "Family of Idaho Marine killed in Vietnam seeks help solving 60-year mystery of brass memorial cross found in garage",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQNmdZSTdBbHNJdmFlT3FjUDVOYXFUOVVWYm92NUJlLWZsX2xHMTE2M2Q2Mmw0SWVRWXVrTFlUSy1Qby00VXpLU1lYLUpVM3F4aHdLYXotQW1JNHpDZElhVkdBYVJ2OFJma28tc1VpdDNtVEIyaFY1RC11QU1qUmdldmRKTHVTN29aZGtBdXpRRFdnbF9hWi02Rl9VaDFLUlkzYXpuMy1rUEhQVFVKbHBDMXp3N2ZjRTF6OGx1UFIzeV8xQkQ1Q1JXUHhRdkxYRjJUTGhSSDhrM18wVC1PRzdKS25FekxvbmFOU1U3V2lyLXRqVkY0OFdxTV9PSEJKVXBjT212RjhB?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Vietnam",
-      "date": "2026-12-29",
-      "title": "Tô Lâm Remains Silent on U.S. Airstrike in Havana as World Leaders Condemn Attack",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1hjbUx4MzcxMWJlaFRxcDdVdU40RGlqLUhOY29KTUF3RlBPTjlZUnN5MDZJMFVrdlhaSXZydVV5V1VONlVQWTFieFRIaDk1cV9nRm5pUnpMVEc0dFMyU2t4SFdtU3EzRTNxQlBSRHFoNGZ3QlREclFVYkxBUjdzMjR6UTJxalo1Wjh1bGhfQ1AzdlNyNWlvVndxXzZ1Sl9vbUxCQXVwWTZuazJ3SG1pel8ydl9ZQQ?oc=5",
-      "source": "The Vietnamese Magazine",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Vietnam",
-      "date": "2026-12-29",
-      "title": "The Navy A-7 that gun killed a Navy pilotless, errant A-7",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZXd2V29TR2FxOE5WalRnY1h1QTdGX3hLS2FzYVkyNGZFMEZZQWVSbWFjWTM5UXVpT0ZxSkRuYmtBZ1pDeE1Ucl9pOVZ0MmZfclNJUnh4ZG5Nbzl2T01tLV9hUVVnQ0xod2pUR0IzV2Z3dXg0S21LRW1kVDRxeTFsLWFXRW5rZUFpSjBRZDY4VVRmUGvSAZMBQVVfeXFMT2V3dldvU0dhcThOVmpUZ2NYdUE3Rl94S0thc2FZMjRmRTBGWUFlUm1hY1kzOVF1aU9GcUpEbmJrQWdaQ3hNVHJfaTlWdDJmX3JTSVJ4eGRuTW85dk9NbS1fYVFVZ0NMaHdqVEdCM1dmd3V4NEttS0VtZFQ0cXkxbC1hV0Vua2VBaUowUWQ2OFVUZlBr?oc=5",
-      "source": "The Aviation Geek Club",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Vietnam",
-      "date": "2026-12-29",
-      "title": "Rediscovering the traces of the mass grave, bringing our heroes home!: Traces from the memories of the people (Part 1)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTy1EN011RWFWMGJxUGdBY1RrbEk3TGVnVEVWc2ZIbldtMXB2M2dlZEE2MUdTblB4djhkbUJMV3RJOHJtRlN3NGQza0VUMTdodHVPSnZFU3BaUkxteFd3Sy1TdkxvazdOVlBGc01NTkMxSVJYX1pCZXIzV2IxaUJjVmt6OHBBazZMb1FUZGVzMUdYQjJkZWlBSTNLb2J0ZG1KeFE?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Vietnam",
-      "date": "2026-12-29",
-      "title": "Thousands of Cuban citizens marched in protest against the US airstrike.",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLTlZTHhYQzNtNWFNSWd1MUtScDhvYmFjdzh1TXlWM0RRZXpIcFlYMUZ5SFlCUlFrdjR3X3hWSm40RDVjaWlnT01udGNCLWtIV2hXb2ZuajdxeVdaYi1SZGRLbFNRaERrb2F0QVBaU2JtYU1CZmMyMDNNUjNsallvb0xVVVN4Z0pRM0V6X2dmbWh2M2VmUV9UVA?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Vietnam",
-      "date": "2026-12-29",
-      "title": "Russia and China criticized the US at an emergency UN meeting.",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ3JZZFFUakptRTJxa3JDa2d5bmFkY19Xajc0X2dPeG9IVlM2bEZGT0FUb2pjTy1WbGNnSzNsMnhjbV9JS0xkX0hvaUpCWVZtVmdyTUZvS3NBZlYxX1phamdGUFpCWk96MnRIaEw5ZWl6RWtyRVVTeG5oS2tCSlF2UFJ4Y0ZvVU1pS3c?oc=5",
-      "source": "Vietnam.vn",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Malaysia",
-      "date": "2026-12-29",
-      "title": "3-Year-Old Girl Spent Christmas Eve with Her Dad. The Next Day, Her Teen Stepfather Allegedly Killed Her",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wWWx0SGVQcGRoa2tzRlBBV1hnSXUzWTFlYjA1eDFhYkNTeGdtQ01IZmY3UEdmNHJMU2tNUHNtMUFzUVI0ZU1EdWZnMk9BRHdxUHZ1aDJVUzBTanVLYW1JY1ZGMUEyanZ0SklMZDhzN0wtZjcxX1lucldsVjY3QQ?oc=5",
-      "source": "Yahoo",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Malaysia",
-      "date": "2026-12-29",
-      "title": "Flooding in Malaysia forces more than 6,500 people to evacuate",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDFXWElfOHA5YVZHV19YZDN5Y1MxZTZZOS1oUnFXM2dlRDRPb09KSXo2dVRkZ3VXTkstTjNsNlh6Ty1ORnBUdVBWWVBCeTVSamxyTVpJU0V3dENVQ3dxSEpQbUxZTVBnX3VleHpwclpQSlJhSnJoYkdQOTRFWUZKOUVXczJKdm1nbF9fUUJPRHlVSXdwbGN2SjhGUmlmdlhKZTMxeUdMVjltNWxu?oc=5",
-      "source": "Anadolu Ajansı",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Singapore",
-      "date": "2026-12-29",
-      "title": "American Airlines Has a Boeing 737 Stuck in Cuba After U.S. Airstrike That Cleared Airspace Over the Island",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM1VpYWExWUw0Wm9MSnMzTERJMGZXQmp1aEZpRm9FYWUxRDd1aWJFREtCUzVQOFR0M1dLdmM0bjdKY1YzeFROYl9SeFd2UDFZOXVJUTJTWHdlYTA4UVdtZ0JoUEJvRUE3YlJsVlRxbTVmUXBlRWlOOEFCMm9qR0c1ZEhfOEMyMGFXMERtbm1BWVNLZmdxaGN4TDBhbnZsQnN1Y1J0VWZWOWpzMDVJbFNhTDFFb1BCWVpMRDhXSzZlWnFpYWlHZ2lOMmppZjNZX2dxWGlTb1JWYjZzbHhOcXFoeTB2dXdpSXZi?oc=5",
-      "source": "PYOK",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Singapore",
-      "date": "2026-12-29",
-      "title": "Seafarer Killed in Drone Attack on Vessel Near the UAE",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcWRLXzV5WmI2bVJkNWQ4YXIwY2VDLXdGSEY3STl1M3ZKMFZCQ3Q4YlU1S25PZmJ2bG1MRzZhOTdKbE1HWW9HaGJNbV9wUm1lTFJ0UHB4VUQ4Slh1d21OcU93eTJ6LUlCR3NRS2pmWE9sOEZhUjJxQ2R0MzFjMU5JTGFsZEJQZmRWYUc2N1gzcnBmWXlmdXhEdkdqSWdCdw?oc=5",
-      "source": "Ship & Bunker",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Singapore",
-      "date": "2026-12-29",
-      "title": "Russian strikes kill four in battered southern Ukrainian city",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOanFQanhVUHd6d2o2YU5JdHZubHNwWmRDTW9tbk9qSkQ3RHFvZndqbXF5MzdhZEk4QlI1N1d0VnByZE5COHNyd0hubzlXbUxaOE1iYlpfMDZibmxPMF9BMFZqTXZSQUg1em1Bc2p0Q1Y2akRvNE94T2lLMmFZYnFUbg?oc=5",
-      "source": "Yahoo News Singapore",
+      "title": "Foreign student killed in Ctg road accident",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Td0d2OUNzWnlCSGJFMTZkUlRwX1pqeEI2TmxXLWlvUlpUakplZHFTc3FtYklHdEQwR25xWE1jVk9COV9HWWU3MUtoMHczQkhZU0NwdFp2X0ljVnVfcUZKSjJvTHRoU0VNdWZFRVFKN2wwcDRM?oc=5",
+      "source": "New Age BD",
       "kind": "News",
       "via": "Google News"
     },
@@ -980,15 +1061,6 @@
       "title": "Mozambique: Two fishermen killed and 550 homes affected by windstorm in Gaza province",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkxNZVJoZ1JKTW42dmc5TGNLek15ZC1uQkFLWDVCWFUyWjBfdTRVdnVfV3BfOE1YTWtkQmNiNHpPR2d5R2FITlBkTWlkbnVrZlhoTjBIMlVhQ3hzUDVTR3g1SVZxRlo0MFA5aUZZY2pXOHNTWllsaUowUTk5cnQxb0VsRGQyVkd3czRFLThPMERrQkFWY3NkXzIyOF9BTl9TVnYxSEo1a1RiZkZPUi15MXo5RkRrRi03UVQw?oc=5",
       "source": "Club of Mozambique",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Cambodia",
-      "date": "2026-12-29",
-      "title": "Cambodia: Unions at Cambo Unisoll factory demand reinstatement of dismissed representatives and improved working conditions",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOWHBua1hOd1JtRENqSkhEMXZJVk8yTVk4UXJ2eTVQYWJVQ2tHc2NJaVFaRWdNOUFPMmVGNnc2QmZjMDV6eWNhc2Y0QkpVNm1neTlTS1JaVTFKQXpIamJMX0x4NENyMjZMR3BkdG5IcWRaZlhLY2tDd01Hb0JlUDRwTnNwVVdRZDNkMkRWWDVDLVVTd0hDanllaU1vUDRPR1o3bkhXaWFfel85VlBKakh1d1JlVFBuZDNuRG1abk4tQ2Q0VS10aGtSR2FPX2hDM1I3anFRQVJqbDhzTHlTbGN2UnRfWTFVeDh5WERYZkk3aFdrcER0cW85WGRidlRrdVR0dDdOWHdB?oc=5",
-      "source": "Business and Human Rights Centre",
       "kind": "News",
       "via": "Google News"
     },
@@ -1027,42 +1099,6 @@
       "source": "The Irrawaddy",
       "kind": "media",
       "via": "Curated sources"
-    },
-    {
-      "country": "Cambodia",
-      "date": "2026-12-28",
-      "title": "How did post-independence conflicts shape politics in Southeast Asia?",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd3UxV3h4TmdjbTJRUzM1SE5DYktjaG1OdHpJOGVCQ3Z1YzU2TVlWOVhla0hpQVF5ZHR2MVVibkxQcGpwc01rOTgwdkRWZkVUcC1PTGtIQ2FoeThXMFM5d1hPN1JFZWNpLXdxN3FNS0lka0M1TnpHUFl4ekJiS1VDeWo5dnpoVUt1VHBlRXhKalBJYW0yWS1DanhDZnZZNTVvUl84?oc=5",
-      "source": "Britannica",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Cambodia",
-      "date": "2026-12-28",
-      "title": "Turning new page with Cambodia",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdjB4aEd0QnBtNm9UeFk2X0pJNkl2ZHNDdkNyN1k4U3MzWklUT3V0eEtkVklrOEZEV1dlNWJNMVVtT2d3dDViM3VMRDNaZV9NcE80Wlp6aWJJTm9CNFVYbTluWGo4ZjdITm5Jd3hsbG9BaXFDblkwUEs2aU9xSGZQVm1ySmEyZVZFLWc?oc=5",
-      "source": "Bangkok Post",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Cambodia",
-      "date": "2026-12-28",
-      "title": "Thai-Cambodian Dispute: Differing Configurations of Nationalism and Legitimacy",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQnB4Z05ncWdRRGZlUEpnWVVENmliZDFONUdPZjhTOEZLaVZ3WEFOeGVQNUFvTkl3M3RyWkVYQ0VOZTAwb3RIZTVONWhBVHNfbXdmUzdYOXFsblEyNG95OGZLQ2ZTVm1WSmJUSEpjQWk2TE1uWExDc21UU0U4Z2ZuODZoTVBUWmhYS0dyblN0ajM4OWg3VWoyZnlaajV3UjZRYjJFQUxmYXZ2ZnpYU29weXNrZHBHcmdiUC1TSVg0LXU1Z2Rod3RoRE1tY28?oc=5",
-      "source": "fulcrum.sg",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Cambodia",
-      "date": "2026-12-28",
-      "title": "Elizabeth Becker: Cambodia Must Remember Its Past to Understand Its Future",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZUVZVWJOLVhBeHUxT2YyQWFER3lvcjBUMDBMOU9mZmNzMzJCS2o2dFgtdzRabHA4S0FaVjluanhhN2dSa09rMVJSYWZhbTRzcGNQaHBwUFlwWmhVTzZYOUw5TnJ4d1pFNXl4UDJ4bVdBdF9TOGJwb2ZWT21qSUVkWlN1dk5Ud2xlSkJPSkM3WDhaTzY1NjlOVXMwREJ5bjZTMEh0S1N3?oc=5",
-      "source": "Kiripost",
-      "kind": "News",
-      "via": "Google News"
     },
     {
       "country": "Laos",
@@ -1173,38 +1209,11 @@
       "via": "Google News"
     },
     {
-      "country": "Myanmar",
-      "date": "2026-12-26",
-      "title": "Another Chinese Platform for Myanmar’s Dictator, Joining Beijing’s AI Initiative, and More",
-      "url": "https://www.irrawaddy.com/news/china-briefing/another-chinese-platform-for-myanmars-dictator-joining-beijings-ai-initiative-and-more.html",
-      "source": "The Irrawaddy",
-      "kind": "media",
-      "via": "Curated sources"
-    },
-    {
-      "country": "Laos",
-      "date": "2026-12-26",
-      "title": "Toxic Runoff from Lao Mines Poses a Growing Threat to Domestic and Regional Communities",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VZ24yeEdBQkgyYVlCMzZ3UE1Zbm8yWjk0bWlNaHVLMlc0bVNET3B5NWxrb05ac1hYaGNCQ1JTRTlpTnh6SGYtN011S2JQazJsX0RhQURsMWpWemNZZXhkWEZkUDVkRjBvNmR5Sg?oc=5",
-      "source": "ThaiPublica",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
       "country": "Timor-Leste",
       "date": "2026-12-26",
       "title": "Anwar extends 77th birthday wishes to Timor-Leste President Ramos-Horta",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcF9ETU1Xa09UaG5ObDdwRWlLRUJlWFNkNVhGRzFuajJ3QU5Ob0pQVFpSMEhkX1RESHpxQnFKNkJFbmZ3U2FScUVOcXZ6STM2YzNMbERtTzlib0RmcExEOW9QRGl4VXZUbTUzX3ZzN0pEMHhqRlczVjNNcXJBSmRwYnNyQ3hjRmdyNE40bmRjLWl3UFFlYWs4MmgtdHdHRW5xTUVRNkVlb1BTZjNNVnFfakRCQ2ZZeEUtY3Vz0gHAAUFVX3lxTE9vczMySnlxQy0wbVVVTkZacmV2Q3B2amo3SklsWnpLR0F6eWxiUGMtSGhXZkQ5Rk9JUzBwa3FSNFhZWjE1WnkxeWFkRDlRRFhnUlc5UlpJY1ZUUWVYbGpJRUVERWxnMk9uN2VfSWcxN2I1Rkd5NlNXaDFBV2Z6SVJta09lbWt1ZWx3ZEluYmx0eDZfa0NMVnpTMGkxcUMydTRObTdGUDhwZ01MTDBScHdramw1ZFl2czQ5bUJTdGpuYg?oc=5",
       "source": "NST Online",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Laos",
-      "date": "2026-12-26",
-      "title": "Open Call: MORU–OUCRU Discovery Research Programme",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLUk2bk02QWh1cHhOUnFJNG5hTnBRX01NaWxCZlVGXzVNUUJiV0dPQ3hjdkxfMVc2eTdDcDhiRTNjbzJsM1pWd1B5N2x0eEFTU3lPYjZEM21faHpsczBGQk9rQmQyQnp2XzAyZDJxRTF0ZHNreGpHaXdjOEdXYjIyLXJiNlAzYzR6REdBNHotdzFoUkFnZ2JN0gGcAUFVX3lxTFBqZWU2UElPRzhyaWpiM1NpYU01V1ZWZ3VpWXNYbjU0RDRJQ1FuX3FYdUtCeXE1MWVXTnl1eFZKdmZqQ2ZoNmpsLWV1a01RMWZFR3QzSFdYUnlsUXU1bjMtU2FlMjVDZEZtQURIam1Fa0pqdXlqemtrZlBPYm0zNGpLQjc5SkpwY0wzaE9WU0J0MFVXLVdwRXBPa294NA?oc=5",
-      "source": "fundsforNGOs",
       "kind": "News",
       "via": "Google News"
     },
@@ -1365,7 +1374,7 @@
       "country": "Singapore",
       "date": "2026-12-21",
       "title": "Summary of Forum: “POFMA at Seven: Areview of the Protection from Online Falsehoods and Manipulation Act”",
-      "url": "https://maruah.org/2026/12/22/summary-of-forum-pofma-at-seven-areview-of-the-protection-from-onlinefalsehoods-and-manipulation-act/",
+      "url": "http://maruah.org/2026/12/22/summary-of-forum-pofma-at-seven-areview-of-the-protection-from-onlinefalsehoods-and-manipulation-act/",
       "source": "MARUAH (Working Group for an ASEAN Human Rights Mechanism, Singapore)",
       "kind": "cso",
       "via": "Curated sources"
@@ -1383,7 +1392,7 @@
       "country": "Singapore",
       "date": "2026-12-21",
       "title": "Summary of Forum: “POFMA at Seven: Areview of the Protection from Online Falsehoods and Manipulation Act”",
-      "url": "http://maruah.org/2026/12/22/summary-of-forum-pofma-at-seven-areview-of-the-protection-from-onlinefalsehoods-and-manipulation-act/",
+      "url": "https://maruah.org/2026/12/22/summary-of-forum-pofma-at-seven-areview-of-the-protection-from-onlinefalsehoods-and-manipulation-act/",
       "source": "MARUAH (Working Group for an ASEAN Human Rights Mechanism, Singapore)",
       "kind": "cso",
       "via": "Curated sources"
@@ -1457,24 +1466,6 @@
       "title": "Manila court grants Arnie Teves bail",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNkNibjBmQnI0NkRHOXRYSkFyVWFBcnlmdjdvTjdHbndvRHBIeGtIYTJuOHpSQ3dqR2NINWRfbU16TlZUblV1MDJVZkZZbjJ2dzdraU1HcG5oOW1LeFdEdGJveEh3R2ptak02b2dYbG0weFdIdGw5WEZVNkdfWHkzdm53bExwSlB6QTZqS09DSDEwa1haNWxWNTlxelNLcDBsWXcw0gGoAUFVX3lxTE1UV19QM0phcC1CaVVucEtfS1NDMVIzTTFLenc1cEpVUVk5cmlzeGFEaVZEcmoyRE01X2lzVFRFeDR4WWNweTlpanl2a2lRbk16VTdVR2IycjZ0c1Job3YxcEM2OVBvSkJHYXVVWnhpaWpRR1ZKbGVQbVNZY0NvQ3M3ZXBjTzRiWkg2dkRIT2tGdlVkQUJ3dkFraEh4QVk0V3VzTVBZWFFKTw?oc=5",
       "source": "GMA Network",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Timor-Leste",
-      "date": "2026-12-17",
-      "title": "GX Foundation’s work with Timor-Leste hailed",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SVmtMdTFER0lSVC15NEtDWEFnRld5SE93ekM5OHY5bk5FSXh2MkN2aXp3b3ZMdGRXM2RLZ1FQU19sVHN0SEtrS3o1SmpyaEZwZEZYQ1ZLTTU?oc=5",
-      "source": "chinadailyhk",
-      "kind": "News",
-      "via": "Google News"
-    },
-    {
-      "country": "Timor-Leste",
-      "date": "2026-12-17",
-      "title": "Timor-Leste journalists win 2027 Public Interest Media Scholarship to investigate human rights stories",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM0prcWlBTFUyT1pUZG9CUjVieWVTREo0T21rcG9CWXdWMi0wQlN3RmJ4ZFVDYjlkdUVGUWxxdU12RDNLbzJwLVVMSGZhcjZ1eHA3UlFucHJydzFXcFhXOEtYd2hLNndteENrMVVqVmtoUE9mcVBHMXdPSjJpUzR3WTZqVGVKQTBTREJTRFFaM0lFT0dUZmRERVdMZjJwakcteG14NXpHU2lSSkFyUGNLTjJGVzd0MWh2ZWZWQTJR?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
       "kind": "News",
       "via": "Google News"
     }

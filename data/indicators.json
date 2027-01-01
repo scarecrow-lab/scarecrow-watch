@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T01:19:05+00:00",
+  "generated": "2027-01-01T01:39:46+00:00",
   "source": "World Bank WDI, V-Dem via OWID, UCDP",
   "indicators": {
     "infant_mortality": {
@@ -489,64 +489,52 @@
         "26.0.4",
         "26.0.3",
         "26.0.2",
-        "26.0.1",
-        "25.0.12",
-        "25.0.11",
-        "25.0.10",
-        "25.0.9",
-        "25.0.8",
-        "25.0.7",
-        "25.0.6",
-        "25.0.5",
-        "25.0.4",
-        "25.0.3",
-        "25.0.2",
-        "25.0.1"
+        "26.0.1"
       ],
       "countries": {
         "Myanmar": {
           "value": 1704,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Thailand": {
           "value": 49,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Cambodia": {
           "value": 0,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Laos": {
           "value": 0,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Vietnam": {
           "value": 0,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Malaysia": {
           "value": 0,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Singapore": {
           "value": 0,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Brunei": {
           "value": 0,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Philippines": {
           "value": 141,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Indonesia": {
           "value": 127,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Timor-Leste": {
           "value": 0,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         }
       }
     },
@@ -563,64 +551,52 @@
         "26.0.4",
         "26.0.3",
         "26.0.2",
-        "26.0.1",
-        "25.0.12",
-        "25.0.11",
-        "25.0.10",
-        "25.0.9",
-        "25.0.8",
-        "25.0.7",
-        "25.0.6",
-        "25.0.5",
-        "25.0.4",
-        "25.0.3",
-        "25.0.2",
-        "25.0.1"
+        "26.0.1"
       ],
       "countries": {
         "Myanmar": {
           "value": 138,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Thailand": {
           "value": 408,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Cambodia": {
           "value": 0,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Laos": {
           "value": 0,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Vietnam": {
           "value": 0,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Malaysia": {
           "value": 49,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Singapore": {
           "value": 0,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Brunei": {
           "value": 0,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Philippines": {
           "value": 0,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Indonesia": {
           "value": 0,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         },
         "Timor-Leste": {
           "value": 0,
-          "year": "12 months to 2026-12"
+          "year": "12 months to 2027-01"
         }
       }
     }

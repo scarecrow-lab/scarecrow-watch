@@ -1,10 +1,26 @@
 {
-  "generated": "2026-12-31T01:19:05+00:00",
+  "generated": "2027-01-01T01:39:46+00:00",
   "started": "2026-12-19",
   "window_days": 28,
   "note": "Reports ABOUT hate speech, incitement and dehumanisation in each country, from monitors, UN bodies, rights groups and news. We do not collect or show the posts themselves and never name accounts. Narrative, target and severity tags are assigned automatically from titles and may be wrong. Articles on the same story share a 'story' id. Reports about hate-speech laws used to arrest or charge people are kept apart (bucket 'enforcement') and not counted as incitement. No trend claims before 8 weeks of data. This layer never changes risk scores.",
   "countries": {
     "Myanmar": [
+      {
+        "country": "Myanmar",
+        "date": "2026-12-31",
+        "title": "UN probe detects hate speech spike since Myanmar genocide ruling",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuaElHWG9jS0tnLVlQMmZkVVFGYXdXSnQ2bk5HTGxYS1VrNUdRWVJlTUVXUXlVMHNpWG9Dc2diMHF6OGhiYktlb1IzQQ?oc=5",
+        "source": "AFP.com",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 2,
+        "bucket": "report",
+        "via": "Google News",
+        "story": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuaElHWG9jS0tnLVlQMmZkVVFGYXdXSnQ2bk5HTGxYS1VrNUdRWVJlTUVXUXlVMHNpWG9Dc2diMHF6OGhiYktlb1IzQQ?oc=5"
+      },
       {
         "country": "Myanmar",
         "date": "2026-12-16",
@@ -168,6 +184,54 @@
     "Thailand": [],
     "Cambodia": [],
     "Indonesia": [
+      {
+        "country": "Indonesia",
+        "date": "2026-12-31",
+        "title": "Bedah Kasus Iwan, Sekretaris DPC Peradi Madura Raya: Bedakan Ujaran Kebencian SARA dan Kritik Kebijakan",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMUdQaElSNWJZSnhMUF9jOEptMzlFZW5zOEp2RjY1bGxHdm9KTkRLTGhPSW9tMGEwQzVUdVdzWXdOTTc3aHNkb1hYZ1EwdjNXcTBtcmN2X1JLcUk0WlJMSWptYW1rQlYxQzNjLUlVWlpRcktfbTZtUEkwblFZM2ctQUljN1BZQkZyTUpWUC0tdkl3RTRWLWQwWXU4djRVUk9LbUxnLVg2SFVwZFdKNGVMRmtlYjl6U2FpaWhQelItYmpyRV9tWTlHZU4zWE52WkJl?oc=5",
+        "source": "jatimupdate.id",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMUdQaElSNWJZSnhMUF9jOEptMzlFZW5zOEp2RjY1bGxHdm9KTkRLTGhPSW9tMGEwQzVUdVdzWXdOTTc3aHNkb1hYZ1EwdjNXcTBtcmN2X1JLcUk0WlJMSWptYW1rQlYxQzNjLUlVWlpRcktfbTZtUEkwblFZM2ctQUljN1BZQkZyTUpWUC0tdkl3RTRWLWQwWXU4djRVUk9LbUxnLVg2SFVwZFdKNGVMRmtlYjl6U2FpaWhQelItYmpyRV9tWTlHZU4zWE52WkJl?oc=5"
+      },
+      {
+        "country": "Indonesia",
+        "date": "2026-12-31",
+        "title": "Polemik Kritik UHC Berujung Laporan, Relawan Kharisma Polisikan Iwan atas Dugaan Ujaran Kebencian di TikTok",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeDV1MGQzQXRRYV9iV0hONkVXQUxGUnJBby01d1YwUzE0Mm5xQUpqbFl0cTdORndxLWpkTTl4bDFWdWdMeWI4YXViT0haSjlmYzFXQmpYT085VW93cW43NDlRSnNpVXBQOGphZS0xSnlRRUEydmRuOGo1Z1lUYnZGZUtfQUl6aUVTWWhzUkJ1QjFhWTVNNTdaTkV4ZFdoSHB3TDJmREkyZTNkNHFLMjJaQUkxeDBweHEtYWl3cS1XeEYyWGtwanNTRHNheTM1OXpyWHc?oc=5",
+        "source": "Madura Post",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "enforcement",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeDV1MGQzQXRRYV9iV0hONkVXQUxGUnJBby01d1YwUzE0Mm5xQUpqbFl0cTdORndxLWpkTTl4bDFWdWdMeWI4YXViT0haSjlmYzFXQmpYT085VW93cW43NDlRSnNpVXBQOGphZS0xSnlRRUEydmRuOGo1Z1lUYnZGZUtfQUl6aUVTWWhzUkJ1QjFhWTVNNTdaTkV4ZFdoSHB3TDJmREkyZTNkNHFLMjJaQUkxeDBweHEtYWl3cS1XeEYyWGtwanNTRHNheTM1OXpyWHc?oc=5"
+      },
+      {
+        "country": "Indonesia",
+        "date": "2026-12-31",
+        "title": "Sekretaris Peradi Madura Raya: Kritik Kebijakan Tak Bisa Disamakan dengan Ujaran Kebencian",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZnJoV1ppaFVob2o4NGU1NzNfTllpbHF3ajlDUF9pX3FmYjVjUWhPSEtiTWJlR1E5ZnNrX1dJd0xZSHY5VzVMRmtFQjVCTGxETkNhYTFueFBxaVZkQlZqNEtkNmFNbGI1OGp2OUtJYTRzNWp6QUpkem1LdlNPZ1hDVG54UEdHTGs5blFzM2lFU0JuUnFZYi1oLTJCaDVzTTVuV1JEd3FpUUt3VnhPRlJGXy1CRzdxbmtqV3JTdkQ2LVZYZWtFYWotVg?oc=5",
+        "source": "Netranews",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 3,
+        "bucket": "report",
+        "via": "",
+        "story": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMUdQaElSNWJZSnhMUF9jOEptMzlFZW5zOEp2RjY1bGxHdm9KTkRLTGhPSW9tMGEwQzVUdVdzWXdOTTc3aHNkb1hYZ1EwdjNXcTBtcmN2X1JLcUk0WlJMSWptYW1rQlYxQzNjLUlVWlpRcktfbTZtUEkwblFZM2ctQUljN1BZQkZyTUpWUC0tdkl3RTRWLWQwWXU4djRVUk9LbUxnLVg2SFVwZFdKNGVMRmtlYjl6U2FpaWhQelItYmpyRV9tWTlHZU4zWE52WkJl?oc=5"
+      },
       {
         "country": "Indonesia",
         "date": "2026-12-29",

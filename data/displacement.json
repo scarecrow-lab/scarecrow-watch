@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T01:19:05+00:00",
+  "generated": "2027-01-01T01:39:46+00:00",
   "source": "UNHCR Refugee Data Finder",
   "countries": {
     "Myanmar": {
@@ -12,16 +12,6 @@
       "hosted_refugees": 0,
       "hosted_asylum_seekers": 0,
       "series": [
-        {
-          "year": 2016,
-          "refugees": 490285,
-          "asylum_seekers": 56023,
-          "idps": 375016,
-          "stateless": 925939,
-          "ooc": 261,
-          "hosted_refugees": 0,
-          "hosted_asylum_seekers": 0
-        },
         {
           "year": 2017,
           "refugees": 1156742,
@@ -135,16 +125,6 @@
       "hosted_asylum_seekers": 942,
       "series": [
         {
-          "year": 2016,
-          "refugees": 426,
-          "asylum_seekers": 3119,
-          "idps": 87418,
-          "stateless": 4636,
-          "ooc": 80053,
-          "hosted_refugees": 392,
-          "hosted_asylum_seekers": 205
-        },
-        {
           "year": 2017,
           "refugees": 445,
           "asylum_seekers": 8081,
@@ -256,16 +236,6 @@
       "hosted_refugees": 83557,
       "hosted_asylum_seekers": 2516,
       "series": [
-        {
-          "year": 2016,
-          "refugees": 147,
-          "asylum_seekers": 950,
-          "idps": 0,
-          "stateless": 487741,
-          "ooc": 0,
-          "hosted_refugees": 106431,
-          "hosted_asylum_seekers": 4986
-        },
         {
           "year": 2017,
           "refugees": 164,
@@ -379,16 +349,6 @@
       "hosted_asylum_seekers": 5,
       "series": [
         {
-          "year": 2016,
-          "refugees": 12428,
-          "asylum_seekers": 380,
-          "idps": 0,
-          "stateless": 0,
-          "ooc": 0,
-          "hosted_refugees": 61,
-          "hosted_asylum_seekers": 170
-        },
-        {
           "year": 2017,
           "refugees": 12238,
           "asylum_seekers": 1578,
@@ -500,16 +460,6 @@
       "hosted_refugees": 7148,
       "hosted_asylum_seekers": 4957,
       "series": [
-        {
-          "year": 2016,
-          "refugees": 13056,
-          "asylum_seekers": 3581,
-          "idps": 0,
-          "stateless": 0,
-          "ooc": 0,
-          "hosted_refugees": 7824,
-          "hosted_asylum_seekers": 6558
-        },
         {
           "year": 2017,
           "refugees": 12485,
@@ -623,16 +573,6 @@
       "hosted_asylum_seekers": 0,
       "series": [
         {
-          "year": 2016,
-          "refugees": 7229,
-          "asylum_seekers": 167,
-          "idps": 0,
-          "stateless": 0,
-          "ooc": 0,
-          "hosted_refugees": 0,
-          "hosted_asylum_seekers": 0
-        },
-        {
           "year": 2017,
           "refugees": 7056,
           "asylum_seekers": 223,
@@ -744,16 +684,6 @@
       "hosted_refugees": 8,
       "hosted_asylum_seekers": 0,
       "series": [
-        {
-          "year": 2016,
-          "refugees": 329341,
-          "asylum_seekers": 4538,
-          "idps": 0,
-          "stateless": 11000,
-          "ooc": 68,
-          "hosted_refugees": 0,
-          "hosted_asylum_seekers": 0
-        },
         {
           "year": 2017,
           "refugees": 334064,
@@ -867,16 +797,6 @@
       "hosted_asylum_seekers": 68016,
       "series": [
         {
-          "year": 2016,
-          "refugees": 453,
-          "asylum_seekers": 6163,
-          "idps": 0,
-          "stateless": 10931,
-          "ooc": 0,
-          "hosted_refugees": 92256,
-          "hosted_asylum_seekers": 56313
-        },
-        {
           "year": 2017,
           "refugees": 540,
           "asylum_seekers": 9478,
@@ -988,16 +908,6 @@
       "hosted_refugees": 0,
       "hosted_asylum_seekers": 0,
       "series": [
-        {
-          "year": 2016,
-          "refugees": 38,
-          "asylum_seekers": 47,
-          "idps": 0,
-          "stateless": 0,
-          "ooc": 0,
-          "hosted_refugees": 0,
-          "hosted_asylum_seekers": 0
-        },
         {
           "year": 2017,
           "refugees": 48,
@@ -1111,16 +1021,6 @@
       "hosted_asylum_seekers": 0,
       "series": [
         {
-          "year": 2016,
-          "refugees": 0,
-          "asylum_seekers": 5,
-          "idps": 0,
-          "stateless": 20524,
-          "ooc": 0,
-          "hosted_refugees": 0,
-          "hosted_asylum_seekers": 0
-        },
-        {
           "year": 2017,
           "refugees": 0,
           "asylum_seekers": 9,
@@ -1232,16 +1132,6 @@
       "hosted_refugees": 0,
       "hosted_asylum_seekers": 0,
       "series": [
-        {
-          "year": 2016,
-          "refugees": 19,
-          "asylum_seekers": 0,
-          "idps": 0,
-          "stateless": 0,
-          "ooc": 0,
-          "hosted_refugees": 0,
-          "hosted_asylum_seekers": 0
-        },
         {
           "year": 2017,
           "refugees": 13,
