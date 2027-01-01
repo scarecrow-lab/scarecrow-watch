@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-10-26",
+  "reviewed": "2027-01-01",
   "reviewer": "Scarecrow Lab",
   "scale": "1 (low) to 5 (severe)",
   "framework": "UN Framework of Analysis for Atrocity Crimes, common risk factors 1-8",
@@ -176,7 +176,7 @@
           ]
         },
         "motive": {
-          "text": "The staggered Dec 2025–Jan 2026 'election' banned the largest opposition party (NLD), approved only 63 military-vetted parties, and guaranteed the military 25% of seats by constitution — consistent with entrenching power rather than a genuine transition. In April 2026 the military-backed parliament elected coup leader Min Aung Hlaing as president.",
+          "text": "The staggered Dec 2025–Jan 2026 'election' banned the largest opposition party (NLD), approved only 63 military-vetted parties, and guaranteed the military 25% of seats by constitution — consistent with entrenching power rather than a genuine transition. In April 2026 the military-backed parliament elected coup leader Min Aung Hlaing as president. Updated 1 Jan 2027: in December 2026 the UN Independent Investigative Mechanism for Myanmar warned of a rise in hate speech inciting violence against the Rohingya following the ICJ ruling, including calls for a \"real genocide\".",
           "sources": [
             {
               "label": "Al Jazeera, Sep 2026",
@@ -185,6 +185,10 @@
             {
               "label": "FIDH / ALTSEAN-Burma briefing, Feb 2026",
               "url": "https://www.fidh.org/en/region/asia/myanmar/myanmar-from-sham-to-scam-overview-of-the-2025-2026-fraudulent"
+            },
+            {
+              "label": "IIMM, Dec 2026",
+              "url": "https://iimm.un.org/en/myanmar-mechanism-warns-increase-hate-speech-inciting-violence-against-rohingya-following-icj"
             }
           ]
         },
@@ -198,7 +202,7 @@
           ]
         },
         "mitigating": {
-          "text": "Civic space is severely constrained: the junta held an estimated 23,000+ political prisoners during the election period, dissolved the main opposition party, and passed an Election Protection Law criminalizing dissent — removing most domestic checks on further escalation.",
+          "text": "Civic space is severely constrained: the junta held an estimated 23,000+ political prisoners during the election period, dissolved the main opposition party, and passed an Election Protection Law criminalizing dissent — removing most domestic checks on further escalation. Updated 1 Jan 2027: Myanmar said after the 19 November 2026 ICJ judgment that it would not fully comply with the Court's orders.",
           "sources": [
             {
               "label": "FIDH / ALTSEAN-Burma, Feb 2026",
@@ -207,6 +211,10 @@
             {
               "label": "Fortify Rights, Dec 2025",
               "url": "https://www.fortifyrights.org/mya-inv-2025-12-10/"
+            },
+            {
+              "label": "Reuters via Khaosod English, 27 Nov 2026",
+              "url": "https://www.khaosodenglish.com/news/international/2026/11/27/myanmar-says-it-will-not-fully-comply-with-icj-genocide-orders/"
             }
           ]
         },
@@ -224,11 +232,19 @@
           ]
         },
         "trigger": {
-          "text": "The election period itself was a documented flashpoint: monitors recorded roughly 1,288 armed clashes and attacks on civilians in the six weeks around the three voting phases, killing 281 civilians, alongside 308 additional airstrikes.",
+          "text": "The election period itself was a documented flashpoint: monitors recorded roughly 1,288 armed clashes and attacks on civilians in the six weeks around the three voting phases, killing 281 civilians, alongside 308 additional airstrikes. Updated 1 Jan 2027: after the ICJ judgment, the military dropped more than 100 bombs on Karenni, Rakhine and Chin states and Magwe Region between 19 and 22 December 2026, then declared a 36-hour Christmas pause that excluded \"self-defence\", with air strikes reported continuing. A regime-led peace conference is planned for February 2027.",
           "sources": [
             {
               "label": "FIDH / ALTSEAN-Burma, Feb 2026",
               "url": "https://www.fidh.org/en/region/asia/myanmar/myanmar-from-sham-to-scam-overview-of-the-2025-2026-fraudulent"
+            },
+            {
+              "label": "The Irrawaddy, Dec 2026",
+              "url": "https://www.irrawaddy.com/news/burma/myanmar-regime-bombs-kill-24-as-coup-leader-preaches-christmas-peace.html"
+            },
+            {
+              "label": "Al Jazeera, 23 Dec 2026",
+              "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue"
             }
           ]
         }
@@ -258,7 +274,7 @@
           ]
         },
         "violations": {
-          "text": "Duterte-era drug-war killings (est. 6,000–30,000+) remain largely unprosecuted; Duterte has been detained at the ICC since March 2025 on crimes-against-humanity charges; on 16 September 2026 judges kept him in detention and his trial is set to open on 30 November 2026. The Philippines also ranks among the deadliest countries in Asia for journalists and environmental/land-rights defenders.",
+          "text": "Duterte-era drug-war killings (est. 6,000–30,000+) remain largely unprosecuted; Duterte has been detained at the ICC since March 2025 on crimes-against-humanity charges; on 16 September 2026 judges kept him in detention and his trial is set to open on 30 November 2026. The Philippines also ranks among the deadliest countries in Asia for journalists and environmental/land-rights defenders. Updated 1 Jan 2027: the ICC trial opened; the court adjourned its final 2026 session on 10 December after five prosecution witnesses and resumes on 12 January 2027.",
           "sources": [
             {
               "label": "Anadolu, Sep 2026",
@@ -267,6 +283,10 @@
             {
               "label": "R2P Asia Pacific Centre, Jan 2026",
               "url": "https://r2pasiapacific.org/files/12461/Philippines%20%20Risk%20assessment%20Jan%202026%20%20FINAL.pdf"
+            },
+            {
+              "label": "Daily Tribune, 14 Dec 2026",
+              "url": "https://tribune.net.ph/2026/12/14/icymi-five-prosecution-witnesses-testify-in-duterte-icc-trial-proceedings-resume-in-2027"
             }
           ]
         },
@@ -298,11 +318,15 @@
           ]
         },
         "trigger": {
-          "text": "Elections are the most consistent trigger for violence: a conflict monitor recorded 611 violent incidents and 235 deaths in the Bangsamoro region (BARMM) between January and July 2026 alone, ahead of its first parliamentary elections.",
+          "text": "Elections are the most consistent trigger for violence: a conflict monitor recorded 611 violent incidents and 235 deaths in the Bangsamoro region (BARMM) between January and July 2026 alone, ahead of its first parliamentary elections. Updated 1 Jan 2027: on 17 December 2026 the Senate voted 15-4 to convict Vice President Sara Duterte over unexplained wealth, removing her and barring her from public office for life, which upends the 2028 presidential race. No related violence had been reported as of this review; the Lab is watching the political fallout.",
           "sources": [
             {
               "label": "Daily Tribune (Philippines), Aug 2026",
               "url": "https://tribune.net.ph/2026/08/03/barmm-election-violence-leaves-235-dead-ngo-says"
+            },
+            {
+              "label": "The Nation, 18 Dec 2026",
+              "url": "https://www.nationthailand.com/news/asean/40074767"
             }
           ]
         }
@@ -362,11 +386,19 @@
           ]
         },
         "mitigating": {
-          "text": "Freedom House rates Thailand 'Not Free' (34/100 in the 2025 report), citing continued use of lèse-majesté and computer-crime laws against activists and journalists, limiting the independent scrutiny that would otherwise flag escalation risk.",
+          "text": "Freedom House rates Thailand 'Not Free' (34/100 in the 2025 report), citing continued use of lèse-majesté and computer-crime laws against activists and journalists, limiting the independent scrutiny that would otherwise flag escalation risk. Lab note 1 Jan 2027 (score unchanged, under review): Thailand detained Arakan Army leader Kyaw Han on 5 December 2026 on a Myanmar arrest warrant despite his Czech refugee status; Chinese journalist Bai Zhaodong, who holds UN refugee status, faces extradition proceedings to China with a court hearing on 25 January 2027. The Lab will revisit this factor after that hearing.",
           "sources": [
             {
               "label": "Freedom House via The Southeast Asia Desk, 2026",
               "url": "https://www.thesoutheastasiadesk.com/p/human-rights-in-southeast-asia-a"
+            },
+            {
+              "label": "Taipei Times, 31 Dec 2026",
+              "url": "https://www.taipeitimes.com/News/world/archives/2026/12/31/2003870399"
+            },
+            {
+              "label": "The Star, 20 Dec 2026",
+              "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/thailands-national-security-council-weighs-new-rules-for-myanmar-nationals-after-kyaw-hans-dec-5-detention"
             }
           ]
         }
@@ -425,7 +457,7 @@
         "capacity": 2,
         "mitigating": 2,
         "enabling": 2,
-        "trigger": 2
+        "trigger": 3
       },
       "note": "Residual risk concentrated in Papua, where ACLED has documented a clear escalating trend in 2026 — conflict-related deaths rising month over month as security forces deploy drone and airstrike capability against separatist fighters, with civilians increasingly caught in between.",
       "evidence": {
@@ -452,7 +484,7 @@
           ]
         },
         "trigger": {
-          "text": "Military operations are themselves generating displacement rather than resolving it: reported displacement in West Papua rose from about 107,000 in early 2026 to more than 125,000 by September 2026, with new waves following each operation. Access is restricted, so the true number is likely higher.",
+          "text": "Military operations are themselves generating displacement rather than resolving it: reported displacement in West Papua rose from about 107,000 in early 2026 to more than 125,000 by September 2026, with new waves following each operation. Access is restricted, so the true number is likely higher. Updated 1 Jan 2027: a trigger materialised in early December 2026. An attack on a Papuan student dormitory in Kendari, Southeast Sulawesi, and rumours that followed set off riots and racially motivated attacks across the Papua region on 2-3 December. Police counted 62 dead (39 in Wamena) and 69 injured, and 11,111 people were displaced; the military airlifted more than 3,600 people out of Wamena. It was the deadliest unrest in Papua in years.",
           "sources": [
             {
               "label": "Asia Pacific Report, Sep 2026",
@@ -461,6 +493,18 @@
             {
               "label": "Human Rights Monitor, Mar 2026",
               "url": "https://humanrightsmonitor.org/reports/idp-update-march26-more-military-trigger-new-displacements-and-dampen-the-prospects-of-return/"
+            },
+            {
+              "label": "Metro TV / National Police, 4 Dec 2026",
+              "url": "https://www.metrotvnews.com/read/koGCgj8L-police-62-residents-killed-in-papua-unrest"
+            },
+            {
+              "label": "Asia News Network, 16 Dec 2026",
+              "url": "https://asianews.network/after-fleeing-deadly-unrest-in-indonesias-papua-displaced-residents-face-uncertain-future/"
+            },
+            {
+              "label": "Al Jazeera, 8 Dec 2026",
+              "url": "https://aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
             }
           ]
         }

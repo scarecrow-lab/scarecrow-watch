@@ -2,6 +2,14 @@
   "note": "Lab-maintained log of what changed on scarecrowwatch.org. Herald reads this for the bulletin's platform paragraph. Newest first. Add an entry whenever a feature ships or a data change is worth telling readers about.",
   "updates": [
     {
+      "date": "2027-01-01",
+      "kind": "data",
+      "title": "Lab review of composite scores (1 Jan 2027)",
+      "summary": "The Lab reviewed all eleven countries' composite PREVENT factor scores, last reviewed on 26 Oct 2026. One score changed: Indonesia's triggering-factors score rose from 2 to 3 after the 2-3 December unrest in Papua (62 dead per police, 11,111 displaced), which followed an attack on a Papuan student dormitory in Kendari. Indonesia's composite moves from 2.25 to 2.38 and stays Moderate. Evidence notes were updated for Myanmar, the Philippines and Thailand; Thailand's 'absence of mitigants' factor is under review pending the 25 January extradition hearing of refugee journalist Bai Zhaodong.",
+      "url": "https://scarecrowwatch.org/",
+      "announce": true
+    },
+    {
       "date": "2026-12-24",
       "kind": "feature",
       "title": "Learn page and the Before the Harvest training simulation",
