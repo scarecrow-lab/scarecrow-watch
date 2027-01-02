@@ -1,5 +1,79 @@
 [
   {
+    "id": "2027-01-02",
+    "date": "2027-01-02",
+    "week": "27 Dec 2026 – 2 Jan 2027",
+    "headline": "Peace talks, empty chairs: Myanmar's strongest armed groups sit out the junta's talks",
+    "countries": [
+      "Myanmar",
+      "Thailand",
+      "Philippines",
+      "Indonesia"
+    ],
+    "paragraphs": [
+      "Myanmar's military government ended 2026 talking about peace. From 28 to 30 December it held regional talks across several states, ahead of a national peace conference in Naypyidaw on 5 to 9 February. The armed groups that hold the most ground stayed away, among them the Kachin Independence Army near the China border, the Karen National Union along the Thai border and the Arakan Army, which controls much of Rakhine State.",
+      "\"We don't believe their peace process will succeed,\" KNU spokesman Saw Kalal Say told Reuters. The Chin National Front said political prisoners, including Aung San Suu Kyi, should be released first, Radio Free Asia reported. The talks came days after a 36-hour Christmas pause that excluded \"self-defence\", with air strikes reported continuing. Reuters put the war's toll at more than 100,000 dead since the 2021 coup.",
+      "One of the absent groups has a senior leader in Thai custody. Brig. Gen. Kyaw Han, a founding member of the Arakan Army and vice-chairman of its political wing, the United League of Arakan, holds refugee status in the Czech Republic. He has been detained in Thailand since 5 December on a Myanmar arrest warrant, and Thai officials say they are reviewing the junta's extradition request under Thai law.",
+      "A second case is moving faster. Bai Zhaodong, a Chinese investigative journalist with more than 25 years in the job and known for exposing corruption, is recognised by the UN as a refugee. A third country has offered him asylum, but he was stopped from boarding flights out of Thailand twice last year. China now wants him back on extortion and bribery charges, which he calls a lie. His extradition hearing in Bangkok is set for 25 January.",
+      "In Krabi, the trafficking case we led with last week has widened. By 24 December police had arrested three suspects and identified at least eight people linked to the network, Thai PBS World reported.",
+      "Next week we are watching whether any of the groups that stayed away agree to attend in February, whether Thailand moves on either extradition request before Bai Zhaodong's hearing, and the resumption of Rodrigo Duterte's ICC trial on 12 January.",
+      "On the platform, the Lab's latest review of the composite PREVENT scores, completed on 1 January, moved one factor: Indonesia's triggering-factors score rose from 2 to 3 after the early-December unrest in Papua, taking its composite from 2.25 to 2.38, still Moderate. Each country's factors and evidence are at scarecrowwatch.org."
+    ],
+    "sources": [
+      {
+        "title": "Myanmar talks (Reuters/The Star)",
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/30/powerful-rebel-armies-sit-out-myanmar039s-preliminary-peace-talks"
+      },
+      {
+        "title": "Myanmar talks (RFA)",
+        "url": "https://www.rfa.org/english/myanmar/2026/12/30/myanmar-junta-peace-talk-skepticism/"
+      },
+      {
+        "title": "Christmas pause (Al Jazeera)",
+        "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue"
+      },
+      {
+        "title": "Kyaw Han (UCA News)",
+        "url": "https://www.ucanews.com/news/calls-grow-for-release-of-myanmar-rebel-leader-held-in-thailand/116620"
+      },
+      {
+        "title": "Kyaw Han (BNI)",
+        "url": "https://www.bnionline.net/en/news/thailand-will-not-deport-arakan-army-leader-myanmar-foreign-minister-says"
+      },
+      {
+        "title": "Bai Zhaodong (CPJ)",
+        "url": "https://cpj.org/data/people/bai-zhaodong/"
+      },
+      {
+        "title": "Bai Zhaodong (AFP/FMT)",
+        "url": "https://freemalaysiatoday.com/category/world/2026/12/30/china-told-thailand-to-block-my-exit-says-reporter-facing-extradition"
+      },
+      {
+        "title": "Bai Zhaodong hearing (Taipei Times)",
+        "url": "https://www.taipeitimes.com/News/world/archives/2026/12/31/2003870399"
+      },
+      {
+        "title": "Krabi (Thai PBS World)",
+        "url": "https://www.thaipbsworld.com/around-thailand/574807"
+      },
+      {
+        "title": "Duterte ICC (Daily Tribune)",
+        "url": "https://tribune.net.ph/2026/12/14/icymi-five-prosecution-witnesses-testify-in-duterte-icc-trial-proceedings-resume-in-2027"
+      }
+    ],
+    "images": [
+      {
+        "src": "weekly/2027-01-02-1.jpg",
+        "alt": "Illustration of a peace-talks table with three empty chairs labelled KIA, KNU and AA under the headline 'Peace talks, empty chairs.'; national peace conference planned 5–9 Feb; 100,000+ dead since the 2021 coup"
+      },
+      {
+        "src": "weekly/2027-01-02-2.jpg",
+        "alt": "Two refugees, two extradition requests: Kyaw Han, Arakan Army, detained in Thailand since 5 Dec; Bai Zhaodong, Chinese investigative journalist, extradition hearing in Bangkok on 25 Jan"
+      }
+    ],
+    "linkedin": "https://lnkd.in/p/gKJ6U-3w"
+  },
+  {
     "id": "2026-12-26",
     "date": "2026-12-26",
     "week": "20–26 Dec 2026",
