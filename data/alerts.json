@@ -1,7 +1,18 @@
 {
-  "generated": "2027-01-01T01:39:46+00:00",
+  "generated": "2027-01-02T01:40:10+00:00",
   "note": "Automated early-warning alerts from month-on-month changes in the risk scores and VIEWS forecasts.",
   "items": [
+    {
+      "id": "score|Indonesia|2027-01",
+      "date": "2027-01-02",
+      "month": "2027-01",
+      "country": "Indonesia",
+      "type": "score",
+      "dir": "up",
+      "title": "Indonesia: risk score rose to 2.38 (+0.13)",
+      "detail": "Factors changed: Triggering factors 2→3.",
+      "url": "index.html#country=Indonesia"
+    },
     {
       "id": "views|Thailand|2026-09",
       "date": "2026-10-14",

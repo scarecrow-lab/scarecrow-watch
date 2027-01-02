@@ -1,10 +1,26 @@
 {
-  "generated": "2027-01-01T01:39:46+00:00",
+  "generated": "2027-01-02T01:40:10+00:00",
   "started": "2026-12-19",
   "window_days": 28,
   "note": "Reports ABOUT hate speech, incitement and dehumanisation in each country, from monitors, UN bodies, rights groups and news. We do not collect or show the posts themselves and never name accounts. Narrative, target and severity tags are assigned automatically from titles and may be wrong. Articles on the same story share a 'story' id. Reports about hate-speech laws used to arrest or charge people are kept apart (bucket 'enforcement') and not counted as incitement. No trend claims before 8 weeks of data. This layer never changes risk scores.",
   "countries": {
     "Myanmar": [
+      {
+        "country": "Myanmar",
+        "date": "2027-01-01",
+        "title": "UN probe detects hate speech spike since Myanmar genocide ruling",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yNy16SXExYXh1SGoxaVNjaVlSQzJWenQ0V1puR2pXWklwaGp6c3h2NUdZb1M0QlJRNmF5Q2xlbHhlYUszR0NCQTRtQQ?oc=5",
+        "source": "AFP.com",
+        "narratives": [
+          "general"
+        ],
+        "targets": [],
+        "severity": 1,
+        "tier": 2,
+        "bucket": "report",
+        "via": "Google News",
+        "story": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuaElHWG9jS0tnLVlQMmZkVVFGYXdXSnQ2bk5HTGxYS1VrNUdRWVJlTUVXUXlVMHNpWG9Dc2diMHF6OGhiYktlb1IzQQ?oc=5"
+      },
       {
         "country": "Myanmar",
         "date": "2026-12-31",

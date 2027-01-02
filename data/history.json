@@ -400,7 +400,7 @@
         "views_trend": "falling"
       },
       "2027-01": {
-        "avg": 2.25,
+        "avg": 2.38,
         "factors": {
           "conflict": 3,
           "violations": 3,
@@ -409,7 +409,7 @@
           "capacity": 2,
           "mitigating": 2,
           "enabling": 2,
-          "trigger": 2
+          "trigger": 3
         },
         "views_fat": 323,
         "views_trend": "falling"
@@ -927,5 +927,5 @@
     "2026-12",
     "2027-01"
   ],
-  "generated": "2027-01-01T01:39:46+00:00"
+  "generated": "2027-01-02T01:40:10+00:00"
 }

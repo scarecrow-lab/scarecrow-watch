@@ -1,14 +1,14 @@
 {
-  "generated": "2027-01-01T01:39:46+00:00",
-  "window_from": "2026-01-01",
+  "generated": "2027-01-02T01:40:10+00:00",
+  "window_from": "2026-01-02",
   "source": "UCDP Georeferenced Event Dataset (Candidate)",
   "note": "Recorded deaths by place over the last 12 months. Past events, not a forecast.",
   "countries": {
     "Myanmar": {
-      "deaths": 1704,
-      "events": 477,
+      "deaths": 1604,
+      "events": 476,
       "by_type": {
-        "state_based": 1566,
+        "state_based": 1466,
         "non_state": 5,
         "one_sided": 133
       },
@@ -16,52 +16,45 @@
         {
           "area": "Sagaing",
           "deaths": 354,
-          "share": 0.208
+          "share": 0.221
         },
         {
           "area": "Rakhine",
           "deaths": 289,
-          "share": 0.17
+          "share": 0.18
         },
         {
           "area": "Magway",
           "deaths": 215,
-          "share": 0.126
+          "share": 0.134
         },
         {
           "area": "Bago",
           "deaths": 197,
-          "share": 0.116
-        },
-        {
-          "area": "Mandalay",
-          "deaths": 197,
-          "share": 0.116
+          "share": 0.123
         },
         {
           "area": "Tanintharyi",
           "deaths": 97,
-          "share": 0.057
+          "share": 0.06
+        },
+        {
+          "area": "Mandalay",
+          "deaths": 97,
+          "share": 0.06
         },
         {
           "area": "Kachin",
           "deaths": 96,
-          "share": 0.056
+          "share": 0.06
         },
         {
           "area": "Chin",
           "deaths": 89,
-          "share": 0.052
+          "share": 0.055
         }
       ],
       "cells": [
-        {
-          "lat": 21.25,
-          "lon": 95.75,
-          "deaths": 131,
-          "x": 99.4,
-          "y": 176.5
-        },
         {
           "lat": 20.75,
           "lon": 92.75,
@@ -173,6 +166,13 @@
           "deaths": 35,
           "x": 147.7,
           "y": 328.4
+        },
+        {
+          "lat": 21.25,
+          "lon": 95.75,
+          "deaths": 31,
+          "x": 99.4,
+          "y": 176.5
         },
         {
           "lat": 22.75,
@@ -541,10 +541,10 @@
       ]
     },
     "Philippines": {
-      "deaths": 141,
-      "events": 43,
+      "deaths": 119,
+      "events": 40,
       "by_type": {
-        "state_based": 129,
+        "state_based": 107,
         "non_state": 7,
         "one_sided": 5
       },
@@ -552,42 +552,42 @@
         {
           "area": "Negros Occidental",
           "deaths": 31,
-          "share": 0.22
+          "share": 0.261
         },
         {
           "area": "Cotabato",
           "deaths": 24,
-          "share": 0.17
-        },
-        {
-          "area": "Unknown area",
-          "deaths": 20,
-          "share": 0.142
+          "share": 0.202
         },
         {
           "area": "Lanao del Sur",
           "deaths": 14,
-          "share": 0.099
+          "share": 0.118
         },
         {
           "area": "Maguindanao del Sur",
           "deaths": 11,
-          "share": 0.078
+          "share": 0.092
         },
         {
           "area": "Maguindanao del Norte",
           "deaths": 7,
-          "share": 0.05
+          "share": 0.059
         },
         {
           "area": "Surigao del Sur",
           "deaths": 6,
-          "share": 0.043
+          "share": 0.05
         },
         {
           "area": "Agusan del Sur",
           "deaths": 4,
-          "share": 0.028
+          "share": 0.034
+        },
+        {
+          "area": "Lanao del Norte",
+          "deaths": 4,
+          "share": 0.034
         }
       ],
       "cells": [
@@ -604,13 +604,6 @@
           "deaths": 19,
           "x": 640.0,
           "y": 387.7
-        },
-        {
-          "lat": 13.25,
-          "lon": 122.25,
-          "deaths": 18,
-          "x": 611.0,
-          "y": 338.4
         },
         {
           "lat": 7.75,
@@ -653,13 +646,6 @@
           "deaths": 4,
           "x": 620.7,
           "y": 407.3
-        },
-        {
-          "lat": 13.25,
-          "lon": 120.75,
-          "deaths": 4,
-          "x": 582.0,
-          "y": 338.4
         },
         {
           "lat": 14.75,
